@@ -18,8 +18,18 @@
       "similaridade_nota": "Foco em SUAS, PNAS, NOB e Tipificação. Base de fundamentos e ética igual.",
       "link": "https://www.estrategiaconcursos.com.br/blog/concurso-smas-rj/",
       "eventos": [
-        {"data": "2025-12-02", "status": "autorizado", "texto": "Comissão formada e FGV definida como banca. Edital previsto para o 1º semestre de 2026.", "fonte": "https://www.estrategiaconcursos.com.br/blog/concurso-smas-rj/"},
-        {"data": "2026-12-07", "status": "autorizado", "texto": "Edital ainda não publicado. Vagas e salário seguem em definição.", "fonte": "https://www.qconcursos.com/questoes-de-concursos/concursos/prefeitura-de-rio-de-janeiro-rj-2025-assistente-social-smas"}
+        {
+          "data": "2025-12-02",
+          "status": "autorizado",
+          "texto": "Comissão formada e FGV definida como banca. Edital previsto para o 1º semestre de 2026.",
+          "fonte": "https://www.estrategiaconcursos.com.br/blog/concurso-smas-rj/"
+        },
+        {
+          "data": "2026-12-07",
+          "status": "autorizado",
+          "texto": "Edital ainda não publicado. Vagas e salário seguem em definição.",
+          "fonte": "https://www.qconcursos.com/questoes-de-concursos/concursos/prefeitura-de-rio-de-janeiro-rj-2025-assistente-social-smas"
+        }
       ]
     },
     {
@@ -39,10 +49,30 @@
       "similaridade_nota": "Fundamentos, ética e instrumentais iguais. Foco em saúde/SUS e um pouco de SUAS.",
       "link": "https://concursos.ibdoprojetos.org.br/informacoes/103/",
       "eventos": [
-        {"data": "2025-07-02", "status": "autorizado", "texto": "Concurso autorizado com 287 vagas para SES e IASERJ.", "fonte": "https://blog.grancursosonline.com.br/concurso-ses-rj/"},
-        {"data": "2026-08-13", "status": "aberto", "texto": "Edital 01/2026 publicado. Inscrições de 17/08 a 15/09, taxa R$ 44,25.", "fonte": "https://concursos.ibdoprojetos.org.br/informacoes/103/"},
-        {"data": "2026-09-16", "status": "andamento", "texto": "Inscrições encerradas. Prova marcada para 01/11.", "fonte": "https://blog.grancursosonline.com.br/concurso-ses-rj/"},
-        {"data": "2026-11-30", "status": "andamento", "texto": "Resultado preliminar da prova objetiva divulgado.", "fonte": "https://blog.grancursosonline.com.br/concurso-ses-rj/"}
+        {
+          "data": "2025-07-02",
+          "status": "autorizado",
+          "texto": "Concurso autorizado com 287 vagas para SES e IASERJ.",
+          "fonte": "https://blog.grancursosonline.com.br/concurso-ses-rj/"
+        },
+        {
+          "data": "2026-08-13",
+          "status": "aberto",
+          "texto": "Edital 01/2026 publicado. Inscrições de 17/08 a 15/09, taxa R$ 44,25.",
+          "fonte": "https://concursos.ibdoprojetos.org.br/informacoes/103/"
+        },
+        {
+          "data": "2026-09-16",
+          "status": "andamento",
+          "texto": "Inscrições encerradas. Prova marcada para 01/11.",
+          "fonte": "https://blog.grancursosonline.com.br/concurso-ses-rj/"
+        },
+        {
+          "data": "2026-11-30",
+          "status": "andamento",
+          "texto": "Resultado preliminar da prova objetiva divulgado.",
+          "fonte": "https://blog.grancursosonline.com.br/concurso-ses-rj/"
+        }
       ]
     },
     {
@@ -62,9 +92,24 @@
       "similaridade_nota": "Mesmo edital da SES RJ.",
       "link": "https://concursos.ibdoprojetos.org.br/informacoes/103/",
       "eventos": [
-        {"data": "2026-08-13", "status": "aberto", "texto": "Edital 01/2026 (junto com a SES RJ). 2 vagas, todas AC.", "fonte": "https://concursos.ibdoprojetos.org.br/informacoes/103/"},
-        {"data": "2026-09-16", "status": "andamento", "texto": "Inscrições encerradas. Prova em 01/11.", "fonte": "https://blog.grancursosonline.com.br/concurso-ses-rj/"},
-        {"data": "2026-11-30", "status": "andamento", "texto": "Resultado preliminar da prova objetiva divulgado.", "fonte": "https://blog.grancursosonline.com.br/concurso-ses-rj/"}
+        {
+          "data": "2026-08-13",
+          "status": "aberto",
+          "texto": "Edital 01/2026 (junto com a SES RJ). 2 vagas, todas AC.",
+          "fonte": "https://concursos.ibdoprojetos.org.br/informacoes/103/"
+        },
+        {
+          "data": "2026-09-16",
+          "status": "andamento",
+          "texto": "Inscrições encerradas. Prova em 01/11.",
+          "fonte": "https://blog.grancursosonline.com.br/concurso-ses-rj/"
+        },
+        {
+          "data": "2026-11-30",
+          "status": "andamento",
+          "texto": "Resultado preliminar da prova objetiva divulgado.",
+          "fonte": "https://blog.grancursosonline.com.br/concurso-ses-rj/"
+        }
       ]
     },
     {
@@ -84,9 +129,24 @@
       "similaridade_nota": "Sociojurídico (ECA, perícia, estudo social). Só fundamentos e ética se aproveitam.",
       "link": "https://conhecimento.fgv.br/concursos/tjrjservidores25/01",
       "eventos": [
-        {"data": "2025-10-24", "status": "aberto", "texto": "Edital publicado. Só cadastro reserva. Inscrições até 28/11/2025.", "fonte": "https://www.tjrj.jus.br/noticias/noticia/-/visualizar-conteudo/5111210/405248038"},
-        {"data": "2025-11-29", "status": "andamento", "texto": "Inscrições encerradas.", "fonte": "https://www.direcaoconcursos.com.br/noticias/concurso-tj-rj-edital-publicado-2025"},
-        {"data": "2026-02-01", "status": "andamento", "texto": "Provas aplicadas.", "fonte": "https://www.novaconcursos.com.br/portal/?p=86273"}
+        {
+          "data": "2025-10-24",
+          "status": "aberto",
+          "texto": "Edital publicado. Só cadastro reserva. Inscrições até 28/11/2025.",
+          "fonte": "https://www.tjrj.jus.br/noticias/noticia/-/visualizar-conteudo/5111210/405248038"
+        },
+        {
+          "data": "2025-11-29",
+          "status": "andamento",
+          "texto": "Inscrições encerradas.",
+          "fonte": "https://www.direcaoconcursos.com.br/noticias/concurso-tj-rj-edital-publicado-2025"
+        },
+        {
+          "data": "2026-02-01",
+          "status": "andamento",
+          "texto": "Provas aplicadas.",
+          "fonte": "https://www.novaconcursos.com.br/portal/?p=86273"
+        }
       ]
     },
     {
@@ -106,8 +166,18 @@
       "similaridade_nota": "Fundamentos e questão social iguais. Foco em educação superior e PNAES.",
       "link": "https://ssparaconcursos.com.br/sspc_editais/11183/",
       "eventos": [
-        {"data": "2025-10-15", "status": "aberto", "texto": "Edital publicado. 2 vagas, inscrições até 10/12/2025.", "fonte": "https://ssparaconcursos.com.br/sspc_editais/11183/"},
-        {"data": "2025-12-11", "status": "andamento", "texto": "Inscrições encerradas. Prova em 01/02/2026.", "fonte": "https://ssparaconcursos.com.br/sspc_editais/11183/"}
+        {
+          "data": "2025-10-15",
+          "status": "aberto",
+          "texto": "Edital publicado. 2 vagas, inscrições até 10/12/2025.",
+          "fonte": "https://ssparaconcursos.com.br/sspc_editais/11183/"
+        },
+        {
+          "data": "2025-12-11",
+          "status": "andamento",
+          "texto": "Inscrições encerradas. Prova em 01/02/2026.",
+          "fonte": "https://ssparaconcursos.com.br/sspc_editais/11183/"
+        }
       ]
     },
     {
@@ -127,7 +197,49 @@
       "similaridade_nota": "Concurso de referência.",
       "link": "https://www.cesgranrio.org.br/",
       "eventos": [
-        {"data": "2026-12-06", "status": "andamento", "texto": "Prova objetiva aplicada. Aguardando resultado.", "fonte": "https://www.cesgranrio.org.br/"}
+        {
+          "data": "2026-12-06",
+          "status": "andamento",
+          "texto": "Prova objetiva aplicada. Aguardando resultado.",
+          "fonte": "https://www.cesgranrio.org.br/"
+        }
+      ]
+    },
+    {
+      "id": "queimados-2026",
+      "nome": "Prefeitura de Queimados",
+      "orgao": "Prefeitura Municipal de Queimados",
+      "esfera": "Municipal",
+      "municipio": "Queimados",
+      "banca": "Instituto IAN",
+      "vagas_ac": null,
+      "vagas_total": "11 + CR",
+      "salario": 3429.05,
+      "carga": null,
+      "inscricoes_ate": "2026-11-03",
+      "prova": "2026-11-20",
+      "similaridade": "parecido",
+      "similaridade_nota": "Assistência social municipal (SEMAS). Base de fundamentos e ética igual.",
+      "link": "https://noticias.meupreparatorio.com.br/concursos/concurso-prefeitura-de-queimados-rj-edital-463-vagas-inscricoes-ate-3-11",
+      "eventos": [
+        {
+          "data": "2026-09-09",
+          "status": "aberto",
+          "texto": "Edital 01/2026 (IAN). Assistente Social: 11 + CR, R$ 3.429,05. Também 6 vagas de Assistente Social Escolar.",
+          "fonte": "https://atepassarconcursos.com.br/concurso-prefeitura-queimados-rj-2026/"
+        },
+        {
+          "data": "2026-11-04",
+          "status": "andamento",
+          "texto": "Inscrições encerradas após prorrogação até 03/11. Provas em 20 e 22/11.",
+          "fonte": "https://estrategiaconcursos.com.br/blog/concurso-prefeitura-queimados"
+        },
+        {
+          "data": "2026-11-23",
+          "status": "andamento",
+          "texto": "Gabarito preliminar previsto.",
+          "fonte": "https://noticias.meupreparatorio.com.br/concursos/concurso-prefeitura-de-queimados-rj-edital-463-vagas-inscricoes-ate-3-11"
+        }
       ]
     }
   ]

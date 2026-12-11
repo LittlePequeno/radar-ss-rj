@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Radar SS·RJ · Concursos de Serviço Social</title>
+<meta name="description" content="Concursos de Assistente Social no Rio e região metropolitana, atualizado toda semana.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0a0f12; --panel:#0f171a; --card:#111c1f; --line:#1d2a2e;
+  --t1:#e6f4f1; --t2:#99c9c3; --t3:#6b958f;
+  --a1:#5eead4; --a2:#2dd4bf; --a3:#14b8a6; --a4:#0f766e; --a5:#134e4a; --a6:#0d2a29;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--t1);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--a1)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+header{border-bottom:1px solid var(--line);background:linear-gradient(180deg,#0f2a2b 0%,var(--bg) 100%)}
+.top{padding:40px 0 28px;display:flex;flex-wrap:wrap;gap:24px;align-items:flex-end;justify-content:space-between}
+.eyebrow{font:700 12px Inter;letter-spacing:.2em;color:var(--a1);text-transform:uppercase}
+h1{font:700 44px/1.05 "Space Grotesk",sans-serif;margin:8px 0 6px;letter-spacing:-.02em}
+.sub{color:var(--t2);margin:0}
+.when{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;min-width:270px}
+.when label{display:block;font-size:12px;color:var(--t3);letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
+.when .row{display:flex;gap:8px}
+input[type=date]{flex:1;background:var(--bg);color:var(--t1);border:1px solid var(--line);border-radius:9px;padding:8px 10px;font:500 15px Inter;color-scheme:dark}
+button{font:600 13px Inter;cursor:pointer;border-radius:9px;border:1px solid var(--a4);background:transparent;color:var(--a1);padding:8px 12px}
+button:hover{background:var(--a6)}
+.upd{font-size:12px;color:var(--t3);margin-top:8px}
+.past{display:none;margin-top:8px;font-size:12px;color:#042f2e;background:var(--a1);border-radius:6px;padding:4px 8px;font-weight:600}
+.past.on{display:inline-block}
+
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:24px 0}
+.stat{border-radius:14px;padding:16px 18px;border:1px solid var(--line)}
+.stat b{display:block;font:700 34px "Space Grotesk";line-height:1}
+.stat span{font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.s1{background:var(--a5)} .s1 b{color:#fff} .s1 span{color:#99f6e4}
+.s2{background:#0f3b39} .s2 b{color:#ccfbf1} .s2 span{color:var(--a1)}
+.s3{background:var(--a6)} .s3 b{color:#99f6e4} .s3 span{color:var(--a2)}
+.s4{background:var(--panel)} .s4 b{color:var(--t2)} .s4 span{color:var(--t3)}
+
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:18px}
+.chip{border:1px solid var(--line);background:var(--panel);color:var(--t2);border-radius:99px;padding:7px 14px}
+.chip.on{background:var(--a1);border-color:var(--a1);color:#042f2e}
+select{background:var(--panel);color:var(--t2);border:1px solid var(--line);border-radius:99px;padding:7px 12px;font:600 13px Inter;margin-left:auto}
+
+main{display:grid;grid-template-columns:1fr 330px;gap:24px;padding-bottom:60px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;align-content:start}
+.card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--a4);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.card.aberto{border-left-color:var(--a1)}
+.card.autorizado{border-left-color:var(--a3)}
+.pill{display:inline-block;font:700 11px Inter;letter-spacing:.08em;text-transform:uppercase;border-radius:99px;padding:3px 10px}
+.p-aberto{background:var(--a1);color:#042f2e}
+.p-autorizado{background:var(--a4);color:#ccfbf1}
+.p-andamento{background:var(--a6);color:var(--a1);border:1px solid var(--a4)}
+.p-encerrado{background:transparent;color:var(--t3);border:1px solid var(--line)}
+.card h3{font:700 19px/1.2 "Space Grotesk";margin:6px 0 2px}
+.meta{color:var(--t3);font-size:13px}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;font-size:13px}
+.kv div span{display:block;color:var(--t3);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
+.kv div b{font-weight:600}
+.cd{color:var(--a1);font-size:12px;font-weight:600}
+.sim{display:flex;gap:8px;align-items:center;font-size:12px;color:var(--t2)}
+.dots{letter-spacing:2px;color:var(--a2);font-size:14px}
+.last{font-size:13px;color:var(--t2);background:var(--panel);border-radius:9px;padding:10px 12px}
+.last small{display:block;color:var(--t3);font-size:11px;margin-bottom:2px}
+.acts{display:flex;gap:8px;margin-top:auto}
+.acts a{font:600 13px Inter;text-decoration:none;border-radius:9px;padding:8px 12px;background:var(--a1);color:#042f2e}
+.hist{display:none;border-top:1px solid var(--line);padding-top:10px}
+.hist.on{display:block}
+.ev{position:relative;padding:0 0 10px 16px;font-size:13px;color:var(--t2)}
+.ev:before{content:"";position:absolute;left:3px;top:6px;width:7px;height:7px;border-radius:50%;background:var(--a2)}
+.ev:after{content:"";position:absolute;left:6px;top:15px;bottom:0;width:1px;background:var(--line)}
+.ev:last-child:after{display:none}
+.ev time{color:var(--t3);font-size:11px;display:block}
+.empty{color:var(--t3);padding:30px;border:1px dashed var(--line);border-radius:14px;text-align:center}
+
+aside{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;align-self:start;position:sticky;top:16px}
+aside h2{font:700 17px "Space Grotesk";margin:0 0 12px}
+.news{display:flex;flex-direction:column;gap:12px;max-height:70vh;overflow:auto}
+.news a{color:var(--t1);text-decoration:none}
+.news .it{border-bottom:1px solid var(--line);padding-bottom:10px;font-size:13px}
+.news .it time{color:var(--a2);font-size:11px;font-weight:600;letter-spacing:.06em}
+.news .it b{display:block;font-weight:600;margin:2px 0}
+.news .it p{margin:0;color:var(--t2)}
+footer{color:var(--t3);font-size:12px;border-top:1px solid var(--line);padding:20px 0 40px}
+
+@media (max-width:860px){
+  main{grid-template-columns:1fr}
+  aside{position:static}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  h1{font-size:34px}
+  select{margin-left:0}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap top">
+    <div>
+      <div class="eyebrow">Serviço Social · Rio + região metropolitana</div>
+      <h1>Radar SS·RJ</h1>
+      <p class="sub">Concursos de Assistente Social. Atualizado toda segunda.</p>
+    </div>
+    <div class="when">
+      <label for="d">Ver como estava em</label>
+      <div class="row"><input type="date" id="d"><button id="hoje">Hoje</button></div>
+      <div class="upd" id="upd"></div>
+      <span class="past" id="past">Vendo o passado</span>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <section class="stats">
+    <div class="stat s1"><b id="nA">0</b><span>Inscrições abertas</span></div>
+    <div class="stat s2"><b id="nF">0</b><span>No forno</span></div>
+    <div class="stat s3"><b id="nE">0</b><span>Em andamento</span></div>
+    <div class="stat s4"><b id="nT">0</b><span>No radar</span></div>
+  </section>
+
+  <div class="bar" id="bar">
+    <button class="chip on" data-f="todos">Todos</button>
+    <button class="chip" data-f="aberto">Abertos</button>
+    <button class="chip" data-f="autorizado">No forno</button>
+    <button class="chip" data-f="andamento">Em andamento</button>
+    <select id="esf"><option value="">Todas as esferas</option></select>
+  </div>
+
+  <main>
+    <div class="grid" id="grid"></div>
+    <aside>
+      <h2 id="newsT">Notícias</h2>
+      <div class="news" id="news"></div>
+    </aside>
+  </main>
+
+  <footer>Dados reunidos de sites de concursos e órgãos oficiais. Sempre confira o edital antes de se inscrever.</footer>
+</div>
+
+<script>
+const ST = {
+  previsto:{l:"Previsto",c:"p-encerrado",o:4},
+  autorizado:{l:"No forno",c:"p-autorizado",o:2},
+  aberto:{l:"Inscrições abertas",c:"p-aberto",o:1},
+  andamento:{l:"Em andamento",c:"p-andamento",o:3},
+  encerrado:{l:"Encerrado",c:"p-encerrado",o:5}
+};
+const SIM = {
+  muito:{d:"●●●",l:"muito parecido"},
+  parecido:{d:"●●○",l:"parecido"},
+  pouco:{d:"●○○",l:"pouco parecido"},
+  referencia:{d:"★",l:"referência"}
+};
+let DATA = null, filtro = "todos", esfera = "";
+const $ = s => document.querySelector(s);
+const iso = d => d.toISOString().slice(0,10);
+const hojeISO = () => { const n=new Date(); n.setMinutes(n.getMinutes()-n.getTimezoneOffset()); return iso(n); };
+const br = s => s ? s.split("-").reverse().join("/") : "—";
+const brl = v => v==null ? "—" : "R$ " + v.toLocaleString("pt-BR",{minimumFractionDigits:2});
+const dias = (a,b) => Math.round((new Date(b)-new Date(a))/864e5);
+const esc = s => String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+function estado(c, D){
+  const evs = c.eventos.filter(e=>e.data<=D).sort((a,b)=>a.data.localeCompare(b.data));
+  if(!evs.length) return null;
+  let st = evs[evs.length-1].status;
+  if(st==="aberto" && c.inscricoes_ate && D > c.inscricoes_ate) st = "andamento";
+  return {st, evs, last: evs[evs.length-1]};
+}
+
+function render(){
+  const D = $("#d").value || hojeISO();
+  $("#past").classList.toggle("on", D < hojeISO());
+  const vis = DATA.concursos.map(c=>({c, s:estado(c,D)})).filter(x=>x.s);
+  const cnt = k => vis.filter(x=>x.s.st===k).length;
+  $("#nA").textContent = cnt("aberto");
+  $("#nF").textContent = cnt("autorizado") + cnt("previsto");
+  $("#nE").textContent = cnt("andamento");
+  $("#nT").textContent = vis.length;
+
+  let list = vis.filter(x => (filtro==="todos" || x.s.st===filtro || (filtro==="autorizado" && x.s.st==="previsto")) && (!esfera || x.c.esfera===esfera));
+  list.sort((a,b)=> ST[a.s.st].o - ST[b.s.st].o || b.s.last.data.localeCompare(a.s.last.data));
+
+  $("#grid").innerHTML = list.length ? list.map(({c,s})=>{
+    const st = ST[s.st], sim = SIM[c.similaridade]||SIM.parecido;
+    let cd = "";
+    if(s.st==="aberto" && c.inscricoes_ate){ const n=dias(D,c.inscricoes_ate); cd = `<div class="cd">faltam ${n} dia${n===1?"":"s"}</div>`; }
+    else if(c.prova && c.prova>=D){ const n=dias(D,c.prova); cd = `<div class="cd">prova em ${n} dia${n===1?"":"s"}</div>`; }
+    return `<article class="card ${s.st}">
+      <div><span class="pill ${st.c}">${st.l}</span>
+      <h3>${esc(c.nome)}</h3>
+      <div class="meta">${esc(c.banca||"Banca a definir")} · ${esc(c.esfera)} · ${esc(c.municipio)}</div></div>
+      <div class="kv">
+        <div><span>Vagas AC</span><b>${c.vagas_ac ?? "—"}</b></div>
+        <div><span>Total</span><b>${esc(c.vagas_total ?? "a definir")}</b></div>
+        <div><span>Salário</span><b>${brl(c.salario)}</b></div>
+        <div><span>Carga</span><b>${esc(c.carga ?? "—")}</b></div>
+        <div><span>Inscrições até</span><b>${br(c.inscricoes_ate)}</b>${s.st==="aberto"?cd:""}</div>
+        <div><span>Prova</span><b>${br(c.prova)}</b>${s.st!=="aberto"?cd:""}</div>
+      </div>
+      <div class="sim"><span class="dots">${sim.d}</span> ${sim.l} com a Transpetro</div>
+      <div class="last"><small>${br(s.last.data)}</small>${esc(s.last.texto)}</div>
+      <div class="hist" id="h-${c.id}">${s.evs.slice().reverse().map(e=>`<div class="ev"><time>${br(e.data)}</time>${esc(e.texto)}</div>`).join("")}</div>
+      <div class="acts"><a href="${esc(c.link)}" target="_blank" rel="noopener">Edital / fonte</a><button onclick="document.getElementById('h-${c.id}').classList.toggle('on')">Histórico (${s.evs.length})</button></div>
+    </article>`;
+  }).join("") : `<div class="empty">Nada nesse filtro em ${br(D)}.</div>`;
+
+  const feed = [];
+  DATA.concursos.forEach(c=>c.eventos.forEach(e=>{ if(e.data<=D) feed.push({...e, nome:c.nome}); }));
+  feed.sort((a,b)=>b.data.localeCompare(a.data));
+  $("#newsT").textContent = D===hojeISO() ? "Últimas notícias" : `Notícias até ${br(D)}`;
+  $("#news").innerHTML = feed.slice(0,25).map(e=>`<div class="it"><time>${br(e.data)}</time><a href="${esc(e.fonte)}" target="_blank" rel="noopener"><b>${esc(e.nome)}</b></a><p>${esc(e.texto)}</p></div>`).join("") || `<div class="empty">Sem notícias até essa data.</div>`;
+}
+
+fetch("data/concursos.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{
+  DATA = j;
+  $("#d").value = hojeISO();
+  $("#d").max = hojeISO();
+  $("#upd").textContent = "Atualizado em " + br(j.atualizado_em);
+  [...new Set(j.concursos.map(c=>c.esfera))].sort().forEach(e=>$("#esf").insertAdjacentHTML("beforeend",`<option>${esc(e)}</option>`));
+  render();
+});
+$("#d").addEventListener("change", render);
+$("#hoje").onclick = ()=>{ $("#d").value = hojeISO(); render(); };
+$("#esf").onchange = e=>{ esfera = e.target.value; render(); };
+$("#bar").addEventListener("click", e=>{
+  const b = e.target.closest(".chip"); if(!b) return;
+  document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("on", x===b));
+  filtro = b.dataset.f; render();
+});
+</script>
+</body>
+</html>

@@ -13,6 +13,12 @@ Dono: Pequeno (raphapequeno@gmail.com). Respostas e textos em português, sem tr
 - Tipos: edital publicado (efetivo), concurso autorizado/banca definida, estatais e federais (Petrobras, Transpetro, UFRJ, UFF, UNIRIO, Fiocruz, INSS, EBSERH, CEFET, Marinha etc.).
 - Fora do escopo: processo seletivo temporário/PSS só com análise de currículo.
 
+## Alvos "Eu quero"
+- Concursos com `"quero": true` são prioridade do Pequeno (pode ser cargo de nível médio, como Assistente em Administração).
+- Toda semana, pesquisar novidades específicas de cada alvo (edital, banca, cronograma, vagas).
+- No e-mail: seção "★ Seus alvos" sempre no topo, com o status de cada alvo e o que mudou (ou "sem novidade").
+- O usuário pode pedir pra marcar ou desmarcar alvos: basta mudar o campo `quero`.
+
 ## Atualização semanal (segunda, 8h)
 1. Pesquisar notícias dos últimos 7 a 10 dias (WebSearch, modo extended): "concurso assistente social" + cada município/órgão; pciconcursos, folha dirigida/qconcursos, estratégia, gran, ssparaconcursos.
 2. Para cada novidade confirmada: adicionar um evento `{data, status, texto, fonte}` ao concurso (ou criar o concurso). `data` = data do fato (publicação), não a da pesquisa.

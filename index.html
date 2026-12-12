@@ -52,6 +52,8 @@ main{display:grid;grid-template-columns:1fr 330px;gap:24px;padding-bottom:60px}
 .card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--a4);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:12px}
 .card.aberto{border-left-color:var(--a1)}
 .card.autorizado{border-left-color:var(--a3)}
+.card.quero{border:2px solid var(--a1);box-shadow:0 0 0 4px rgba(94,234,212,.08)}
+.want{display:inline-block;font:700 11px Inter;letter-spacing:.08em;text-transform:uppercase;border-radius:99px;padding:3px 10px;background:#fff;color:#042f2e;margin-left:6px}
 .pill{display:inline-block;font:700 11px Inter;letter-spacing:.08em;text-transform:uppercase;border-radius:99px;padding:3px 10px}
 .p-aberto{background:var(--a1);color:#042f2e}
 .p-autorizado{background:var(--a4);color:#ccfbf1}
@@ -124,6 +126,7 @@ footer{color:var(--t3);font-size:12px;border-top:1px solid var(--line);padding:2
 
   <div class="bar" id="bar">
     <button class="chip on" data-f="todos">Todos</button>
+    <button class="chip" data-f="quero">★ Eu quero</button>
     <button class="chip" data-f="aberto">Abertos</button>
     <button class="chip" data-f="autorizado">No forno</button>
     <button class="chip" data-f="andamento">Em andamento</button>
@@ -182,16 +185,16 @@ function render(){
   $("#nE").textContent = cnt("andamento");
   $("#nT").textContent = vis.length;
 
-  let list = vis.filter(x => (filtro==="todos" || x.s.st===filtro || (filtro==="autorizado" && x.s.st==="previsto")) && (!esfera || x.c.esfera===esfera));
-  list.sort((a,b)=> ST[a.s.st].o - ST[b.s.st].o || b.s.last.data.localeCompare(a.s.last.data));
+  let list = vis.filter(x => (filtro==="todos" || (filtro==="quero" && x.c.quero) || x.s.st===filtro || (filtro==="autorizado" && x.s.st==="previsto")) && (!esfera || x.c.esfera===esfera));
+  list.sort((a,b)=> (b.c.quero?1:0)-(a.c.quero?1:0) || ST[a.s.st].o - ST[b.s.st].o || b.s.last.data.localeCompare(a.s.last.data));
 
   $("#grid").innerHTML = list.length ? list.map(({c,s})=>{
     const st = ST[s.st], sim = SIM[c.similaridade]||SIM.parecido;
     let cd = "";
     if(s.st==="aberto" && c.inscricoes_ate){ const n=dias(D,c.inscricoes_ate); cd = `<div class="cd">faltam ${n} dia${n===1?"":"s"}</div>`; }
     else if(c.prova && c.prova>=D){ const n=dias(D,c.prova); cd = `<div class="cd">prova em ${n} dia${n===1?"":"s"}</div>`; }
-    return `<article class="card ${s.st}">
-      <div><span class="pill ${st.c}">${st.l}</span>
+    return `<article class="card ${s.st}${c.quero?" quero":""}">
+      <div><span class="pill ${st.c}">${st.l}</span>${c.quero?'<span class="want">★ Eu quero</span>':""}
       <h3>${esc(c.nome)}</h3>
       <div class="meta">${esc(c.banca||"Banca a definir")} · ${esc(c.esfera)} · ${esc(c.municipio)}</div></div>
       <div class="kv">

@@ -2,6 +2,32 @@
   "atualizado_em": "2026-12-12",
   "concursos": [
     {
+      "id": "unirio-assist-adm",
+      "quero": true,
+      "nome": "UNIRIO · Assistente em Administração",
+      "orgao": "Universidade Federal do Estado do RJ (nível médio, nível D)",
+      "esfera": "Federal",
+      "municipio": "Rio de Janeiro",
+      "banca": null,
+      "vagas_ac": null,
+      "vagas_total": "a definir",
+      "salario": 3181.39,
+      "carga": "40h",
+      "inscricoes_ate": null,
+      "prova": null,
+      "similaridade": "pouco",
+      "similaridade_nota": "Prova administrativa: português, informática, Lei 8.112, Lei 11.091, Lei 9.784, ética e administração pública.",
+      "link": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-destina-13-5-mil-vagas-as-universidades-federais-para-ampliar-cursos-e-fortalecer-instituicoes",
+      "eventos": [
+        {
+          "data": "2026-12-09",
+          "status": "previsto",
+          "texto": "Portaria MEC 845/2026 manda códigos de vaga de técnico para a UNIRIO. Sem edital ainda. Salário: R$ 3.181,39 + incentivo por graduação + auxílio-alimentação R$ 1.192.",
+          "fonte": "https://maisminas.com.br/educacao/governo-federal-publica-portarias-distribuindo-13-522-vagas-para-universidades-federais-veja-o-ranking-por-universidade/"
+        }
+      ]
+    },
+    {
       "id": "smas-rio",
       "nome": "SMAS Rio",
       "orgao": "Secretaria Municipal de Assistência Social",

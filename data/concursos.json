@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-11",
+  "atualizado_em": "2026-12-12",
   "concursos": [
     {
       "id": "smas-rio",
@@ -239,6 +239,31 @@
           "status": "andamento",
           "texto": "Gabarito preliminar previsto.",
           "fonte": "https://noticias.meupreparatorio.com.br/concursos/concurso-prefeitura-de-queimados-rj-edital-463-vagas-inscricoes-ate-3-11"
+        }
+      ]
+    },
+    {
+      "id": "federais-rj-mec-845",
+      "nome": "Universidades federais do RJ (UFRJ, UFF, UFRRJ, UNIRIO)",
+      "orgao": "MEC · Portaria nº 845/2026",
+      "esfera": "Federal",
+      "municipio": "Rio de Janeiro e região",
+      "banca": null,
+      "vagas_ac": null,
+      "vagas_total": "709 códigos de técnico (todos os cargos)",
+      "salario": 4967.04,
+      "carga": "40h",
+      "inscricoes_ate": null,
+      "prova": null,
+      "similaridade": "parecido",
+      "similaridade_nota": "Se abrir para Assistente Social: fundamentos, questão social, educação superior e PNAES.",
+      "link": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-destina-13-5-mil-vagas-as-universidades-federais-para-ampliar-cursos-e-fortalecer-instituicoes",
+      "eventos": [
+        {
+          "data": "2026-12-09",
+          "status": "previsto",
+          "texto": "Portaria MEC 845/2026 distribui códigos de vaga de técnico-administrativo (UFRJ 300, UFF 274). Sem edital. Não confirmado se há vaga de Assistente Social.",
+          "fonte": "https://maisminas.com.br/educacao/governo-federal-publica-portarias-distribuindo-13-522-vagas-para-universidades-federais-veja-o-ranking-por-universidade/"
         }
       ]
     }

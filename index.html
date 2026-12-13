@@ -3,6 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Radar SS·RJ · Concursos de Serviço Social</title>
+<meta name="description" content="Concursos de Assistente Social no Rio e região metropolitana, atualizado toda semana.">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -10,294 +12,162 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Radar SS">
 <meta name="theme-color" content="#0f2a2b">
-<title>Radar SS·RJ · Concursos de Serviço Social</title>
-<meta name="description" content="Concursos de Assistente Social no Rio e região metropolitana, atualizado toda semana.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --bg:#0a0f12; --panel:#0f171a; --card:#111c1f; --line:#1d2a2e;
-  --t1:#e6f4f1; --t2:#99c9c3; --t3:#6b958f;
-  --a1:#5eead4; --a2:#2dd4bf; --a3:#14b8a6; --a4:#0f766e; --a5:#134e4a; --a6:#0d2a29;
-}
+:root{--bg:#0a0f12;--panel:#0f171a;--card:#111c1f;--line:#1d2a2e;--t1:#e6f4f1;--t2:#99c9c3;--t3:#6b958f;--a1:#5eead4;--a2:#2dd4bf;--a3:#14b8a6;--a4:#0f766e;--a5:#134e4a;--a6:#0d2a29}
 *{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
 html,body{margin:0;background:var(--bg);color:var(--t1);font:15px/1.5 Inter,system-ui,sans-serif}
+body{-webkit-tap-highlight-color:transparent}
 a{color:var(--a1)}
-.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-header{border-bottom:1px solid var(--line);background:linear-gradient(180deg,#0f2a2b 0%,var(--bg) 100%)}
-.top{padding-top:40px;padding-bottom:28px;display:flex;flex-wrap:wrap;gap:24px;align-items:flex-end;justify-content:space-between}
-.eyebrow{font:700 12px Inter;letter-spacing:.2em;color:var(--a1);text-transform:uppercase}
-h1{font:700 44px/1.05 "Space Grotesk",sans-serif;margin:8px 0 6px;letter-spacing:-.02em}
-.sub{color:var(--t2);margin:0}
-.when{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:14px 16px;min-width:270px}
-.when label{display:block;font-size:12px;color:var(--t3);letter-spacing:.08em;text-transform:uppercase;margin-bottom:6px}
-.when .row{display:flex;gap:8px}
-input[type=date]{flex:1;background:var(--bg);color:var(--t1);border:1px solid var(--line);border-radius:9px;padding:8px 10px;font:500 15px Inter;color-scheme:dark}
-button{font:600 13px Inter;cursor:pointer;border-radius:9px;border:1px solid var(--a4);background:transparent;color:var(--a1);padding:8px 12px}
-button:hover{background:var(--a6)}
-.upd{font-size:12px;color:var(--t3);margin-top:8px}
-.past{display:none;margin-top:8px;font-size:12px;color:#042f2e;background:var(--a1);border-radius:6px;padding:4px 8px;font-weight:600}
-.past.on{display:inline-block}
+button{font-family:inherit}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+header{background:linear-gradient(180deg,#0f2a2b 0%,var(--bg) 100%);padding-top:calc(env(safe-area-inset-top) + 8px)}
+.nav{display:flex;gap:6px;padding:10px 0 0}
+.nav a{font:600 13px Inter;text-decoration:none;color:var(--t2);border:1px solid var(--line);border-radius:99px;padding:6px 14px}
+.nav a.on{background:var(--a1);color:#042f2e;border-color:var(--a1)}
+.top{display:flex;justify-content:space-between;align-items:flex-end;padding:18px 0 14px;gap:12px}
+.eyebrow{font:700 11px Inter;letter-spacing:.18em;color:var(--a1);text-transform:uppercase}
+h1{font:700 32px/1.05 "Space Grotesk",sans-serif;margin:6px 0 2px;letter-spacing:-.02em}
+.upd{font-size:12px;color:var(--t3)}
+.icon{background:var(--panel);border:1px solid var(--line);color:var(--t2);border-radius:12px;width:42px;height:42px;display:grid;place-items:center;cursor:pointer;flex:none}
+.icon.on{border-color:var(--a1);color:var(--a1)}
+.icon svg{width:20px;height:20px}
+.when{display:none;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:12px;align-items:center;gap:10px;flex-wrap:wrap}
+.when.on{display:flex}
+.when label{font-size:12px;color:var(--t3)}
+.when input{flex:1;min-width:150px;background:var(--bg);color:var(--t1);border:1px solid var(--line);border-radius:9px;padding:8px 10px;font:500 16px Inter;color-scheme:dark}
+.when button{background:transparent;border:1px solid var(--a4);color:var(--a1);border-radius:9px;padding:8px 12px;font:600 13px Inter;cursor:pointer}
+.past{display:none;width:100%;font-size:12px;color:#042f2e;background:var(--a1);border-radius:6px;padding:3px 8px;font-weight:600}
+.past.on{display:block}
 
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:24px 0}
-.stat{border-radius:14px;padding:16px 18px;border:1px solid var(--line)}
-.stat b{display:block;font:700 34px "Space Grotesk";line-height:1}
-.stat span{font-size:12px;letter-spacing:.1em;text-transform:uppercase}
-.s1{background:var(--a5)} .s1 b{color:#fff} .s1 span{color:#99f6e4}
-.s2{background:#0f3b39} .s2 b{color:#ccfbf1} .s2 span{color:var(--a1)}
-.s3{background:var(--a6)} .s3 b{color:#99f6e4} .s3 span{color:var(--a2)}
-.s4{background:var(--panel)} .s4 b{color:var(--t2)} .s4 span{color:var(--t3)}
+.seg{display:flex;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:4px;gap:4px;position:sticky;top:0;z-index:5;margin-bottom:14px}
+.seg button{flex:1;background:transparent;border:0;color:var(--t2);border-radius:9px;padding:9px 4px;font:600 13px Inter;cursor:pointer;white-space:nowrap}
+.seg button span{font-weight:500;color:var(--t3);margin-left:3px}
+.seg button.on{background:var(--a1);color:#042f2e}
+.seg button.on span{color:#0f5f56}
 
-.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:18px}
-.chip{border:1px solid var(--line);background:var(--panel);color:var(--t2);border-radius:99px;padding:7px 14px}
-.chip.on{background:var(--a1);border-color:var(--a1);color:#042f2e}
-select{background:var(--panel);color:var(--t2);border:1px solid var(--line);border-radius:99px;padding:7px 12px;font:600 13px Inter;margin-left:auto}
-
-main{display:grid;grid-template-columns:1fr 330px;gap:24px;padding-bottom:60px}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px;align-content:start}
-.card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--a4);border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:12px}
+.list{display:flex;flex-direction:column;gap:10px}
+.card{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--a4);border-radius:14px;padding:14px 14px 12px;cursor:pointer}
 .card.aberto{border-left-color:var(--a1)}
-.card.autorizado{border-left-color:var(--a3)}
-.card.quero{border:2px solid var(--a1);box-shadow:0 0 0 4px rgba(94,234,212,.08)}
-.want{display:inline-block;font:700 11px Inter;letter-spacing:.08em;text-transform:uppercase;border-radius:99px;padding:3px 10px;background:#fff;color:#042f2e;margin-left:6px}
-.pill{display:inline-block;font:700 11px Inter;letter-spacing:.08em;text-transform:uppercase;border-radius:99px;padding:3px 10px}
+.card.quero{border-color:var(--a1);border-left-width:4px}
+.card.planob{border-left-style:dashed}
+.row1{display:flex;gap:6px;align-items:center;flex-wrap:wrap}
+.pill{display:inline-block;font:700 10px Inter;letter-spacing:.08em;text-transform:uppercase;border-radius:99px;padding:3px 9px}
 .p-aberto{background:var(--a1);color:#042f2e}
 .p-autorizado{background:var(--a4);color:#ccfbf1}
 .p-andamento{background:var(--a6);color:var(--a1);border:1px solid var(--a4)}
-.p-encerrado{background:transparent;color:var(--t3);border:1px solid var(--line)}
-.card h3{font:700 19px/1.2 "Space Grotesk";margin:6px 0 2px}
-.meta{color:var(--t3);font-size:13px}
-.kv{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;font-size:13px}
-.kv div span{display:block;color:var(--t3);font-size:11px;letter-spacing:.06em;text-transform:uppercase}
-.kv div b{font-weight:600}
-.cd{color:var(--a1);font-size:12px;font-weight:600}
-.sim{display:flex;gap:8px;align-items:center;font-size:12px;color:var(--t2)}
-.dots{letter-spacing:2px;color:var(--a2);font-size:14px}
-.last{font-size:13px;color:var(--t2);background:var(--panel);border-radius:9px;padding:10px 12px}
-.last small{display:block;color:var(--t3);font-size:11px;margin-bottom:2px}
-.acts{display:flex;gap:8px;margin-top:auto}
-.acts a{font:600 13px Inter;text-decoration:none;border-radius:9px;padding:8px 12px;background:var(--a1);color:#042f2e}
-.hist{display:none;border-top:1px solid var(--line);padding-top:10px}
-.hist.on{display:block}
-.ev{position:relative;padding:0 0 10px 16px;font-size:13px;color:var(--t2)}
-.ev:before{content:"";position:absolute;left:3px;top:6px;width:7px;height:7px;border-radius:50%;background:var(--a2)}
-.ev:after{content:"";position:absolute;left:6px;top:15px;bottom:0;width:1px;background:var(--line)}
-.ev:last-child:after{display:none}
+.p-previsto,.p-encerrado{background:transparent;color:var(--t3);border:1px solid var(--line)}
+.star{margin-left:auto;font-size:18px;color:var(--a1);line-height:1}
+.card h3{font:700 17px/1.25 "Space Grotesk";margin:8px 0 2px}
+.meta{color:var(--t2);font-size:13px}
+.due{margin-top:8px;font-size:13px;font-weight:600;color:var(--a1)}
+.due.soft{color:var(--t3);font-weight:500}
+.more{display:none;margin-top:12px;border-top:1px solid var(--line);padding-top:12px;cursor:default}
+.card.open .more{display:block}
+.kv{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;font-size:13px;margin-bottom:10px}
+.kv span{display:block;color:var(--t3);font-size:10px;letter-spacing:.08em;text-transform:uppercase}
+.kv b{font-weight:600}
+.note{font-size:13px;color:var(--t2);margin-bottom:10px;display:flex;gap:8px;align-items:flex-start}
+.note b{flex:none;font:700 10px Inter;letter-spacing:.06em;text-transform:uppercase;border-radius:6px;padding:3px 7px}
+.v-sim{background:var(--a1);color:#042f2e}.v-talvez{background:var(--a4);color:#ccfbf1}.v-nao{color:var(--t3);border:1px solid var(--line)}.v-avaliar,.v-ss{background:var(--a6);color:var(--a1)}
+.ev{position:relative;padding:0 0 8px 16px;font-size:13px;color:var(--t2)}
+.ev:before{content:"";position:absolute;left:3px;top:7px;width:7px;height:7px;border-radius:50%;background:var(--a2)}
 .ev time{color:var(--t3);font-size:11px;display:block}
-.empty{color:var(--t3);padding:30px;border:1px dashed var(--line);border-radius:14px;text-align:center}
+.acts{display:flex;gap:8px;margin-top:6px}
+.acts a,.acts button{font:700 13px Inter;text-decoration:none;border-radius:9px;padding:9px 12px;cursor:pointer}
+.acts a{background:var(--a1);color:#042f2e}
+.qbtn{background:transparent;border:1px solid var(--line);color:var(--t2)}
+.qbtn.on{background:#fff;border-color:#fff;color:#042f2e}
+.rec{font-size:12px;color:var(--t1);background:var(--a6);border:1px solid var(--a4);border-radius:9px;padding:6px 9px;margin-top:8px}
+.rec b{color:var(--a1)}
+.empty{color:var(--t3);padding:26px 16px;border:1px dashed var(--line);border-radius:14px;text-align:center;font-size:14px}
+.showmore{background:transparent;border:1px dashed var(--line);color:var(--t2);border-radius:12px;padding:11px;font:600 13px Inter;cursor:pointer;width:100%}
 
-aside{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px;align-self:start;position:sticky;top:16px}
-aside h2{font:700 17px "Space Grotesk";margin:0 0 12px}
-.news{display:flex;flex-direction:column;gap:12px;max-height:70vh;overflow:auto}
-.news a{color:var(--t1);text-decoration:none}
-.news .it{border-bottom:1px solid var(--line);padding-bottom:10px;font-size:13px}
-.news .it time{color:var(--a2);font-size:11px;font-weight:600;letter-spacing:.06em}
-.news .it b{display:block;font-weight:600;margin:2px 0}
-.news .it p{margin:0;color:var(--t2)}
-footer{color:var(--t3);font-size:12px;border-top:1px solid var(--line);padding:20px 0 40px}
+.news{margin:22px 0}
+.news h2{font:700 17px "Space Grotesk";margin:0 0 8px}
+.it{border-bottom:1px solid var(--line);padding:9px 0;font-size:13px}
+.it time{color:var(--a2);font-size:11px;font-weight:700}
+.it b{display:block;font-weight:600}
+.it p{margin:0;color:var(--t2)}
+.it a{color:var(--t1);text-decoration:none}
 
-
-.plan{margin:24px 0 0;background:var(--panel);border:1px solid var(--line);border-radius:14px}
-.plan summary{cursor:pointer;list-style:none;padding:16px 18px;font:700 17px "Space Grotesk";display:flex;justify-content:space-between;align-items:center}
-.plan summary::-webkit-details-marker{display:none}
-.plan summary span{font:600 12px Inter;color:var(--a1)}
-.plan .in{padding:0 18px 18px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
-.plan h4{margin:0 0 8px;font:700 12px Inter;letter-spacing:.1em;text-transform:uppercase;color:var(--a1)}
-.plan .box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;font-size:13px;color:var(--t2)}
-.plan table{width:100%;border-collapse:collapse;font-size:13px}
-.plan td{padding:4px 0;border-bottom:1px solid var(--line);vertical-align:top}
-.plan td:first-child{color:var(--t1);font-weight:600;width:42%}
-.plan ol{margin:0;padding-left:18px}.plan li{margin:4px 0}
-.big{font:700 22px/1.2 "Space Grotesk";color:var(--t1);margin:2px 0 6px}
-.tb{display:inline-block;font:700 11px Inter;letter-spacing:.08em;text-transform:uppercase;border-radius:99px;padding:3px 10px;margin-left:6px;border:1px solid var(--line);color:var(--t2)}
-.fv{display:flex;gap:8px;align-items:flex-start;font-size:12px;color:var(--t2)}
-.fv b{flex:none;font:700 11px Inter;letter-spacing:.06em;text-transform:uppercase;border-radius:6px;padding:3px 8px}
-.v-sim{background:var(--a1);color:#042f2e}.v-talvez{background:var(--a4);color:#ccfbf1}.v-nao{background:transparent;color:var(--t3);border:1px solid var(--line)}.v-avaliar{background:var(--a6);color:var(--a1)}
-.card.planob{border-left-style:dashed}
-@media (max-width:860px){.plan .in{grid-template-columns:1fr}}
-
-header{padding-top:env(safe-area-inset-top)}
-.nav{display:flex;gap:6px;padding:14px 0 0}
-.nav a{font:600 13px Inter;text-decoration:none;color:var(--t2);border:1px solid var(--line);border-radius:99px;padding:6px 14px}
-.nav a.on{background:var(--a1);color:#042f2e;border-color:var(--a1)}
-.qbtn{margin-left:auto;border-color:var(--line);color:var(--t2)}
-.qbtn.on{background:#fff;color:#042f2e;border-color:#fff}
-.rec{display:flex;gap:8px;align-items:flex-start;font-size:12px;color:var(--t1);background:var(--a6);border:1px solid var(--a4);border-radius:9px;padding:8px 10px}
-.rec b{flex:none;color:var(--a1);font:700 11px Inter;letter-spacing:.06em;text-transform:uppercase}
-.toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translateX(-50%);max-width:min(560px,92vw);background:#fff;color:#042f2e;border-radius:12px;padding:12px 14px;font-size:13px;box-shadow:0 10px 30px rgba(0,0,0,.4);display:none;z-index:9}
+.toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translateX(-50%);width:min(520px,92vw);background:#fff;color:#042f2e;border-radius:12px;padding:12px 14px;font-size:13px;box-shadow:0 10px 30px rgba(0,0,0,.4);display:none;z-index:30}
 .toast.on{display:block}
 .toast a{color:#0f766e;font-weight:700}
 .toast button{float:right;background:none;border:0;font-size:18px;line-height:1;cursor:pointer;color:#042f2e;padding:0 0 0 10px}
-
-/* ===== mobile app ===== */
-html{-webkit-text-size-adjust:100%}
-body{-webkit-tap-highlight-color:transparent}
+footer{color:var(--t3);font-size:12px;border-top:1px solid var(--line);padding:18px 0 30px}
 .tabbar{display:none}
 @media (max-width:700px){
   body{padding-bottom:calc(74px + env(safe-area-inset-bottom))}
   .nav{display:none}
-  header{padding-top:calc(env(safe-area-inset-top) + 6px)}
-  .wrap{padding-left:16px;padding-right:16px}
-  .top{padding-top:14px !important;padding-bottom:16px !important;gap:12px}
-  h1{font-size:30px !important}
-  .eyebrow{font-size:10px;letter-spacing:.16em}
-  .sub{font-size:13px}
-  input,select{font-size:16px !important}
   .tabbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(10,15,18,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:8px 24px calc(8px + env(safe-area-inset-bottom))}
   .tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:var(--t3);font:600 11px Inter;padding:4px 0}
   .tabbar a svg{width:24px;height:24px}
   .tabbar a.on{color:var(--a1)}
-  .toast{bottom:calc(84px + env(safe-area-inset-bottom)) !important}
-}
-
-@media (max-width:700px){
-  .when{min-width:0;width:100%;padding:10px 12px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-  .when label{margin:0;font-size:10px}
-  .when .row{flex:1;min-width:200px}
-  .when .upd{margin:0;width:100%}
-  .plan{margin-top:14px}
-  .plan summary{padding:13px 14px;font-size:15px}
-  .plan .in{padding:0 12px 12px}
-  .stats{grid-template-columns:repeat(4,1fr) !important;gap:6px;margin:14px 0}
-  .stat{padding:10px 6px;text-align:center;border-radius:12px}
-  .stat b{font-size:24px}
-  .stat span{font-size:9px;letter-spacing:.04em;display:block;line-height:1.2;margin-top:4px}
-  .bar{flex-wrap:nowrap;overflow-x:auto;margin:0 -16px 14px;padding:2px 16px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
-  .bar::-webkit-scrollbar{display:none}
-  .chip{flex:none;white-space:nowrap;padding:8px 14px}
-  select#esf{flex:none;margin-left:0}
-  main{gap:14px;padding-bottom:20px}
-  .grid{grid-template-columns:1fr;gap:10px}
-  .card{padding:14px;gap:10px;border-radius:14px}
-  .card h3{font-size:18px}
-  .kv{grid-template-columns:1fr 1fr 1fr;gap:6px 10px;font-size:13px}
-  .kv div.nil{display:none}
-  .last{font-size:12px;padding:8px 10px}
-  .acts{flex-wrap:wrap;gap:6px}
-  .acts a,.acts button{padding:8px 11px;font-size:12px}
-  aside{padding:0;border:0;background:none;position:static}
-  aside h2{display:none}
-  aside details{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:12px 14px}
-  aside summary{font:700 15px "Space Grotesk";cursor:pointer}
-  .news{max-height:none;margin-top:10px}
-}
-@media (min-width:701px){aside details>summary{display:none}}
-
-@media (max-width:860px){
-  main{grid-template-columns:1fr}
-  aside{position:static}
-  .stats{grid-template-columns:repeat(2,1fr)}
-  h1{font-size:34px}
-  select{margin-left:0}
+  .toast{bottom:calc(84px + env(safe-area-inset-bottom))}
+  .seg{top:env(safe-area-inset-top)}
 }
 </style>
 </head>
 <body>
 <header>
-  <div class="wrap"><nav class="nav"><a href="index.html" class="on">Radar</a><a href="estudos.html">Estudos</a></nav></div>
-  <div class="wrap top">
-    <div>
-      <div class="eyebrow">Serviço Social · Rio + região metropolitana</div>
-      <h1>Radar SS·RJ</h1>
-      <p class="sub">Serviço Social em primeiro. Plano B: nível médio ou qualquer graduação, se passar no filtro. Atualizado toda segunda.</p>
+  <div class="wrap">
+    <nav class="nav"><a href="index.html" class="on">Radar</a><a href="estudos.html">Estudos</a></nav>
+    <div class="top">
+      <div>
+        <div class="eyebrow">Serviço Social · Rio</div>
+        <h1>Radar</h1>
+        <div class="upd" id="upd"></div>
+      </div>
+      <button class="icon" id="clock" title="Ver como estava em outra data"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></button>
     </div>
-    <div class="when">
+    <div class="when" id="when">
       <label for="d">Ver como estava em</label>
-      <div class="row"><input type="date" id="d"><button id="hoje">Hoje</button></div>
-      <div class="upd" id="upd"></div>
-      <span class="past" id="past">Vendo o passado</span>
+      <input type="date" id="d"><button id="hoje">Hoje</button>
+      <span class="past" id="past">Você está vendo o passado</span>
     </div>
   </div>
 </header>
 
 <div class="wrap">
-  <details class="plan" open>
-    <summary>Meu plano 2027 <span>mostrar / esconder</span></summary>
-    <div class="in">
-      <div class="box"><h4>Meta</h4>
-        <div class="big">Passar em Serviço Social</div>
-        Fazer de 4 a 6 provas de Serviço Social no Rio. Alvo principal: SMAS Rio (FGV).
-        <h4 style="margin-top:14px">Ordem do ano</h4>
-        <ol><li>Jan a mar: fundamentos, ética, SUAS</li><li>Abr a jun: políticas sociais</li><li>Jul a set: provas FGV e Cesgranrio</li><li>Out a dez: revisão e edital aberto</li></ol>
-      </div>
-      <div class="box"><h4>Rotina · 1h por dia</h4>
-        <table>
-          <tr><td>Seg, Ter, Qua</td><td>Específicas de SS: 20 min teoria + 40 min questões</td></tr>
-          <tr><td>Qui</td><td>Legislação social (SUAS, LOAS, ECA, 8.662)</td></tr>
-          <tr><td>Sex</td><td>Português</td></tr>
-          <tr><td>Sáb (2h)</td><td>Prova antiga cronometrada + correção</td></tr>
-          <tr><td>Dom</td><td>Folga</td></tr>
-        </table>
-      </div>
-      <div class="box"><h4>Filtro do Plano B</h4>
-        Só faz concurso de nível médio ou qualquer graduação se:
-        <ol><li>A lotação é no Rio</li><li>Metade da prova é o que você já estuda (português, informática, raciocínio, administração)</li><li>Não tem direito pesado (tributário, aduaneiro, civil)</li></ol>
-        Passou? Estuda só o que falta até a prova, sem largar o Serviço Social.
-      </div>
-    </div>
-  </details>
-
-  <section class="stats">
-    <div class="stat s1"><b id="nA">0</b><span>Inscrições abertas</span></div>
-    <div class="stat s2"><b id="nF">0</b><span>No forno</span></div>
-    <div class="stat s3"><b id="nE">0</b><span>Em andamento</span></div>
-    <div class="stat s4"><b id="nT">0</b><span>No radar</span></div>
-  </section>
-
-  <div class="bar" id="bar">
-    <button class="chip on" data-f="todos">Todos</button>
-    <button class="chip" data-f="quero">★ Eu quero</button>
-    <button class="chip" data-f="ss">Serviço Social</button>
-    <button class="chip" data-f="planob">Plano B</button>
-    <button class="chip" data-f="aberto">Abertos</button>
-    <button class="chip" data-f="autorizado">No forno</button>
-    <button class="chip" data-f="andamento">Em andamento</button>
-    <select id="esf"><option value="">Todas as esferas</option></select>
+  <div class="seg" id="seg">
+    <button data-v="mim">Pra mim<span id="cMim"></span></button>
+    <button data-v="ss">Serviço Social<span id="cSs"></span></button>
+    <button data-v="planob">Plano B<span id="cPb"></span></button>
   </div>
+  <div class="list" id="list"></div>
 
-  <main>
-    <div class="grid" id="grid"></div>
-    <aside>
-      <h2 id="newsT">Notícias</h2>
-      <details id="newsD" open><summary id="newsS">Últimas notícias</summary><div class="news" id="news"></div></details>
-    </aside>
-  </main>
-
-  <div class="toast" id="toast"></div>
-<nav class="tabbar">
-  <a href="index.html" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 18 6"/></svg>Radar</a>
-  <a href="estudos.html" class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 8h6"/></svg>Estudos</a>
-</nav>
-
-  <footer>Dados reunidos de sites de concursos e órgãos oficiais. Sempre confira o edital antes de se inscrever.</footer>
+  <section class="news">
+    <h2 id="newsT">Novidades</h2>
+    <div id="news"></div>
+  </section>
+  <footer>Dados de sites de concursos e órgãos oficiais. Confira sempre o edital.</footer>
 </div>
 
+<div class="toast" id="toast"></div>
+<nav class="tabbar">
+  <a href="index.html" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 18 6"/></svg>Radar</a>
+  <a href="estudos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 8h6"/></svg>Estudos</a>
+</nav>
+
 <script>
-const ST = {
-  previsto:{l:"Previsto",c:"p-encerrado",o:4},
-  autorizado:{l:"No forno",c:"p-autorizado",o:2},
-  aberto:{l:"Inscrições abertas",c:"p-aberto",o:1},
-  andamento:{l:"Em andamento",c:"p-andamento",o:3},
-  encerrado:{l:"Encerrado",c:"p-encerrado",o:5}
-};
-const SIM = {
-  muito:{d:"●●●",l:"muito parecido"},
-  parecido:{d:"●●○",l:"parecido"},
-  pouco:{d:"●○○",l:"pouco parecido"},
-  referencia:{d:"★",l:"referência"}
-};
+const ST = {previsto:{l:"Previsto",o:4},autorizado:{l:"No forno",o:2},aberto:{l:"Inscrições abertas",o:1},andamento:{l:"Em andamento",o:3},encerrado:{l:"Encerrado",o:5}};
+const SIM = {muito:"Muito parecido com a Transpetro",parecido:"Parecido com a Transpetro",pouco:"Pouco parecido com a Transpetro",referencia:"Concurso de referência"};
 const FV = {sim:"Faz",talvez:"Talvez",nao:"Não faz",avaliar:"Avaliar"};
-const store = {get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d;}catch(e){return d;}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}};
-const effQ = c => { const l = store.get("radar-quero", {}); return c.id in l ? l[c.id] : !!c.quero; };
-let DATA = null, filtro = "todos", esfera = "";
 const $ = s => document.querySelector(s);
-const iso = d => d.toISOString().slice(0,10);
-const hojeISO = () => { const n=new Date(); n.setMinutes(n.getMinutes()-n.getTimezoneOffset()); return iso(n); };
+const store = {get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d;}catch(e){return d;}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}};
+const pad = n => String(n).padStart(2,"0");
+const hojeISO = () => { const n = new Date(); return `${n.getFullYear()}-${pad(n.getMonth()+1)}-${pad(n.getDate())}`; };
 const br = s => s ? s.split("-").reverse().join("/") : "—";
-const brl = v => v==null ? "—" : "R$ " + v.toLocaleString("pt-BR",{minimumFractionDigits:2});
+const brl = v => v==null ? null : "R$ " + v.toLocaleString("pt-BR",{minimumFractionDigits:2});
 const dias = (a,b) => Math.round((new Date(b)-new Date(a))/864e5);
-const esc = s => String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const esc = s => String(s ?? "").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const effQ = c => { const l = store.get("radar-quero", {}); return c.id in l ? l[c.id] : !!c.quero; };
+const trilha = c => c.trilha || "ss";
+let DATA = null, view = store.get("radar-view", "mim"), showAll = false, openId = null;
 
 function estado(c, D){
   const evs = c.eventos.filter(e=>e.data<=D).sort((a,b)=>a.data.localeCompare(b.data));
@@ -306,77 +176,90 @@ function estado(c, D){
   if(st==="aberto" && c.inscricoes_ate && D > c.inscricoes_ate) st = "andamento";
   return {st, evs, last: evs[evs.length-1]};
 }
+const ativo = s => ["aberto","autorizado","previsto"].includes(s.st);
+
+function card(c, s, D){
+  const q = effQ(c);
+  const meta = [c.banca || "Banca a definir", brl(c.salario), c.vagas_total && c.vagas_total !== "a definir" ? c.vagas_total + " vagas" : null].filter(Boolean).join(" · ");
+  let due = `<div class="due soft">Sem data de edital</div>`;
+  if(s.st==="aberto" && c.inscricoes_ate){ const n = dias(D,c.inscricoes_ate); due = `<div class="due">Inscrições até ${br(c.inscricoes_ate)} · faltam ${n} dia${n===1?"":"s"}</div>`; }
+  else if(c.prova && c.prova >= D){ const n = dias(D,c.prova); due = `<div class="due">Prova em ${br(c.prova)} · faltam ${n} dia${n===1?"":"s"}</div>`; }
+  else if(s.st==="andamento" || s.st==="encerrado"){ due = `<div class="due soft">${esc(s.last.texto)}</div>`; }
+  const kv = [["Vagas AC",c.vagas_ac],["Total",c.vagas_total],["Salário",brl(c.salario)],["Carga",c.carga],["Inscrições até",c.inscricoes_ate&&br(c.inscricoes_ate)],["Prova",c.prova&&br(c.prova)]]
+    .filter(x=>x[1]!=null && x[1]!=="").map(x=>`<div><span>${x[0]}</span><b>${esc(x[1])}</b></div>`).join("");
+  const nota = trilha(c)==="planob" && c.filtro
+    ? `<div class="note"><b class="v-${c.filtro.veredito}">${FV[c.filtro.veredito]}</b><span>${esc(c.filtro.nota)}</span></div>`
+    : (SIM[c.similaridade] ? `<div class="note"><b class="v-ss">${c.similaridade==="pouco"?"●○○":c.similaridade==="muito"?"●●●":c.similaridade==="referencia"?"★":"●●○"}</b><span>${SIM[c.similaridade]}</span></div>` : "");
+  return `<article class="card ${s.st}${q?" quero":""}${trilha(c)==="planob"?" planob":""}${openId===c.id?" open":""}" data-id="${c.id}">
+    <div class="row1"><span class="pill p-${s.st}">${ST[s.st].l}</span>${trilha(c)==="planob"?'<span class="pill p-previsto">Plano B</span>':""}${q?'<span class="star">★</span>':""}</div>
+    <h3>${esc(c.nome)}</h3>
+    <div class="meta">${esc(meta)}</div>
+    ${due}
+    ${c.recomendado && !q ? `<div class="rec"><b>Sugestão do Radar:</b> ${esc(c.recomendado)}</div>` : ""}
+    <div class="more">
+      ${kv?`<div class="kv">${kv}</div>`:""}
+      ${nota}
+      ${s.evs.slice().reverse().map(e=>`<div class="ev"><time>${br(e.data)}</time>${esc(e.texto)}</div>`).join("")}
+      <div class="acts"><a href="${esc(c.link)}" target="_blank" rel="noopener">Edital / fonte</a><button class="qbtn${q?" on":""}" data-q="${c.id}">${q?"★ Quero":"☆ Quero"}</button></div>
+    </div>
+  </article>`;
+}
 
 function render(){
   const D = $("#d").value || hojeISO();
   $("#past").classList.toggle("on", D < hojeISO());
-  const vis = DATA.concursos.map(c=>({c, s:estado(c,D)})).filter(x=>x.s);
-  const cnt = k => vis.filter(x=>x.s.st===k).length;
-  $("#nA").textContent = cnt("aberto");
-  $("#nF").textContent = cnt("autorizado") + cnt("previsto");
-  $("#nE").textContent = cnt("andamento");
-  $("#nT").textContent = vis.length;
+  const all = DATA.concursos.map(c=>({c, s:estado(c,D)})).filter(x=>x.s);
+  const inView = (x,v) => v==="mim" ? (effQ(x.c) || (x.c.recomendado && ativo(x.s)))
+                        : v==="ss" ? trilha(x.c)==="ss" : trilha(x.c)==="planob";
+  const sorter = (a,b)=> (effQ(b.c)?1:0)-(effQ(a.c)?1:0) || ST[a.s.st].o-ST[b.s.st].o || b.s.last.data.localeCompare(a.s.last.data);
+  const cnt = v => all.filter(x=>inView(x,v) && (v==="mim" || ativo(x.s))).length;
+  $("#cMim").textContent = cnt("mim"); $("#cSs").textContent = cnt("ss"); $("#cPb").textContent = cnt("planob");
+  document.querySelectorAll("#seg button").forEach(b=>b.classList.toggle("on", b.dataset.v===view));
 
-  let list = vis.filter(x => (filtro==="todos" || (filtro==="quero" && effQ(x.c)) || (filtro==="ss" && (x.c.trilha||"ss")==="ss") || (filtro==="planob" && x.c.trilha==="planob") || x.s.st===filtro || (filtro==="autorizado" && x.s.st==="previsto")) && (!esfera || x.c.esfera===esfera));
-  list.sort((a,b)=> (effQ(b.c)?1:0)-(effQ(a.c)?1:0) || (a.c.trilha==="planob")-(b.c.trilha==="planob") || ST[a.s.st].o - ST[b.s.st].o || b.s.last.data.localeCompare(a.s.last.data));
-
-  $("#grid").innerHTML = list.length ? list.map(({c,s})=>{
-    const st = ST[s.st], sim = SIM[c.similaridade]||SIM.parecido;
-    let cd = "";
-    if(s.st==="aberto" && c.inscricoes_ate){ const n=dias(D,c.inscricoes_ate); cd = `<div class="cd">faltam ${n} dia${n===1?"":"s"}</div>`; }
-    else if(c.prova && c.prova>=D){ const n=dias(D,c.prova); cd = `<div class="cd">prova em ${n} dia${n===1?"":"s"}</div>`; }
-    return `<article class="card ${s.st}${effQ(c)?" quero":""}${c.trilha==="planob"?" planob":""}">
-      <div><span class="pill ${st.c}">${st.l}</span>${effQ(c)?'<span class="want">★ Eu quero</span>':""}${c.trilha==="planob"?'<span class="tb">Plano B</span>':""}
-      <h3>${esc(c.nome)}</h3>
-      <div class="meta">${esc(c.banca||"Banca a definir")} · ${esc(c.esfera)} · ${esc(c.municipio)}</div></div>
-      <div class="kv">
-        <div class="${c.vagas_ac==null?"nil":""}"><span>Vagas AC</span><b>${c.vagas_ac ?? "—"}</b></div>
-        <div><span>Total</span><b>${esc(c.vagas_total ?? "a definir")}</b></div>
-        <div class="${c.salario==null?"nil":""}"><span>Salário</span><b>${brl(c.salario)}</b></div>
-        <div class="${c.carga==null?"nil":""}"><span>Carga</span><b>${esc(c.carga ?? "—")}</b></div>
-        <div class="${c.inscricoes_ate?"":"nil"}"><span>Inscrições até</span><b>${br(c.inscricoes_ate)}</b>${s.st==="aberto"?cd:""}</div>
-        <div class="${c.prova?"":"nil"}"><span>Prova</span><b>${br(c.prova)}</b>${s.st!=="aberto"?cd:""}</div>
-      </div>
-      ${c.trilha==="planob" && c.filtro ? `<div class="fv"><b class="v-${c.filtro.veredito}">${FV[c.filtro.veredito]}</b><span>${esc(c.filtro.nota)}</span></div>` : `<div class="sim"><span class="dots">${sim.d}</span> ${sim.l} com a Transpetro</div>`}
-      ${c.recomendado?`<div class="rec"><b>Sugestão do Radar</b><span>${esc(c.recomendado)}</span></div>`:""}<div class="last"><small>${br(s.last.data)}</small>${esc(s.last.texto)}</div>
-      <div class="hist" id="h-${c.id}">${s.evs.slice().reverse().map(e=>`<div class="ev"><time>${br(e.data)}</time>${esc(e.texto)}</div>`).join("")}</div>
-      <div class="acts"><a href="${esc(c.link)}" target="_blank" rel="noopener">Edital / fonte</a><button onclick="document.getElementById('h-${c.id}').classList.toggle('on')">Histórico (${s.evs.length})</button><button class="qbtn${effQ(c)?" on":""}" data-q="${c.id}">${effQ(c)?"★ Quero":"☆ Quero"}</button></div>
-    </article>`;
-  }).join("") : `<div class="empty">Nada nesse filtro em ${br(D)}.</div>`;
+  let list = all.filter(x=>inView(x,view)).sort(sorter);
+  let hidden = [];
+  if(view!=="mim" && !showAll){ hidden = list.filter(x=>!ativo(x.s)); list = list.filter(x=>ativo(x.s)); }
+  let html = list.map(x=>card(x.c,x.s,D)).join("");
+  if(!list.length) html = view==="mim"
+    ? `<div class="empty">Nenhum alvo ainda. Abra "Serviço Social" ou "Plano B", toque num card e use ☆ Quero.</div>`
+    : `<div class="empty">Nada aberto ou no forno agora.</div>`;
+  if(hidden.length) html += `<button class="showmore" id="sm">Ver ${hidden.length} em andamento ou encerrado${hidden.length>1?"s":""}</button>`;
+  if(showAll && view!=="mim") html += `<button class="showmore" id="sl">Mostrar só abertos e no forno</button>`;
+  $("#list").innerHTML = html;
 
   const feed = [];
   DATA.concursos.forEach(c=>c.eventos.forEach(e=>{ if(e.data<=D) feed.push({...e, nome:c.nome}); }));
   feed.sort((a,b)=>b.data.localeCompare(a.data));
-  const nt = D===hojeISO() ? "Últimas notícias" : `Notícias até ${br(D)}`; $("#newsT").textContent = nt; $("#newsS").textContent = nt;
-  $("#news").innerHTML = feed.slice(0,25).map(e=>`<div class="it"><time>${br(e.data)}</time><a href="${esc(e.fonte)}" target="_blank" rel="noopener"><b>${esc(e.nome)}</b></a><p>${esc(e.texto)}</p></div>`).join("") || `<div class="empty">Sem notícias até essa data.</div>`;
+  $("#newsT").textContent = D===hojeISO() ? "Novidades" : `Novidades até ${br(D)}`;
+  $("#news").innerHTML = feed.slice(0,5).map(e=>`<div class="it"><time>${br(e.data)}</time><a href="${esc(e.fonte)}" target="_blank" rel="noopener"><b>${esc(e.nome)}</b></a><p>${esc(e.texto)}</p></div>`).join("");
 }
 
-if(matchMedia("(max-width:700px)").matches){ document.querySelector(".plan").removeAttribute("open"); $("#newsD").removeAttribute("open"); }
+$("#seg").addEventListener("click", e=>{ const b=e.target.closest("button"); if(!b) return; view=b.dataset.v; showAll=false; store.set("radar-view",view); render(); });
+$("#list").addEventListener("click", e=>{
+  if(e.target.id==="sm"){ showAll=true; render(); return; }
+  if(e.target.id==="sl"){ showAll=false; render(); return; }
+  const qb = e.target.closest(".qbtn");
+  if(qb){
+    const id = qb.dataset.q, c = DATA.concursos.find(x=>x.id===id), l = store.get("radar-quero",{});
+    const novo = !effQ(c); l[id] = novo; store.set("radar-quero", l); openId = id; render();
+    const t = encodeURIComponent((novo?"quero: ":"nao-quero: ")+id);
+    const body = encodeURIComponent((novo?"Marcar":"Desmarcar")+" como Eu quero: "+c.nome+"\n\nEnviado pelo botão do Radar.");
+    $("#toast").innerHTML = `<button onclick="this.parentNode.classList.remove('on')">×</button>${novo?"★ Marcado":"Desmarcado"} aqui. Pra valer no e-mail e no calendário, <a href="https://github.com/LittlePequeno/radar-ss-rj/issues/new?title=${t}&body=${body}" target="_blank" rel="noopener">confirme no GitHub</a> (toque em "Create").`;
+    $("#toast").classList.add("on"); return;
+  }
+  if(e.target.closest(".more")) return;
+  const cd = e.target.closest(".card"); if(!cd) return;
+  openId = openId===cd.dataset.id ? null : cd.dataset.id; render();
+});
+$("#clock").onclick = ()=>{ $("#when").classList.toggle("on"); $("#clock").classList.toggle("on"); };
+$("#d").addEventListener("change", render);
+$("#hoje").onclick = ()=>{ $("#d").value = hojeISO(); render(); };
+
 fetch("data/concursos.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{
   DATA = j;
-  $("#d").value = hojeISO();
-  $("#d").max = hojeISO();
+  $("#d").value = hojeISO(); $("#d").max = hojeISO();
   $("#upd").textContent = "Atualizado em " + br(j.atualizado_em);
-  [...new Set(j.concursos.map(c=>c.esfera))].sort().forEach(e=>$("#esf").insertAdjacentHTML("beforeend",`<option>${esc(e)}</option>`));
   render();
-});
-$("#d").addEventListener("change", render);
-$("#grid").addEventListener("click", e => {
-  const b = e.target.closest(".qbtn"); if(!b) return;
-  const id = b.dataset.q, c = DATA.concursos.find(x => x.id === id), l = store.get("radar-quero", {});
-  const novo = !effQ(c); l[id] = novo; store.set("radar-quero", l); render();
-  const t = encodeURIComponent((novo ? "quero: " : "nao-quero: ") + id);
-  const body = encodeURIComponent((novo ? "Marcar" : "Desmarcar") + " como Eu quero: " + c.nome + "\n\nEnviado pelo botão do Radar. A atualização de segunda aplica.");
-  const T = $("#toast");
-  T.innerHTML = `<button onclick="this.parentNode.classList.remove('on')">×</button>${novo ? "★ Marcado" : "Desmarcado"} aqui. Pra valer também no e-mail e no calendário, <a href="https://github.com/LittlePequeno/radar-ss-rj/issues/new?title=${t}&body=${body}" target="_blank" rel="noopener">confirme no GitHub</a> (1 toque em "Create").`;
-  T.classList.add("on");
-});
-$("#hoje").onclick = ()=>{ $("#d").value = hojeISO(); render(); };
-$("#esf").onchange = e=>{ esfera = e.target.value; render(); };
-$("#bar").addEventListener("click", e=>{
-  const b = e.target.closest(".chip"); if(!b) return;
-  document.querySelectorAll(".chip").forEach(x=>x.classList.toggle("on", x===b));
-  filtro = b.dataset.f; render();
 });
 </script>
 </body>

@@ -89,6 +89,49 @@ input,select{width:100%;background:var(--bg);color:var(--t1);border:1px solid va
 .cal{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
 .cal p{margin:0;color:var(--t2);font-size:13px;flex:1;min-width:220px}
 footer{color:var(--t3);font-size:12px;border-top:1px solid var(--line);padding:20px 0 calc(40px + env(safe-area-inset-bottom))}
+
+/* ===== mobile app ===== */
+html{-webkit-text-size-adjust:100%}
+body{-webkit-tap-highlight-color:transparent}
+.tabbar{display:none}
+@media (max-width:700px){
+  body{padding-bottom:calc(74px + env(safe-area-inset-bottom))}
+  .nav{display:none}
+  header{padding-top:calc(env(safe-area-inset-top) + 6px)}
+  .wrap{padding-left:16px;padding-right:16px}
+  .top{padding-top:14px !important;padding-bottom:16px !important;gap:12px}
+  h1{font-size:30px !important}
+  .eyebrow{font-size:10px;letter-spacing:.16em}
+  .sub{font-size:13px}
+  input,select{font-size:16px !important}
+  .tabbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(10,15,18,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:8px 24px calc(8px + env(safe-area-inset-bottom))}
+  .tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:var(--t3);font:600 11px Inter;padding:4px 0}
+  .tabbar a svg{width:24px;height:24px}
+  .tabbar a.on{color:var(--a1)}
+  .toast{bottom:calc(84px + env(safe-area-inset-bottom)) !important}
+}
+
+@media (max-width:700px){
+  section{margin:16px 0}
+  .panel{padding:14px}
+  h2{font-size:18px;flex-wrap:wrap;gap:4px 10px}
+  .alvos{grid-template-columns:1fr;gap:8px}
+  .alvo{padding:12px;display:grid;grid-template-columns:1fr auto;gap:2px 10px;align-items:center}
+  .alvo .pill{grid-column:1;justify-self:start;margin-bottom:4px}
+  .alvo b{grid-column:1;font-size:15px}
+  .alvo .m{grid-column:1;margin:0}
+  .alvo .c{grid-column:2;grid-row:1 / span 3;text-align:right;font-size:20px}
+  .alvo .c small{display:block;font-size:10px}
+  .day{padding:10px 12px;gap:10px}
+  .day .tx b{font-size:14px}
+  .day .box{width:24px;height:24px}
+  form.add{grid-template-columns:1fr 1fr}
+  form.add>div:first-child{grid-column:1 / -1}
+  form.add .btn{grid-column:1 / -1;padding:12px}
+  .fases{grid-template-columns:1fr !important;gap:8px}
+  .fase.past{display:none}
+  .cal .btn{width:100%;text-align:center}
+}
 @media (max-width:860px){.grid2{grid-template-columns:1fr}.fases{grid-template-columns:1fr 1fr}form.add{grid-template-columns:1fr 1fr}h1{font-size:32px}}
 </style>
 </head>
@@ -133,7 +176,7 @@ footer{color:var(--t3);font-size:12px;border-top:1px solid var(--line);padding:2
         <div><label>Acertos</label><input id="fa" type="number" min="0" inputmode="numeric" required></div>
         <div><label>Total</label><input id="ft" type="number" min="1" inputmode="numeric" required></div>
         <div><label>Data</label><input id="fd" type="date" required></div>
-        <button class="btn" type="submit">+</button>
+        <button class="btn" type="submit">Registrar</button>
       </form>
       <div class="bars" id="bars"></div>
       <div class="hist" id="hist"></div>
@@ -151,6 +194,11 @@ footer{color:var(--t3);font-size:12px;border-top:1px solid var(--line);padding:2
   </section>
 
   <footer>Radar SS·RJ · Estudos</footer>
+<nav class="tabbar">
+  <a href="index.html" class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 18 6"/></svg>Radar</a>
+  <a href="estudos.html" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 8h6"/></svg>Estudos</a>
+</nav>
+
 </div>
 
 <script>

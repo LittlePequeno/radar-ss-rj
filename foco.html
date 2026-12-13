@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Foco · Radar SS·RJ</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Radar SS">
+<meta name="theme-color" content="#0a0f12">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0f12;--panel:#0f171a;--card:#111c1f;--line:#1d2a2e;--t1:#e6f4f1;--t2:#99c9c3;--t3:#6b958f;--a1:#5eead4;--a2:#2dd4bf;--a3:#14b8a6;--a4:#0f766e;--a5:#134e4a;--a6:#0d2a29;--br:#fbbf24}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+html,body{margin:0;background:var(--bg);color:var(--t1);font:15px/1.5 Inter,system-ui,sans-serif}
+body{-webkit-tap-highlight-color:transparent;min-height:100vh}
+button{font-family:inherit}
+.wrap{max-width:520px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 16px) 16px 0}
+.nav{display:flex;gap:6px;margin-bottom:10px}
+.nav a{font:600 13px Inter;text-decoration:none;color:var(--t2);border:1px solid var(--line);border-radius:99px;padding:6px 14px}
+.nav a.on{background:var(--a1);color:#042f2e;border-color:var(--a1)}
+.eyebrow{font:700 11px Inter;letter-spacing:.18em;color:var(--a1);text-transform:uppercase}
+.subject{font:700 24px/1.15 "Space Grotesk";margin:6px 0 2px}
+.hint{color:var(--t3);font-size:13px}
+.ringbox{position:relative;width:min(78vw,320px);aspect-ratio:1;margin:26px auto 18px}
+svg.ring{width:100%;height:100%;transform:rotate(-90deg)}
+svg.ring circle{fill:none;stroke-width:10}
+.bgc{stroke:var(--a6)}
+.fgc{stroke:var(--a1);stroke-linecap:round;transition:stroke-dashoffset .5s linear,stroke .3s}
+body.pausa .fgc{stroke:var(--br)}
+.center{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.phase{font:700 12px Inter;letter-spacing:.16em;text-transform:uppercase;color:var(--a1)}
+body.pausa .phase{color:var(--br)}
+.time{font:700 64px/1 "Space Grotesk";letter-spacing:-.02em;margin:6px 0;font-variant-numeric:tabular-nums}
+.sess{font-size:13px;color:var(--t3)}
+.ctrls{display:flex;gap:10px;justify-content:center;margin-bottom:16px}
+.btn{font:700 16px Inter;border:0;border-radius:14px;padding:15px 22px;cursor:pointer;background:var(--a1);color:#042f2e;min-width:150px}
+body.pausa .btn.main{background:var(--br)}
+.btn.ghost{background:transparent;color:var(--t2);border:1px solid var(--line);min-width:0;padding:15px 18px}
+.again{display:none;background:var(--panel);border:1px solid var(--a4);border-radius:16px;padding:16px;text-align:center;margin-bottom:16px}
+.again.on{display:block}
+.again b{display:block;font:700 18px "Space Grotesk";margin-bottom:4px}
+.again p{margin:0 0 12px;color:var(--t2);font-size:14px}
+.again .row{display:flex;gap:8px;justify-content:center}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:12px}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 8px;text-align:center}
+.stat b{display:block;font:700 22px "Space Grotesk";color:var(--a1);line-height:1.1}
+.stat span{font-size:11px;color:var(--t3)}
+.goal{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 14px;font-size:13px;color:var(--t2);display:flex;align-items:center;gap:10px}
+.goal .chk{width:24px;height:24px;border-radius:7px;border:2px solid var(--a4);flex:none;display:grid;place-items:center;font-weight:700;color:#042f2e;font-size:14px}
+.goal.ok .chk{background:var(--a1);border-color:var(--a1)}
+.goal.ok{color:var(--t1)}
+.tabbar{display:none}
+@media (max-width:700px){
+  body{padding-bottom:calc(74px + env(safe-area-inset-bottom))}
+  .nav{display:none}
+  .tabbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(10,15,18,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:8px 16px calc(8px + env(safe-area-inset-bottom))}
+  .tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:var(--t3);font:600 11px Inter;padding:4px 0}
+  .tabbar a svg{width:24px;height:24px}
+  .tabbar a.on{color:var(--a1)}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav class="nav"><a href="index.html">Radar</a><a href="estudos.html">Estudos</a><a href="foco.html" class="on">Foco</a></nav>
+  <div class="eyebrow" id="dia"></div>
+  <div class="subject" id="mat"></div>
+  <div class="hint" id="dica"></div>
+
+  <div class="ringbox">
+    <svg class="ring" viewBox="0 0 120 120"><circle class="bgc" cx="60" cy="60" r="54"/><circle class="fgc" id="arc" cx="60" cy="60" r="54"/></svg>
+    <div class="center"><div class="phase" id="phase">Foco</div><div class="time" id="time">45:00</div><div class="sess" id="sess"></div></div>
+  </div>
+
+  <div class="again" id="again">
+    <b>Sessão concluída ✓</b>
+    <p id="againTx">Meta do dia batida. Quer rodar mais 45/15?</p>
+    <div class="row"><button class="btn" id="more">Mais uma sessão</button><button class="btn ghost" id="stop">Encerrar</button></div>
+  </div>
+
+  <div class="ctrls" id="ctrls">
+    <button class="btn main" id="go">Começar</button>
+    <button class="btn ghost" id="skip" title="Pular etapa">Pular</button>
+    <button class="btn ghost" id="reset" title="Zerar">Zerar</button>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><b id="sMin">0</b><span>min hoje</span></div>
+    <div class="stat"><b id="sSes">0</b><span>sessões hoje</span></div>
+    <div class="stat"><b id="sWeek">0h</b><span>na semana</span></div>
+  </div>
+  <div class="goal" id="goal"><div class="chk"></div><span id="goalTx"></span></div>
+</div>
+
+<nav class="tabbar">
+  <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 18 6"/></svg>Radar</a>
+  <a href="estudos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 8h6"/></svg>Estudos</a>
+  <a href="foco.html" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg>Foco</a>
+</nav>
+
+<script>
+const FOCO = 45*60, PAUSA = 15*60;
+const $ = s => document.querySelector(s);
+const store = {get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d;}catch(e){return d;}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}};
+const pad = n => String(n).padStart(2,"0");
+const iso = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const hoje = () => { const d = new Date(); d.setHours(0,0,0,0); return d; };
+const WD = ["Domingo","Segunda","Terça","Quarta","Quinta","Sexta","Sábado"];
+const FASES = [["2026-12-13","2027-03-31","Fundamentos, ética e SUAS"],["2027-04-01","2027-06-30","Políticas sociais"],["2027-07-01","2027-09-30","Questões FGV e Cesgranrio"],["2027-10-01","2027-12-31","Revisão + edital aberto"]];
+const fase = d => (FASES.find(f=>iso(d)>=f[0]&&iso(d)<=f[1])||FASES[0])[2];
+function materia(d){
+  const w = d.getDay();
+  if(w>=1 && w<=3) return {t:`SS · ${fase(d)}`, s:"20 min de teoria + resto em questões", meta:1};
+  if(w===4) return {t:"Legislação social", s:"SUAS, LOAS, ECA, 8.662", meta:1};
+  if(w===5) return {t:"Português", s:"Questões da banca", meta:1};
+  if(w===6) return {t:"Bloco de 2h", s:"Prova antiga cronometrada + correção", meta:2};
+  return {t:"Folga", s:"Domingo é descanso. Se quiser estudar, o timer está aí.", meta:0};
+}
+
+/* estado do timer: {phase:'idle'|'foco'|'pausa', endAt, left, running} */
+let S = store.get("radar-timer", {phase:"idle", running:false, left:FOCO, endAt:0});
+const save = () => store.set("radar-timer", S);
+const R = 2*Math.PI*54; $("#arc").style.strokeDasharray = R;
+
+function log(){ return store.get("radar-foco", {}); }  // {"2026-12-14": {min:45, ses:1}}
+function addSession(){
+  const L = log(), k = iso(hoje()); L[k] = L[k] || {min:0, ses:0}; L[k].min += 45; L[k].ses += 1; store.set("radar-foco", L);
+  const chk = store.get("radar-chk", {}); const m = materia(hoje());
+  if(m.meta && L[k].ses >= m.meta){ chk[k] = 1; store.set("radar-chk", chk); }
+}
+
+let audio;
+function beep(){
+  try{
+    audio = audio || new (window.AudioContext||window.webkitAudioContext)();
+    [0,0.35,0.7].forEach(t=>{ const o=audio.createOscillator(), g=audio.createGain(); o.frequency.value=880; o.connect(g); g.connect(audio.destination);
+      g.gain.setValueAtTime(.0001,audio.currentTime+t); g.gain.exponentialRampToValueAtTime(.3,audio.currentTime+t+.02); g.gain.exponentialRampToValueAtTime(.0001,audio.currentTime+t+.3);
+      o.start(audio.currentTime+t); o.stop(audio.currentTime+t+.32); });
+  }catch(e){}
+  if(navigator.vibrate) navigator.vibrate([300,150,300]);
+}
+let wake;
+async function keepAwake(on){
+  try{ if(on && "wakeLock" in navigator && !wake){ wake = await navigator.wakeLock.request("screen"); wake.addEventListener("release",()=>wake=null); }
+       if(!on && wake){ await wake.release(); wake=null; } }catch(e){}
+}
+
+function remaining(){ return S.running ? Math.max(0, Math.round((S.endAt - Date.now())/1000)) : S.left; }
+function start(phase, secs){ S.phase = phase; S.running = true; S.endAt = Date.now() + secs*1000; S.left = secs; save(); keepAwake(true); draw(); }
+
+function tick(){
+  if(S.running && remaining() <= 0){
+    S.running = false;
+    if(S.phase === "foco"){
+      addSession(); beep();
+      const pEnd = S.endAt + PAUSA*1000;           // pausa conta a partir do fim do foco
+      if(pEnd > Date.now()){ S.phase = "pausa"; S.running = true; S.endAt = pEnd; S.left = PAUSA; save(); }
+      else { S.phase = "fim"; S.left = 0; save(); keepAwake(false); }
+    }
+    else if(S.phase === "pausa"){ beep(); S.phase = "fim"; S.left = 0; save(); keepAwake(false); }
+  }
+  draw();
+}
+
+function draw(){
+  const d = hoje(), m = materia(d), L = log()[iso(d)] || {min:0, ses:0};
+  $("#dia").textContent = `${WD[d.getDay()]} · ${pad(d.getDate())}/${pad(d.getMonth()+1)}`;
+  $("#mat").textContent = m.t; $("#dica").textContent = m.s;
+  const pausa = S.phase === "pausa"; document.body.classList.toggle("pausa", pausa);
+  const total = pausa ? PAUSA : FOCO, left = S.phase === "fim" ? 0 : remaining();
+  $("#time").textContent = `${pad(Math.floor(left/60))}:${pad(left%60)}`;
+  $("#arc").style.strokeDashoffset = R * (1 - (total-left)/total);
+  $("#phase").textContent = {idle:"Foco · 45 min", foco:"Foco", pausa:"Pausa", fim:"Fim"}[S.phase];
+  $("#sess").textContent = L.ses ? `Sessão ${L.ses + (S.phase==="foco"?1:0)} hoje` : (S.phase==="foco" ? "Sessão 1" : "");
+  $("#go").textContent = S.running ? "Pausar" : (S.phase==="idle" ? "Começar" : S.phase==="fim" ? "Começar" : "Continuar");
+  $("#again").classList.toggle("on", S.phase === "fim");
+  $("#againTx").textContent = m.meta && L.ses < m.meta ? `Falta${m.meta-L.ses>1?"m":""} ${m.meta-L.ses} sessão${m.meta-L.ses>1?"ões":""} pra meta de hoje. Bora a próxima?` : (m.meta ? "Meta do dia batida. Quer rodar mais 45/15? Só se quiser." : "Sessão extra feita. Quer rodar mais uma?");
+  $("#ctrls").style.display = S.phase === "fim" ? "none" : "flex";
+  $("#skip").style.display = S.phase === "idle" ? "none" : "";
+  // stats
+  $("#sMin").textContent = L.min; $("#sSes").textContent = L.ses;
+  const seg = new Date(d); seg.setDate(d.getDate()-((d.getDay()+6)%7)); let wm = 0; const all = log();
+  for(let i=0;i<7;i++){ const x = new Date(seg); x.setDate(seg.getDate()+i); wm += (all[iso(x)]||{}).min||0; }
+  $("#sWeek").textContent = wm >= 60 ? `${Math.floor(wm/60)}h${wm%60?pad(wm%60):""}` : `${wm}m`;
+  const ok = m.meta ? L.ses >= m.meta : L.ses > 0;
+  $("#goal").classList.toggle("ok", ok);
+  $("#goalTx").textContent = m.meta === 0 ? "Hoje não tem meta." : ok ? `Meta de hoje feita (${m.meta} sessão${m.meta>1?"ões":""} de 45/15). Dia marcado no checklist.` : `Meta de hoje: ${m.meta} sessão${m.meta>1?"ões":""} de 45/15. O dia é marcado sozinho no checklist.`;
+}
+
+$("#go").onclick = () => {
+  if(audio && audio.state === "suspended") audio.resume();
+  if(!audio){ try{ audio = new (window.AudioContext||window.webkitAudioContext)(); }catch(e){} }
+  if(S.running){ S.left = remaining(); S.running = false; save(); keepAwake(false); draw(); return; }
+  if(S.phase === "idle" || S.phase === "fim") start("foco", FOCO);
+  else start(S.phase, S.left);
+};
+$("#skip").onclick = () => {
+  if(S.phase === "foco"){ S.running = false; start("pausa", PAUSA); }
+  else if(S.phase === "pausa"){ S.running = false; S.phase = "fim"; S.left = 0; save(); keepAwake(false); draw(); }
+};
+$("#reset").onclick = () => { S = {phase:"idle", running:false, left:FOCO, endAt:0}; save(); keepAwake(false); draw(); };
+$("#more").onclick = () => start("foco", FOCO);
+$("#stop").onclick = () => { S = {phase:"idle", running:false, left:FOCO, endAt:0}; save(); draw(); };
+document.addEventListener("visibilitychange", () => { if(!document.hidden){ tick(); if(S.running) keepAwake(true); } });
+
+draw(); setInterval(tick, 500);
+</script>
+</body>
+</html>

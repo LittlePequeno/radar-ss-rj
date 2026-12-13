@@ -106,7 +106,7 @@ footer{color:var(--t3);font-size:12px;padding:16px 0 30px}
 @media (max-width:700px){
   body{padding-bottom:calc(74px + env(safe-area-inset-bottom))}
   .nav{display:none}
-  .tabbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(10,15,18,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:8px 24px calc(8px + env(safe-area-inset-bottom))}
+  .tabbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(10,15,18,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:8px 16px calc(8px + env(safe-area-inset-bottom))}
   .tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:var(--t3);font:600 11px Inter;padding:4px 0}
   .tabbar a svg{width:24px;height:24px}
   .tabbar a.on{color:var(--a1)}
@@ -117,7 +117,7 @@ footer{color:var(--t3);font-size:12px;padding:16px 0 30px}
 <body>
 <header>
   <div class="wrap">
-    <nav class="nav"><a href="index.html">Radar</a><a href="estudos.html" class="on">Estudos</a></nav>
+    <nav class="nav"><a href="index.html">Radar</a><a href="estudos.html" class="on">Estudos</a><a href="foco.html">Foco</a></nav>
     <div class="top">
       <div class="eyebrow">Plano 2027</div>
       <h1>Estudos</h1>
@@ -210,6 +210,7 @@ footer{color:var(--t3);font-size:12px;padding:16px 0 30px}
 <nav class="tabbar">
   <a href="index.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 18 6"/></svg>Radar</a>
   <a href="estudos.html" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 8h6"/></svg>Estudos</a>
+  <a href="foco.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg>Foco</a>
 </nav>
 
 <script>
@@ -254,7 +255,7 @@ function renderHoje(){
   $("#today").className = "today" + (ok ? " done" : "");
   $("#today").innerHTML = `<div class="lbl">Hoje · ${WD[d.getDay()]} ${pad(d.getDate())}/${pad(d.getMonth()+1)}</div>
     <div class="big">${esc(r.t)}</div><div class="s">${esc(r.s)}</div>
-    ${isFolga ? "" : `<button class="btn full" id="tdone">${ok ? "Desmarcar" : "✓ Feito"}</button>`}
+    ${isFolga ? "" : `<a class="btn full" href="foco.html" style="margin-bottom:8px">▶ Iniciar estudo (45/15)</a><button class="btn ghost full" id="tdone">${ok ? "Desmarcar" : "✓ Marcar como feito"}</button>`}
     <div class="dots">${dots}</div><div class="dtx">${done} de 6 dias da semana</div>`;
   const b = $("#tdone"); if(b) b.onclick = () => { const c = store.get("radar-chk",{}); if(c[k]) delete c[k]; else c[k]=1; store.set("radar-chk",c); renderHoje(); renderWeek(); };
 }

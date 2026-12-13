@@ -103,7 +103,7 @@ footer{color:var(--t3);font-size:12px;border-top:1px solid var(--line);padding:1
 @media (max-width:700px){
   body{padding-bottom:calc(74px + env(safe-area-inset-bottom))}
   .nav{display:none}
-  .tabbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(10,15,18,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:8px 24px calc(8px + env(safe-area-inset-bottom))}
+  .tabbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(10,15,18,.92);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border-top:1px solid var(--line);padding:8px 16px calc(8px + env(safe-area-inset-bottom))}
   .tabbar a{flex:1;display:flex;flex-direction:column;align-items:center;gap:2px;text-decoration:none;color:var(--t3);font:600 11px Inter;padding:4px 0}
   .tabbar a svg{width:24px;height:24px}
   .tabbar a.on{color:var(--a1)}
@@ -115,7 +115,7 @@ footer{color:var(--t3);font-size:12px;border-top:1px solid var(--line);padding:1
 <body>
 <header>
   <div class="wrap">
-    <nav class="nav"><a href="index.html" class="on">Radar</a><a href="estudos.html">Estudos</a></nav>
+    <nav class="nav"><a href="index.html" class="on">Radar</a><a href="estudos.html">Estudos</a><a href="foco.html">Foco</a></nav>
     <div class="top">
       <div>
         <div class="eyebrow">Serviço Social · Rio</div>
@@ -152,6 +152,7 @@ footer{color:var(--t3);font-size:12px;border-top:1px solid var(--line);padding:1
 <nav class="tabbar">
   <a href="index.html" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 12 18 6"/></svg>Radar</a>
   <a href="estudos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21V5"/><path d="M9 8h6"/></svg>Estudos</a>
+  <a href="foco.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg>Foco</a>
 </nav>
 
 <script>

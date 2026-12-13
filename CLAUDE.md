@@ -5,6 +5,7 @@ Dono: Pequeno (raphapequeno@gmail.com). Respostas e textos em português, sem tr
 
 ## Arquivos
 - `estudos.html`: página de estudos (alvos, checklist da semana, placar de questões, cronograma 2027). Checklist e placar ficam no localStorage do aparelho.
+- `foco.html`: timer Pomodoro 45/15 com a matéria do dia. Ao fechar a meta do dia (1 sessão seg a sex, 2 no sábado), marca o checklist sozinho. Sessões extras são opcionais. Histórico em localStorage (`radar-foco`).
 - `gen_ics.py` → `agenda.ics`: calendário assinável (webcal) com rotina de estudos (seg a sex 7h30 a 8h30, sábado bloco de 2h dia inteiro), prazos (inscrição e prova) e alerta de edital dos alvos. Rodar `python3 gen_ics.py` sempre que mudar o JSON e commitar o `agenda.ics` junto.
 - `manifest.webmanifest` + `icons/`: app na tela inicial do iPhone (Safari > Compartilhar > Adicionar à Tela de Início).
 - `index.html`: site inteiro (HTML/CSS/JS, sem build). Lê `data/concursos.json`.

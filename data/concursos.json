@@ -241,7 +241,8 @@
           "fonte": "https://www.cesgranrio.org.br/"
         }
       ],
-      "trilha": "ss"
+      "trilha": "ss",
+      "feito": true
     },
     {
       "id": "queimados-2026",

@@ -44,7 +44,7 @@ h1{font:700 32px/1.05 "Space Grotesk",sans-serif;margin:6px 0 2px;letter-spacing
 .past.on{display:block}
 
 .seg{display:flex;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:4px;gap:4px;position:sticky;top:0;z-index:5;margin-bottom:14px}
-.seg button{flex:1;background:transparent;border:0;color:var(--t2);border-radius:9px;padding:9px 4px;font:600 13px Inter;cursor:pointer;white-space:nowrap}
+.seg button{flex:1;min-width:0;font-size:12.5px !important;background:transparent;border:0;color:var(--t2);border-radius:9px;padding:9px 4px;font:600 13px Inter;cursor:pointer;white-space:nowrap}
 .seg button span{font-weight:500;color:var(--t3);margin-left:3px}
 .seg button.on{background:var(--a1);color:#042f2e}
 .seg button.on span{color:#0f5f56}
@@ -135,8 +135,9 @@ footer{color:var(--t3);font-size:12px;border-top:1px solid var(--line);padding:1
 <div class="wrap">
   <div class="seg" id="seg">
     <button data-v="mim">Pra mim<span id="cMim"></span></button>
-    <button data-v="ss">Serviço Social<span id="cSs"></span></button>
+    <button data-v="ss">Serv. Social<span id="cSs"></span></button>
     <button data-v="planob">Plano B<span id="cPb"></span></button>
+    <button data-v="feitos">Feitos<span id="cFt"></span></button>
   </div>
   <div class="list" id="list"></div>
 
@@ -180,7 +181,7 @@ const ativo = s => ["aberto","autorizado","previsto"].includes(s.st);
 
 function card(c, s, D){
   const q = effQ(c);
-  const meta = [c.banca || "Banca a definir", brl(c.salario), c.vagas_total && c.vagas_total !== "a definir" ? c.vagas_total + " vagas" : null].filter(Boolean).join(" · ");
+  const meta = [c.banca || "Banca a definir", brl(c.salario), c.vagas_total && c.vagas_total !== "a definir" ? "Vagas: " + c.vagas_total : null].filter(Boolean).join(" · ");
   let due = `<div class="due soft">Sem data de edital</div>`;
   if(s.st==="aberto" && c.inscricoes_ate){ const n = dias(D,c.inscricoes_ate); due = `<div class="due">Inscrições até ${br(c.inscricoes_ate)} · faltam ${n} dia${n===1?"":"s"}</div>`; }
   else if(c.prova && c.prova >= D){ const n = dias(D,c.prova); due = `<div class="due">Prova em ${br(c.prova)} · faltam ${n} dia${n===1?"":"s"}</div>`; }
@@ -191,7 +192,7 @@ function card(c, s, D){
     ? `<div class="note"><b class="v-${c.filtro.veredito}">${FV[c.filtro.veredito]}</b><span>${esc(c.filtro.nota)}</span></div>`
     : (SIM[c.similaridade] ? `<div class="note"><b class="v-ss">${c.similaridade==="pouco"?"●○○":c.similaridade==="muito"?"●●●":c.similaridade==="referencia"?"★":"●●○"}</b><span>${SIM[c.similaridade]}</span></div>` : "");
   return `<article class="card ${s.st}${q?" quero":""}${trilha(c)==="planob"?" planob":""}${openId===c.id?" open":""}" data-id="${c.id}">
-    <div class="row1"><span class="pill p-${s.st}">${ST[s.st].l}</span>${trilha(c)==="planob"?'<span class="pill p-previsto">Plano B</span>':""}${q?'<span class="star">★</span>':""}</div>
+    <div class="row1"><span class="pill p-${s.st}">${ativo(s) ? ST[s.st].l : "Feito"}</span>${trilha(c)==="planob"?'<span class="pill p-previsto">Plano B</span>':""}${q?'<span class="star">★</span>':""}</div>
     <h3>${esc(c.nome)}</h3>
     <div class="meta">${esc(meta)}</div>
     ${due}
@@ -209,35 +210,34 @@ function render(){
   const D = $("#d").value || hojeISO();
   $("#past").classList.toggle("on", D < hojeISO());
   const all = DATA.concursos.map(c=>({c, s:estado(c,D)})).filter(x=>x.s);
-  const inView = (x,v) => v==="mim" ? (effQ(x.c) || (x.c.recomendado && ativo(x.s)))
+  const feito = x => (effQ(x.c) || x.c.feito) && !ativo(x.s);
+  const inView = (x,v) => v==="feitos" ? feito(x)
+                        : !ativo(x.s) ? false
+                        : v==="mim" ? (effQ(x.c) || !!x.c.recomendado)
                         : v==="ss" ? trilha(x.c)==="ss" : trilha(x.c)==="planob";
-  const sorter = (a,b)=> (effQ(b.c)?1:0)-(effQ(a.c)?1:0) || ST[a.s.st].o-ST[b.s.st].o || b.s.last.data.localeCompare(a.s.last.data);
-  const cnt = v => all.filter(x=>inView(x,v) && (v==="mim" || ativo(x.s))).length;
-  $("#cMim").textContent = cnt("mim"); $("#cSs").textContent = cnt("ss"); $("#cPb").textContent = cnt("planob");
+  const sorter = v => (a,b)=> v==="feitos" ? (b.c.prova||b.s.last.data).localeCompare(a.c.prova||a.s.last.data)
+                        : (effQ(b.c)?1:0)-(effQ(a.c)?1:0) || ST[a.s.st].o-ST[b.s.st].o || b.s.last.data.localeCompare(a.s.last.data);
+  const cnt = v => all.filter(x=>inView(x,v)).length;
+  $("#cMim").textContent = cnt("mim"); $("#cSs").textContent = cnt("ss"); $("#cPb").textContent = cnt("planob"); $("#cFt").textContent = cnt("feitos");
   document.querySelectorAll("#seg button").forEach(b=>b.classList.toggle("on", b.dataset.v===view));
 
-  let list = all.filter(x=>inView(x,view)).sort(sorter);
-  let hidden = [];
-  if(view!=="mim" && !showAll){ hidden = list.filter(x=>!ativo(x.s)); list = list.filter(x=>ativo(x.s)); }
+  const list = all.filter(x=>inView(x,view)).sort(sorter(view));
   let html = list.map(x=>card(x.c,x.s,D)).join("");
-  if(!list.length) html = view==="mim"
-    ? `<div class="empty">Nenhum alvo ainda. Abra "Serviço Social" ou "Plano B", toque num card e use ☆ Quero.</div>`
-    : `<div class="empty">Nada aberto ou no forno agora.</div>`;
-  if(hidden.length) html += `<button class="showmore" id="sm">Ver ${hidden.length} em andamento ou encerrado${hidden.length>1?"s":""}</button>`;
-  if(showAll && view!=="mim") html += `<button class="showmore" id="sl">Mostrar só abertos e no forno</button>`;
+  if(!list.length) html = {
+    mim: `<div class="empty">Nenhum alvo aberto. Abra "Serviço Social" ou "Plano B", toque num card e use ☆ Quero.</div>`,
+    feitos: `<div class="empty">Concursos que você marcou e que já tiveram prova aparecem aqui.</div>`
+  }[view] || `<div class="empty">Nada aberto ou no forno agora.</div>`;
   $("#list").innerHTML = html;
 
   const feed = [];
-  DATA.concursos.forEach(c=>c.eventos.forEach(e=>{ if(e.data<=D) feed.push({...e, nome:c.nome}); }));
+  list.forEach(({c})=>c.eventos.forEach(e=>{ if(e.data<=D) feed.push({...e, nome:c.nome}); }));
   feed.sort((a,b)=>b.data.localeCompare(a.data));
   $("#newsT").textContent = D===hojeISO() ? "Novidades" : `Novidades até ${br(D)}`;
   $("#news").innerHTML = feed.slice(0,5).map(e=>`<div class="it"><time>${br(e.data)}</time><a href="${esc(e.fonte)}" target="_blank" rel="noopener"><b>${esc(e.nome)}</b></a><p>${esc(e.texto)}</p></div>`).join("");
 }
 
-$("#seg").addEventListener("click", e=>{ const b=e.target.closest("button"); if(!b) return; view=b.dataset.v; showAll=false; store.set("radar-view",view); render(); });
+$("#seg").addEventListener("click", e=>{ const b=e.target.closest("button"); if(!b) return; view=b.dataset.v; store.set("radar-view",view); render(); });
 $("#list").addEventListener("click", e=>{
-  if(e.target.id==="sm"){ showAll=true; render(); return; }
-  if(e.target.id==="sl"){ showAll=false; render(); return; }
   const qb = e.target.closest(".qbtn");
   if(qb){
     const id = qb.dataset.q, c = DATA.concursos.find(x=>x.id===id), l = store.get("radar-quero",{});

@@ -23,6 +23,12 @@ Dono: Pequeno (raphapequeno@gmail.com). Respostas e textos em português, sem tr
 - Plano B monitorado: Banco Central técnico, INSS técnico, Receita analista, UNIRIO Assistente em Administração. Avaliar também BB, CVM e ANS se surgir edital.
 - No e-mail: seção "Plano B" curta, só com o que mudou e o veredito do filtro.
 
+## O que aparece no Radar
+- O Radar é um índice de concursos FUTUROS: só aparece o que está previsto, no forno (autorizado) ou com inscrições abertas.
+- Concursos com inscrições encerradas, prova feita ou encerrados saem das abas Pra mim, Serviço Social e Plano B. Os dados continuam no JSON (histórico e seletor de data).
+- Aba "Feitos": concursos com `quero: true` ou `feito: true` que já passaram (inscrições fechadas). Marcar `feito: true` quando o Pequeno disser que fez ou se inscreveu.
+- No e-mail, não listar concursos que já passaram, exceto novidades de resultado dos "Feitos".
+
 ## Alvos "Eu quero"
 - Concursos com `"quero": true` são prioridade do Pequeno (pode ser cargo de nível médio, como Assistente em Administração).
 - Toda semana, pesquisar novidades específicas de cada alvo (edital, banca, cronograma, vagas).

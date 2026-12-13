@@ -260,7 +260,8 @@ function renderHoje(){
 }
 function renderAlvos(data){
   const loc = store.get("radar-quero",{}), H = iso(hoje());
-  const list = data.concursos.filter(c => c.id in loc ? loc[c.id] : !!c.quero);
+  const ativoC = c => { const ev = c.eventos.filter(x=>x.data<=H).sort((a,b)=>a.data.localeCompare(b.data)); const l = ev[ev.length-1]; if(!l) return false; if(l.status==="aberto") return !c.inscricoes_ate || H <= c.inscricoes_ate; return ["autorizado","previsto"].includes(l.status); };
+  const list = data.concursos.filter(c => (c.id in loc ? loc[c.id] : !!c.quero) && ativoC(c));
   const dd = s => Math.round((new Date(s)-hoje())/864e5);
   $("#alvos").innerHTML = list.length ? list.map(c=>{
     const evs = c.eventos.filter(e=>e.data<=H).sort((a,b)=>a.data.localeCompare(b.data)); const last = evs[evs.length-1];

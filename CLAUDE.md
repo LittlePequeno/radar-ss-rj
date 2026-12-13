@@ -5,7 +5,7 @@ Dono: Pequeno (raphapequeno@gmail.com). Respostas e textos em português, sem tr
 
 ## Arquivos
 - `estudos.html`: página de estudos (alvos, checklist da semana, placar de questões, cronograma 2027). Checklist e placar ficam no localStorage do aparelho.
-- `data/curso.json` (gerado por `tools/build_curso.py`): fila de aulas do curso "Serviço Social para Concursos" (Hotmart) na ordem do plano, em blocos. Filas: `ss` (seg a qui, até ~40 min de vídeo), `pt` (sexta, português), `sab` (sábado, mentorias e simulados). Modo fila: aula não vista espera. Progresso em localStorage (`radar-curso`). `curso.js` é o helper compartilhado.
+- `data/curso.json` (gerado por `tools/build_curso.py`): fila de aulas do curso "Serviço Social para Concursos" (Hotmart) na ordem do plano, em blocos. Filas: `ss` (seg a qui, até ~40 min de vídeo), `pt` (sexta, português), `sab` (sábado, mentorias e simulados). Modo fila: aula não vista espera. Plano começa em 04/01/2027 (antes disso o app mostra folga). Progresso em localStorage (`radar-curso`). `curso.js` é o helper compartilhado.
 - `foco.html`: timer Pomodoro 45/15 com a matéria do dia. Ao fechar a meta do dia (1 sessão seg a sex, 2 no sábado), marca o checklist sozinho. Sessões extras são opcionais. Histórico em localStorage (`radar-foco`).
 - `gen_ics.py` → `agenda.ics`: calendário assinável (webcal) com plano ideal da fila do curso (cada dia com a aula prevista; seg a sex 7h30 a 8h30, sábado dia inteiro), prazos (inscrição e prova) e alerta de edital dos alvos. Rodar `python3 gen_ics.py` sempre que mudar o JSON e commitar o `agenda.ics` junto.
 - `manifest.webmanifest` + `icons/`: app na tela inicial do iPhone (Safari > Compartilhar > Adicionar à Tela de Início).

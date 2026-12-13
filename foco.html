@@ -146,7 +146,7 @@ const WD = ["Domingo","Segunda","Terça","Quarta","Quinta","Sexta","Sábado"];
 function materia(d){
   const h = Curso.hoje(d), w = d.getDay();
   return {t: h.bloco ? h.bloco.aulas[0].modulo : h.titulo, s: h.bloco ? h.bloco.aulas.map(a=>a.aula).join(" + ") + ` · ≈${Curso.fast(h.bloco.min)} min em 1,5x` : h.sub,
-          meta: w===0 ? 0 : w===6 ? 2 : 1, bloco: h.bloco};
+          meta: (!h.fila) ? 0 : w===6 ? 2 : 1, bloco: h.bloco};
 }
 /* estado do timer: {phase:'idle'|'foco'|'pausa', endAt, left, running} */
 let S = store.get("radar-timer", {phase:"idle", running:false, left:FOCO, endAt:0});
@@ -164,7 +164,7 @@ function drawAsk(){
   $("#askQ").textContent = `Conseguiu finalizar ${b.aulas.length>1 ? "as aulas" : "a aula"} de hoje?`;
   $("#askA").textContent = b.aulas.map(a=>a.aula).join(" + ");
 }
-function log(){ return store.get("radar-foco", {}); }  // {"2026-12-14": {min:45, ses:1}}
+function log(){ return store.get("radar-foco", {}); }  // {"2027-01-04": {min:45, ses:1}}
 function addSession(){
   const L = log(), k = iso(hoje()); L[k] = L[k] || {min:0, ses:0}; L[k].min += 45; L[k].ses += 1; store.set("radar-foco", L);
   const chk = store.get("radar-chk", {}); const m = materia(hoje());

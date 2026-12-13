@@ -34,13 +34,13 @@ L += ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Radar SS-RJ//PT-BR", "CALSCAL
       "BEGIN:VTIMEZONE", f"TZID:{TZ}", "BEGIN:STANDARD", "DTSTART:19700101T000000",
       "TZOFFSETFROM:-0300", "TZOFFSETTO:-0300", "TZNAME:-03", "END:STANDARD", "END:VTIMEZONE"]
 
-# Rotina de estudos: plano ideal da fila do curso (data/curso.json), sem faltas, a partir de 14/12/2026.
+# Rotina de estudos: plano ideal da fila do curso (data/curso.json), sem faltas, a partir de 04/01/2027.
 # O app usa fila (aula não vista espera); o calendário mostra o plano ideal.
 CUR = json.load(open("data/curso.json"))
 filas = {f: [b for b in CUR["blocos"] if b["fila"] == f] for f in ("ss", "pt", "sab")}
 idx = {"ss": 0, "pt": 0, "sab": 0}
 fast = lambda mi: max(5, round(mi / CUR.get("velocidade", 1.5)))
-dia, fim = dt.date(2026, 12, 14), dt.date(2027, 12, 31)
+dia, fim = dt.date(2027, 1, 4), dt.date(2027, 12, 31)
 while dia <= fim:
     w = dia.weekday()  # 0=seg
     f = "ss" if w <= 3 else "pt" if w == 4 else "sab" if w == 5 else None

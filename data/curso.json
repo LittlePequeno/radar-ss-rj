@@ -1,0 +1,2359 @@
+{
+ "velocidade": 1.5,
+ "nota": "Ordem do plano 2027. Seg a qui: fila ss. Sexta: fila pt. Sábado: fila sab.",
+ "blocos": [
+  {
+   "id": "ss-001",
+   "fila": "ss",
+   "min": 20,
+   "aulas": [
+    {
+     "mod": 5,
+     "modulo": "Fundamentos Históricos e Teórico-Metodológicos",
+     "aula": "Introdução aos Fundamentos do Serviço Social",
+     "min": 20
+    }
+   ]
+  },
+  {
+   "id": "ss-002",
+   "fila": "ss",
+   "min": 28,
+   "aulas": [
+    {
+     "mod": 5,
+     "modulo": "Fundamentos Históricos e Teórico-Metodológicos",
+     "aula": "Serviço Social: gênese da profissão e o capitalismo monopolista",
+     "min": 28
+    }
+   ]
+  },
+  {
+   "id": "ss-003",
+   "fila": "ss",
+   "min": 28,
+   "aulas": [
+    {
+     "mod": 5,
+     "modulo": "Fundamentos Históricos e Teórico-Metodológicos",
+     "aula": "Serviço Social: protoformas e a Igreja Católica",
+     "min": 28
+    }
+   ]
+  },
+  {
+   "id": "ss-004",
+   "fila": "ss",
+   "min": 25,
+   "aulas": [
+    {
+     "mod": 5,
+     "modulo": "Fundamentos Históricos e Teórico-Metodológicos",
+     "aula": "Serviço Social: institucionalização e o positivismo",
+     "min": 25
+    }
+   ]
+  },
+  {
+   "id": "ss-005",
+   "fila": "ss",
+   "min": 44,
+   "aulas": [
+    {
+     "mod": 5,
+     "modulo": "Fundamentos Históricos e Teórico-Metodológicos",
+     "aula": "Serviço Social de caso, grupo e comunidade",
+     "min": 44
+    }
+   ]
+  },
+  {
+   "id": "ss-006",
+   "fila": "ss",
+   "min": 20,
+   "aulas": [
+    {
+     "mod": 5,
+     "modulo": "Fundamentos Históricos e Teórico-Metodológicos",
+     "aula": "Sincretismo: a tese de José Paulo Netto",
+     "min": 20
+    }
+   ]
+  },
+  {
+   "id": "ss-007",
+   "fila": "ss",
+   "min": 29,
+   "aulas": [
+    {
+     "mod": 5,
+     "modulo": "Fundamentos Históricos e Teórico-Metodológicos",
+     "aula": "Movimento de Reconceituação",
+     "min": 29
+    }
+   ]
+  },
+  {
+   "id": "ss-008",
+   "fila": "ss",
+   "min": 51,
+   "aulas": [
+    {
+     "mod": 5,
+     "modulo": "Fundamentos Históricos e Teórico-Metodológicos",
+     "aula": "Serviço Social e Contemporaneidade",
+     "min": 51
+    }
+   ]
+  },
+  {
+   "id": "ss-009",
+   "fila": "ss",
+   "min": 25,
+   "aulas": [
+    {
+     "mod": 5,
+     "modulo": "Fundamentos Históricos e Teórico-Metodológicos",
+     "aula": "Questões Comentadas de Fundamentos",
+     "min": 25
+    }
+   ]
+  },
+  {
+   "id": "ss-010",
+   "fila": "ss",
+   "min": 31,
+   "aulas": [
+    {
+     "mod": 6,
+     "modulo": "Questão Social e Serviço Social",
+     "aula": "Conceito de \"questão social\" e o pauperismo",
+     "min": 31
+    }
+   ]
+  },
+  {
+   "id": "ss-011",
+   "fila": "ss",
+   "min": 39,
+   "aulas": [
+    {
+     "mod": 6,
+     "modulo": "Questão Social e Serviço Social",
+     "aula": "Elementos históricos da \"questão social\"",
+     "min": 39
+    }
+   ]
+  },
+  {
+   "id": "ss-012",
+   "fila": "ss",
+   "min": 46,
+   "aulas": [
+    {
+     "mod": 6,
+     "modulo": "Questão Social e Serviço Social",
+     "aula": "O objeto de trabalho do Serviço Social",
+     "min": 46
+    }
+   ]
+  },
+  {
+   "id": "ss-013",
+   "fila": "ss",
+   "min": 31,
+   "aulas": [
+    {
+     "mod": 6,
+     "modulo": "Questão Social e Serviço Social",
+     "aula": "Questão Social e desafios contemporâneos no neoliberalismo",
+     "min": 31
+    }
+   ]
+  },
+  {
+   "id": "ss-014",
+   "fila": "ss",
+   "min": 31,
+   "aulas": [
+    {
+     "mod": 6,
+     "modulo": "Questão Social e Serviço Social",
+     "aula": "Novas expressões, a pobreza e a exclusão social",
+     "min": 31
+    }
+   ]
+  },
+  {
+   "id": "ss-015",
+   "fila": "ss",
+   "min": 44,
+   "aulas": [
+    {
+     "mod": 8,
+     "modulo": "Ética Profissional e Projeto Ético-Político",
+     "aula": "Fundamentos da Ética, a Moral e o Cotidiano",
+     "min": 44
+    }
+   ]
+  },
+  {
+   "id": "ss-016",
+   "fila": "ss",
+   "min": 47,
+   "aulas": [
+    {
+     "mod": 8,
+     "modulo": "Ética Profissional e Projeto Ético-Político",
+     "aula": "Ética Profissional",
+     "min": 47
+    }
+   ]
+  },
+  {
+   "id": "ss-017",
+   "fila": "ss",
+   "min": 47,
+   "aulas": [
+    {
+     "mod": 8,
+     "modulo": "Ética Profissional e Projeto Ético-Político",
+     "aula": "Projeto Ético-político",
+     "min": 47
+    }
+   ]
+  },
+  {
+   "id": "ss-018",
+   "fila": "ss",
+   "min": 29,
+   "aulas": [
+    {
+     "mod": 9,
+     "modulo": "Código de Ética Profissional",
+     "aula": "Introdução",
+     "min": 29
+    }
+   ]
+  },
+  {
+   "id": "ss-019",
+   "fila": "ss",
+   "min": 33,
+   "aulas": [
+    {
+     "mod": 9,
+     "modulo": "Código de Ética Profissional",
+     "aula": "Princípios Profissionais",
+     "min": 24
+    },
+    {
+     "mod": 9,
+     "modulo": "Código de Ética Profissional",
+     "aula": "Conjunto CFESS/CRESS",
+     "min": 9
+    }
+   ]
+  },
+  {
+   "id": "ss-020",
+   "fila": "ss",
+   "min": 37,
+   "aulas": [
+    {
+     "mod": 9,
+     "modulo": "Código de Ética Profissional",
+     "aula": "Direitos e Responsabilidades Gerais",
+     "min": 37
+    }
+   ]
+  },
+  {
+   "id": "ss-021",
+   "fila": "ss",
+   "min": 29,
+   "aulas": [
+    {
+     "mod": 9,
+     "modulo": "Código de Ética Profissional",
+     "aula": "Relações Profissionais: direitos, deveres e vedações",
+     "min": 13
+    },
+    {
+     "mod": 9,
+     "modulo": "Código de Ética Profissional",
+     "aula": "Sigilo e relação profissional com a justiça",
+     "min": 16
+    }
+   ]
+  },
+  {
+   "id": "ss-022",
+   "fila": "ss",
+   "min": 25,
+   "aulas": [
+    {
+     "mod": 9,
+     "modulo": "Código de Ética Profissional",
+     "aula": "Infrações disciplinares e penalidades",
+     "min": 25
+    }
+   ]
+  },
+  {
+   "id": "ss-023",
+   "fila": "ss",
+   "min": 32,
+   "aulas": [
+    {
+     "mod": 10,
+     "modulo": "Lei de Regulamentação (Lei 8.662/93)",
+     "aula": "Introdução e requisitos para o exercício",
+     "min": 16
+    },
+    {
+     "mod": 10,
+     "modulo": "Lei de Regulamentação (Lei 8.662/93)",
+     "aula": "Competências e atribuições profissionais",
+     "min": 16
+    }
+   ]
+  },
+  {
+   "id": "ss-024",
+   "fila": "ss",
+   "min": 28,
+   "aulas": [
+    {
+     "mod": 10,
+     "modulo": "Lei de Regulamentação (Lei 8.662/93)",
+     "aula": "Atribuições privativas e 30h semanais",
+     "min": 28
+    }
+   ]
+  },
+  {
+   "id": "ss-025",
+   "fila": "ss",
+   "min": 29,
+   "aulas": [
+    {
+     "mod": 10,
+     "modulo": "Lei de Regulamentação (Lei 8.662/93)",
+     "aula": "Entidades da categoria: CFESS/CRESS",
+     "min": 29
+    }
+   ]
+  },
+  {
+   "id": "ss-026",
+   "fila": "ss",
+   "min": 24,
+   "aulas": [
+    {
+     "mod": 10,
+     "modulo": "Lei de Regulamentação (Lei 8.662/93)",
+     "aula": "Penalidades, anuidade e outras disposições",
+     "min": 24
+    }
+   ]
+  },
+  {
+   "id": "ss-027",
+   "fila": "ss",
+   "min": 37,
+   "aulas": [
+    {
+     "mod": 11,
+     "modulo": "Resoluções do CFESS",
+     "aula": "Resolução 533/2008 (Supervisão Direta de Estágio)",
+     "min": 37
+    }
+   ]
+  },
+  {
+   "id": "ss-028",
+   "fila": "ss",
+   "min": 31,
+   "aulas": [
+    {
+     "mod": 11,
+     "modulo": "Resoluções do CFESS",
+     "aula": "Resolução 557/2009 (Documentos em equipe multi)",
+     "min": 31
+    }
+   ]
+  },
+  {
+   "id": "ss-029",
+   "fila": "ss",
+   "min": 20,
+   "aulas": [
+    {
+     "mod": 11,
+     "modulo": "Resoluções do CFESS",
+     "aula": "Resolução 568/2010 (Multas)",
+     "min": 20
+    }
+   ]
+  },
+  {
+   "id": "ss-030",
+   "fila": "ss",
+   "min": 26,
+   "aulas": [
+    {
+     "mod": 11,
+     "modulo": "Resoluções do CFESS",
+     "aula": "Resolução 569/2010 (Vedação de terapias)",
+     "min": 26
+    }
+   ]
+  },
+  {
+   "id": "ss-031",
+   "fila": "ss",
+   "min": 22,
+   "aulas": [
+    {
+     "mod": 11,
+     "modulo": "Resoluções do CFESS",
+     "aula": "Resolução 572/2010 (Registro/cargos genéricos)",
+     "min": 22
+    }
+   ]
+  },
+  {
+   "id": "ss-032",
+   "fila": "ss",
+   "min": 27,
+   "aulas": [
+    {
+     "mod": 13,
+     "modulo": "Instrumentalidade",
+     "aula": "Instrumentalidade: introdução",
+     "min": 27
+    }
+   ]
+  },
+  {
+   "id": "ss-033",
+   "fila": "ss",
+   "min": 39,
+   "aulas": [
+    {
+     "mod": 13,
+     "modulo": "Instrumentalidade",
+     "aula": "Compreendendo a Instrumentalidade",
+     "min": 21
+    },
+    {
+     "mod": 13,
+     "modulo": "Instrumentalidade",
+     "aula": "Condições objetivas e subjetivas e categorias importantes",
+     "min": 18
+    }
+   ]
+  },
+  {
+   "id": "ss-034",
+   "fila": "ss",
+   "min": 35,
+   "aulas": [
+    {
+     "mod": 13,
+     "modulo": "Instrumentalidade",
+     "aula": "Racionalidade e utilidade social da profissão",
+     "min": 35
+    }
+   ]
+  },
+  {
+   "id": "ss-035",
+   "fila": "ss",
+   "min": 22,
+   "aulas": [
+    {
+     "mod": 13,
+     "modulo": "Instrumentalidade",
+     "aula": "Dimensões da profissão",
+     "min": 22
+    }
+   ]
+  },
+  {
+   "id": "ss-036",
+   "fila": "ss",
+   "min": 38,
+   "aulas": [
+    {
+     "mod": 14,
+     "modulo": "Instrumentos Profissionais",
+     "aula": "Instrumentos Profissionais",
+     "min": 38
+    }
+   ]
+  },
+  {
+   "id": "ss-037",
+   "fila": "ss",
+   "min": 45,
+   "aulas": [
+    {
+     "mod": 14,
+     "modulo": "Instrumentos Profissionais",
+     "aula": "Estudo Social",
+     "min": 45
+    }
+   ]
+  },
+  {
+   "id": "ss-038",
+   "fila": "ss",
+   "min": 33,
+   "aulas": [
+    {
+     "mod": 14,
+     "modulo": "Instrumentos Profissionais",
+     "aula": "Estudo Socioeconômico",
+     "min": 33
+    }
+   ]
+  },
+  {
+   "id": "ss-039",
+   "fila": "ss",
+   "min": 47,
+   "aulas": [
+    {
+     "mod": 14,
+     "modulo": "Instrumentos Profissionais",
+     "aula": "Entrevista",
+     "min": 47
+    }
+   ]
+  },
+  {
+   "id": "ss-040",
+   "fila": "ss",
+   "min": 34,
+   "aulas": [
+    {
+     "mod": 14,
+     "modulo": "Instrumentos Profissionais",
+     "aula": "Entrevista institucional e domiciliar",
+     "min": 34
+    }
+   ]
+  },
+  {
+   "id": "ss-041",
+   "fila": "ss",
+   "min": 24,
+   "aulas": [
+    {
+     "mod": 14,
+     "modulo": "Instrumentos Profissionais",
+     "aula": "Orientação, encaminhamento e articulação da rede",
+     "min": 24
+    }
+   ]
+  },
+  {
+   "id": "ss-042",
+   "fila": "ss",
+   "min": 28,
+   "aulas": [
+    {
+     "mod": 14,
+     "modulo": "Instrumentos Profissionais",
+     "aula": "Documentos: Registros",
+     "min": 28
+    }
+   ]
+  },
+  {
+   "id": "ss-043",
+   "fila": "ss",
+   "min": 35,
+   "aulas": [
+    {
+     "mod": 14,
+     "modulo": "Instrumentos Profissionais",
+     "aula": "Declaração de Atendimento",
+     "min": 18
+    },
+    {
+     "mod": 14,
+     "modulo": "Instrumentos Profissionais",
+     "aula": "Encaminhamento",
+     "min": 17
+    }
+   ]
+  },
+  {
+   "id": "ss-044",
+   "fila": "ss",
+   "min": 37,
+   "aulas": [
+    {
+     "mod": 14,
+     "modulo": "Instrumentos Profissionais",
+     "aula": "Formulário e Prontuários",
+     "min": 11
+    },
+    {
+     "mod": 14,
+     "modulo": "Instrumentos Profissionais",
+     "aula": "Informe em Serviço Social",
+     "min": 11
+    },
+    {
+     "mod": 14,
+     "modulo": "Instrumentos Profissionais",
+     "aula": "Diário de campo",
+     "min": 15
+    }
+   ]
+  },
+  {
+   "id": "ss-045",
+   "fila": "ss",
+   "min": 20,
+   "aulas": [
+    {
+     "mod": 14,
+     "modulo": "Instrumentos Profissionais",
+     "aula": "Relatório Social",
+     "min": 20
+    }
+   ]
+  },
+  {
+   "id": "ss-046",
+   "fila": "ss",
+   "min": 28,
+   "aulas": [
+    {
+     "mod": 14,
+     "modulo": "Instrumentos Profissionais",
+     "aula": "Laudo Social",
+     "min": 28
+    }
+   ]
+  },
+  {
+   "id": "ss-047",
+   "fila": "ss",
+   "min": 36,
+   "aulas": [
+    {
+     "mod": 14,
+     "modulo": "Instrumentos Profissionais",
+     "aula": "Parecer Social",
+     "min": 36
+    }
+   ]
+  },
+  {
+   "id": "ss-048",
+   "fila": "ss",
+   "min": 21,
+   "aulas": [
+    {
+     "mod": 14,
+     "modulo": "Instrumentos Profissionais",
+     "aula": "Perícia Social em Serviço Social",
+     "min": 21
+    }
+   ]
+  },
+  {
+   "id": "ss-049",
+   "fila": "ss",
+   "min": 34,
+   "aulas": [
+    {
+     "mod": 22,
+     "modulo": "LOAS (Lei 8.742/93)",
+     "aula": "LOAS: objetivos e entidades da Assistência Social",
+     "min": 34
+    }
+   ]
+  },
+  {
+   "id": "ss-050",
+   "fila": "ss",
+   "min": 24,
+   "aulas": [
+    {
+     "mod": 22,
+     "modulo": "LOAS (Lei 8.742/93)",
+     "aula": "LOAS: princípios e diretrizes",
+     "min": 24
+    }
+   ]
+  },
+  {
+   "id": "ss-051",
+   "fila": "ss",
+   "min": 27,
+   "aulas": [
+    {
+     "mod": 22,
+     "modulo": "LOAS (Lei 8.742/93)",
+     "aula": "LOAS: Organização e Gestão: SUAS, proteções sociais e CadÚnico",
+     "min": 27
+    }
+   ]
+  },
+  {
+   "id": "ss-052",
+   "fila": "ss",
+   "min": 34,
+   "aulas": [
+    {
+     "mod": 22,
+     "modulo": "LOAS (Lei 8.742/93)",
+     "aula": "LOAS: competências da União, estados, municípios e DF",
+     "min": 34
+    }
+   ]
+  },
+  {
+   "id": "ss-053",
+   "fila": "ss",
+   "min": 27,
+   "aulas": [
+    {
+     "mod": 22,
+     "modulo": "LOAS (Lei 8.742/93)",
+     "aula": "LOAS: conselhos de Assistência Social",
+     "min": 27
+    }
+   ]
+  },
+  {
+   "id": "ss-054",
+   "fila": "ss",
+   "min": 28,
+   "aulas": [
+    {
+     "mod": 22,
+     "modulo": "LOAS (Lei 8.742/93)",
+     "aula": "LOAS: BPC",
+     "min": 28
+    }
+   ]
+  },
+  {
+   "id": "ss-055",
+   "fila": "ss",
+   "min": 22,
+   "aulas": [
+    {
+     "mod": 22,
+     "modulo": "LOAS (Lei 8.742/93)",
+     "aula": "LOAS: benefícios eventuais",
+     "min": 22
+    }
+   ]
+  },
+  {
+   "id": "ss-056",
+   "fila": "ss",
+   "min": 27,
+   "aulas": [
+    {
+     "mod": 22,
+     "modulo": "LOAS (Lei 8.742/93)",
+     "aula": "LOAS: serviços, programas e projetos",
+     "min": 27
+    }
+   ]
+  },
+  {
+   "id": "ss-057",
+   "fila": "ss",
+   "min": 30,
+   "aulas": [
+    {
+     "mod": 22,
+     "modulo": "LOAS (Lei 8.742/93)",
+     "aula": "LOAS: auxílio-inclusão",
+     "min": 30
+    }
+   ]
+  },
+  {
+   "id": "ss-058",
+   "fila": "ss",
+   "min": 39,
+   "aulas": [
+    {
+     "mod": 22,
+     "modulo": "LOAS (Lei 8.742/93)",
+     "aula": "LOAS: financiamento",
+     "min": 23
+    },
+    {
+     "mod": 22,
+     "modulo": "LOAS (Lei 8.742/93)",
+     "aula": "LOAS: disposições gerais",
+     "min": 16
+    }
+   ]
+  },
+  {
+   "id": "ss-059",
+   "fila": "ss",
+   "min": 37,
+   "aulas": [
+    {
+     "mod": 23,
+     "modulo": "Política de Assistência Social e SUAS",
+     "aula": "Política Nacional de Assistência Social (PNAS)",
+     "min": 37
+    }
+   ]
+  },
+  {
+   "id": "ss-060",
+   "fila": "ss",
+   "min": 40,
+   "aulas": [
+    {
+     "mod": 23,
+     "modulo": "Política de Assistência Social e SUAS",
+     "aula": "Tipificação Nacional dos Serviços Socioassistenciais",
+     "min": 40
+    }
+   ]
+  },
+  {
+   "id": "ss-061",
+   "fila": "ss",
+   "min": 34,
+   "aulas": [
+    {
+     "mod": 23,
+     "modulo": "Política de Assistência Social e SUAS",
+     "aula": "Programa Bolsa Família e Condicionalidades",
+     "min": 34
+    }
+   ]
+  },
+  {
+   "id": "ss-062",
+   "fila": "ss",
+   "min": 36,
+   "aulas": [
+    {
+     "mod": 23,
+     "modulo": "Política de Assistência Social e SUAS",
+     "aula": "Parâmetros de Atuação na Assistência Social",
+     "min": 36
+    }
+   ]
+  },
+  {
+   "id": "ss-063",
+   "fila": "ss",
+   "min": 34,
+   "aulas": [
+    {
+     "mod": 24,
+     "modulo": "NOB/SUAS 2012",
+     "aula": "NOB/SUAS 2012: Partes 1 a 3",
+     "min": 34
+    }
+   ]
+  },
+  {
+   "id": "ss-064",
+   "fila": "ss",
+   "min": 36,
+   "aulas": [
+    {
+     "mod": 24,
+     "modulo": "NOB/SUAS 2012",
+     "aula": "NOB/SUAS 2012: Partes 4 a 6",
+     "min": 36
+    }
+   ]
+  },
+  {
+   "id": "ss-065",
+   "fila": "ss",
+   "min": 33,
+   "aulas": [
+    {
+     "mod": 24,
+     "modulo": "NOB/SUAS 2012",
+     "aula": "NOB/SUAS 2012: Questões Comentadas",
+     "min": 33
+    }
+   ]
+  },
+  {
+   "id": "ss-066",
+   "fila": "ss",
+   "min": 42,
+   "aulas": [
+    {
+     "mod": 32,
+     "modulo": "Famílias e Serviço Social",
+     "aula": "História da Família",
+     "min": 42
+    }
+   ]
+  },
+  {
+   "id": "ss-067",
+   "fila": "ss",
+   "min": 19,
+   "aulas": [
+    {
+     "mod": 32,
+     "modulo": "Famílias e Serviço Social",
+     "aula": "Conceitos e tipos de famílias",
+     "min": 19
+    }
+   ]
+  },
+  {
+   "id": "ss-068",
+   "fila": "ss",
+   "min": 31,
+   "aulas": [
+    {
+     "mod": 32,
+     "modulo": "Famílias e Serviço Social",
+     "aula": "Proteção social: propostas familista e protetiva",
+     "min": 31
+    }
+   ]
+  },
+  {
+   "id": "ss-069",
+   "fila": "ss",
+   "min": 45,
+   "aulas": [
+    {
+     "mod": 32,
+     "modulo": "Famílias e Serviço Social",
+     "aula": "Serviço Social e trabalho com famílias",
+     "min": 45
+    }
+   ]
+  },
+  {
+   "id": "ss-070",
+   "fila": "ss",
+   "min": 27,
+   "aulas": [
+    {
+     "mod": 15,
+     "modulo": "Política Social e Serviço Social",
+     "aula": "Concepção e Conceito",
+     "min": 27
+    }
+   ]
+  },
+  {
+   "id": "ss-071",
+   "fila": "ss",
+   "min": 45,
+   "aulas": [
+    {
+     "mod": 15,
+     "modulo": "Política Social e Serviço Social",
+     "aula": "Fundamentos Históricos e Econômicos",
+     "min": 45
+    }
+   ]
+  },
+  {
+   "id": "ss-072",
+   "fila": "ss",
+   "min": 31,
+   "aulas": [
+    {
+     "mod": 15,
+     "modulo": "Política Social e Serviço Social",
+     "aula": "Welfare State e o Estado de Bem-Estar Social",
+     "min": 31
+    }
+   ]
+  },
+  {
+   "id": "ss-073",
+   "fila": "ss",
+   "min": 35,
+   "aulas": [
+    {
+     "mod": 15,
+     "modulo": "Política Social e Serviço Social",
+     "aula": "Formação Histórica no Brasil",
+     "min": 35
+    }
+   ]
+  },
+  {
+   "id": "ss-074",
+   "fila": "ss",
+   "min": 26,
+   "aulas": [
+    {
+     "mod": 15,
+     "modulo": "Política Social e Serviço Social",
+     "aula": "Crise, Neoliberalismo e Contrarreformas",
+     "min": 26
+    }
+   ]
+  },
+  {
+   "id": "ss-075",
+   "fila": "ss",
+   "min": 18,
+   "aulas": [
+    {
+     "mod": 15,
+     "modulo": "Política Social e Serviço Social",
+     "aula": "A Relação com o Serviço Social e o Projeto Ético-Político",
+     "min": 18
+    }
+   ]
+  },
+  {
+   "id": "ss-076",
+   "fila": "ss",
+   "min": 19,
+   "aulas": [
+    {
+     "mod": 16,
+     "modulo": "Políticas Públicas",
+     "aula": "Conceitos e Tipologias",
+     "min": 19
+    }
+   ]
+  },
+  {
+   "id": "ss-077",
+   "fila": "ss",
+   "min": 27,
+   "aulas": [
+    {
+     "mod": 16,
+     "modulo": "Políticas Públicas",
+     "aula": "Ciclos de Políticas Públicas",
+     "min": 27
+    }
+   ]
+  },
+  {
+   "id": "ss-078",
+   "fila": "ss",
+   "min": 29,
+   "aulas": [
+    {
+     "mod": 16,
+     "modulo": "Políticas Públicas",
+     "aula": "Federalismo, Descentralização e Sistemas",
+     "min": 29
+    }
+   ]
+  },
+  {
+   "id": "ss-079",
+   "fila": "ss",
+   "min": 37,
+   "aulas": [
+    {
+     "mod": 16,
+     "modulo": "Políticas Públicas",
+     "aula": "Intersetorialidade e Trabalho em Rede",
+     "min": 37
+    }
+   ]
+  },
+  {
+   "id": "ss-080",
+   "fila": "ss",
+   "min": 44,
+   "aulas": [
+    {
+     "mod": 21,
+     "modulo": "Planejamento em Serviço Social",
+     "aula": "Planejamento em Serviço Social",
+     "min": 44
+    }
+   ]
+  },
+  {
+   "id": "ss-081",
+   "fila": "ss",
+   "min": 41,
+   "aulas": [
+    {
+     "mod": 21,
+     "modulo": "Planejamento em Serviço Social",
+     "aula": "Avaliação de projetos sociais",
+     "min": 41
+    }
+   ]
+  },
+  {
+   "id": "ss-082",
+   "fila": "ss",
+   "min": 24,
+   "aulas": [
+    {
+     "mod": 21,
+     "modulo": "Planejamento em Serviço Social",
+     "aula": "Projetos Sociais",
+     "min": 24
+    }
+   ]
+  },
+  {
+   "id": "ss-083",
+   "fila": "ss",
+   "min": 35,
+   "aulas": [
+    {
+     "mod": 33,
+     "modulo": "ECA",
+     "aula": "Disposições Preliminares do ECA",
+     "min": 35
+    }
+   ]
+  },
+  {
+   "id": "ss-084",
+   "fila": "ss",
+   "min": 28,
+   "aulas": [
+    {
+     "mod": 33,
+     "modulo": "ECA",
+     "aula": "Direitos Fundamentais das Crianças e Adolescentes",
+     "min": 28
+    }
+   ]
+  },
+  {
+   "id": "ss-085",
+   "fila": "ss",
+   "min": 35,
+   "aulas": [
+    {
+     "mod": 33,
+     "modulo": "ECA",
+     "aula": "Família e Direito à Convivência Familiar e Comunitária",
+     "min": 35
+    }
+   ]
+  },
+  {
+   "id": "ss-086",
+   "fila": "ss",
+   "min": 35,
+   "aulas": [
+    {
+     "mod": 33,
+     "modulo": "ECA",
+     "aula": "Família Natural e Extensa",
+     "min": 35
+    }
+   ]
+  },
+  {
+   "id": "ss-087",
+   "fila": "ss",
+   "min": 24,
+   "aulas": [
+    {
+     "mod": 33,
+     "modulo": "ECA",
+     "aula": "Família substituta: Guarda e Tutela",
+     "min": 24
+    }
+   ]
+  },
+  {
+   "id": "ss-088",
+   "fila": "ss",
+   "min": 41,
+   "aulas": [
+    {
+     "mod": 33,
+     "modulo": "ECA",
+     "aula": "Família substituta: adoção",
+     "min": 41
+    }
+   ]
+  },
+  {
+   "id": "ss-089",
+   "fila": "ss",
+   "min": 33,
+   "aulas": [
+    {
+     "mod": 33,
+     "modulo": "ECA",
+     "aula": "Educação, Cultura, Esporte, Lazer e Profissionalização",
+     "min": 33
+    }
+   ]
+  },
+  {
+   "id": "ss-090",
+   "fila": "ss",
+   "min": 20,
+   "aulas": [
+    {
+     "mod": 33,
+     "modulo": "ECA",
+     "aula": "Prevenção, produtos e serviços e autorização para viajar",
+     "min": 20
+    }
+   ]
+  },
+  {
+   "id": "ss-091",
+   "fila": "ss",
+   "min": 28,
+   "aulas": [
+    {
+     "mod": 33,
+     "modulo": "ECA",
+     "aula": "Política de Atendimento e das Entidades",
+     "min": 28
+    }
+   ]
+  },
+  {
+   "id": "ss-092",
+   "fila": "ss",
+   "min": 44,
+   "aulas": [
+    {
+     "mod": 33,
+     "modulo": "ECA",
+     "aula": "Das Medidas de Proteção",
+     "min": 44
+    }
+   ]
+  },
+  {
+   "id": "ss-093",
+   "fila": "ss",
+   "min": 36,
+   "aulas": [
+    {
+     "mod": 33,
+     "modulo": "ECA",
+     "aula": "Ato Infracional e Medidas Socioeducativas",
+     "min": 25
+    },
+    {
+     "mod": 33,
+     "modulo": "ECA",
+     "aula": "Medidas Pertinentes aos Pais ou Responsável",
+     "min": 11
+    }
+   ]
+  },
+  {
+   "id": "ss-094",
+   "fila": "ss",
+   "min": 42,
+   "aulas": [
+    {
+     "mod": 33,
+     "modulo": "ECA",
+     "aula": "Conselho Tutelar",
+     "min": 42
+    }
+   ]
+  },
+  {
+   "id": "ss-095",
+   "fila": "ss",
+   "min": 42,
+   "aulas": [
+    {
+     "mod": 38,
+     "modulo": "Estatuto da Pessoa Idosa",
+     "aula": "Disposições Preliminares e Direitos Fundamentais",
+     "min": 42
+    }
+   ]
+  },
+  {
+   "id": "ss-096",
+   "fila": "ss",
+   "min": 28,
+   "aulas": [
+    {
+     "mod": 38,
+     "modulo": "Estatuto da Pessoa Idosa",
+     "aula": "Direito à Vida, Liberdade e Respeito, Saúde e Alimentos",
+     "min": 28
+    }
+   ]
+  },
+  {
+   "id": "ss-097",
+   "fila": "ss",
+   "min": 30,
+   "aulas": [
+    {
+     "mod": 38,
+     "modulo": "Estatuto da Pessoa Idosa",
+     "aula": "Direito à Educação, Lazer, Trabalho e Previdência",
+     "min": 30
+    }
+   ]
+  },
+  {
+   "id": "ss-098",
+   "fila": "ss",
+   "min": 28,
+   "aulas": [
+    {
+     "mod": 38,
+     "modulo": "Estatuto da Pessoa Idosa",
+     "aula": "Direito à Assistência Social, Habitação e Transporte",
+     "min": 28
+    }
+   ]
+  },
+  {
+   "id": "ss-099",
+   "fila": "ss",
+   "min": 38,
+   "aulas": [
+    {
+     "mod": 38,
+     "modulo": "Estatuto da Pessoa Idosa",
+     "aula": "Medidas de Proteção e Política de Atendimento",
+     "min": 38
+    }
+   ]
+  },
+  {
+   "id": "ss-100",
+   "fila": "ss",
+   "min": 23,
+   "aulas": [
+    {
+     "mod": 38,
+     "modulo": "Estatuto da Pessoa Idosa",
+     "aula": "Do Acesso à Justiça",
+     "min": 13
+    },
+    {
+     "mod": 38,
+     "modulo": "Estatuto da Pessoa Idosa",
+     "aula": "Questões Comentadas",
+     "min": 10
+    }
+   ]
+  },
+  {
+   "id": "ss-101",
+   "fila": "ss",
+   "min": 24,
+   "aulas": [
+    {
+     "mod": 40,
+     "modulo": "Estatuto da Pessoa com Deficiência",
+     "aula": "Proteção às Pessoas com Deficiência",
+     "min": 24
+    }
+   ]
+  },
+  {
+   "id": "ss-102",
+   "fila": "ss",
+   "min": 39,
+   "aulas": [
+    {
+     "mod": 40,
+     "modulo": "Estatuto da Pessoa com Deficiência",
+     "aula": "Disposições Gerais",
+     "min": 39
+    }
+   ]
+  },
+  {
+   "id": "ss-103",
+   "fila": "ss",
+   "min": 26,
+   "aulas": [
+    {
+     "mod": 40,
+     "modulo": "Estatuto da Pessoa com Deficiência",
+     "aula": "Definições",
+     "min": 26
+    }
+   ]
+  },
+  {
+   "id": "ss-104",
+   "fila": "ss",
+   "min": 30,
+   "aulas": [
+    {
+     "mod": 40,
+     "modulo": "Estatuto da Pessoa com Deficiência",
+     "aula": "Igualdade e Não Discriminação",
+     "min": 30
+    }
+   ]
+  },
+  {
+   "id": "ss-105",
+   "fila": "ss",
+   "min": 40,
+   "aulas": [
+    {
+     "mod": 40,
+     "modulo": "Estatuto da Pessoa com Deficiência",
+     "aula": "Direito à Habilitação e Reabilitação",
+     "min": 12
+    },
+    {
+     "mod": 40,
+     "modulo": "Estatuto da Pessoa com Deficiência",
+     "aula": "Direito à Saúde",
+     "min": 18
+    },
+    {
+     "mod": 40,
+     "modulo": "Estatuto da Pessoa com Deficiência",
+     "aula": "Direito à Assistência Social e Previdência Social",
+     "min": 10
+    }
+   ]
+  },
+  {
+   "id": "ss-106",
+   "fila": "ss",
+   "min": 10,
+   "aulas": [
+    {
+     "mod": 40,
+     "modulo": "Estatuto da Pessoa com Deficiência",
+     "aula": "Acessibilidade e Disposições Gerais",
+     "min": 10
+    }
+   ]
+  },
+  {
+   "id": "ss-107",
+   "fila": "ss",
+   "min": 26,
+   "aulas": [
+    {
+     "mod": 39,
+     "modulo": "Lei Maria da Penha",
+     "aula": "Disposições Preliminares",
+     "min": 26
+    }
+   ]
+  },
+  {
+   "id": "ss-108",
+   "fila": "ss",
+   "min": 38,
+   "aulas": [
+    {
+     "mod": 39,
+     "modulo": "Lei Maria da Penha",
+     "aula": "Da Violência Doméstica e Familiar Contra a Mulher",
+     "min": 15
+    },
+    {
+     "mod": 39,
+     "modulo": "Lei Maria da Penha",
+     "aula": "Das Formas de Violência",
+     "min": 23
+    }
+   ]
+  },
+  {
+   "id": "ss-109",
+   "fila": "ss",
+   "min": 29,
+   "aulas": [
+    {
+     "mod": 39,
+     "modulo": "Lei Maria da Penha",
+     "aula": "Prevenção e Assistência à Mulher em Situação de Violência",
+     "min": 29
+    }
+   ]
+  },
+  {
+   "id": "ss-110",
+   "fila": "ss",
+   "min": 20,
+   "aulas": [
+    {
+     "mod": 39,
+     "modulo": "Lei Maria da Penha",
+     "aula": "Das Medidas Protetivas de Urgência",
+     "min": 20
+    }
+   ]
+  },
+  {
+   "id": "ss-111",
+   "fila": "ss",
+   "min": 30,
+   "aulas": [
+    {
+     "mod": 39,
+     "modulo": "Lei Maria da Penha",
+     "aula": "Equipe de Atendimento Multidisciplinar e Disposições Finais",
+     "min": 30
+    }
+   ]
+  },
+  {
+   "id": "ss-112",
+   "fila": "ss",
+   "min": 30,
+   "aulas": [
+    {
+     "mod": 27,
+     "modulo": "Política de Saúde",
+     "aula": "História da Saúde no Brasil",
+     "min": 30
+    }
+   ]
+  },
+  {
+   "id": "ss-113",
+   "fila": "ss",
+   "min": 39,
+   "aulas": [
+    {
+     "mod": 27,
+     "modulo": "Política de Saúde",
+     "aula": "Modelos e determinantes sociais",
+     "min": 39
+    }
+   ]
+  },
+  {
+   "id": "ss-114",
+   "fila": "ss",
+   "min": 41,
+   "aulas": [
+    {
+     "mod": 27,
+     "modulo": "Política de Saúde",
+     "aula": "SUS na Constituição Federal",
+     "min": 41
+    }
+   ]
+  },
+  {
+   "id": "ss-115",
+   "fila": "ss",
+   "min": 32,
+   "aulas": [
+    {
+     "mod": 28,
+     "modulo": "SUS: Lei 8.080/90",
+     "aula": "8.080: disposição preliminar e disposições gerais",
+     "min": 32
+    }
+   ]
+  },
+  {
+   "id": "ss-116",
+   "fila": "ss",
+   "min": 45,
+   "aulas": [
+    {
+     "mod": 28,
+     "modulo": "SUS: Lei 8.080/90",
+     "aula": "8.080: objetivos e atribuições",
+     "min": 45
+    }
+   ]
+  },
+  {
+   "id": "ss-117",
+   "fila": "ss",
+   "min": 23,
+   "aulas": [
+    {
+     "mod": 28,
+     "modulo": "SUS: Lei 8.080/90",
+     "aula": "8.080: princípios e diretrizes",
+     "min": 23
+    }
+   ]
+  },
+  {
+   "id": "ss-118",
+   "fila": "ss",
+   "min": 31,
+   "aulas": [
+    {
+     "mod": 28,
+     "modulo": "SUS: Lei 8.080/90",
+     "aula": "8.080: organização, direção e gestão",
+     "min": 31
+    }
+   ]
+  },
+  {
+   "id": "ss-119",
+   "fila": "ss",
+   "min": 58,
+   "aulas": [
+    {
+     "mod": 28,
+     "modulo": "SUS: Lei 8.080/90",
+     "aula": "8.080: competência e atribuições",
+     "min": 58
+    }
+   ]
+  },
+  {
+   "id": "ss-120",
+   "fila": "ss",
+   "min": 33,
+   "aulas": [
+    {
+     "mod": 28,
+     "modulo": "SUS: Lei 8.080/90",
+     "aula": "8.080: financiamento, planejamento e orçamento",
+     "min": 33
+    }
+   ]
+  },
+  {
+   "id": "ss-121",
+   "fila": "ss",
+   "min": 28,
+   "aulas": [
+    {
+     "mod": 29,
+     "modulo": "Legislações do SUS",
+     "aula": "Lei 8.142/1990: controle social e financiamento",
+     "min": 28
+    }
+   ]
+  },
+  {
+   "id": "ss-122",
+   "fila": "ss",
+   "min": 31,
+   "aulas": [
+    {
+     "mod": 29,
+     "modulo": "Legislações do SUS",
+     "aula": "Política Nacional de Humanização (PNH)",
+     "min": 31
+    }
+   ]
+  },
+  {
+   "id": "ss-123",
+   "fila": "ss",
+   "min": 64,
+   "aulas": [
+    {
+     "mod": 29,
+     "modulo": "Legislações do SUS",
+     "aula": "PNAB: Política Nacional de Atenção Básica",
+     "min": 64
+    }
+   ]
+  },
+  {
+   "id": "ss-124",
+   "fila": "ss",
+   "min": 42,
+   "aulas": [
+    {
+     "mod": 29,
+     "modulo": "Legislações do SUS",
+     "aula": "Redes de Atenção à Saúde (RAS)",
+     "min": 42
+    }
+   ]
+  },
+  {
+   "id": "ss-125",
+   "fila": "ss",
+   "min": 170,
+   "aulas": [
+    {
+     "mod": 26,
+     "modulo": "Serviço Social e Saúde",
+     "aula": "Parâmetros de Atuação do Assistente Social na Saúde",
+     "min": 170
+    }
+   ]
+  },
+  {
+   "id": "ss-126",
+   "fila": "ss",
+   "min": 37,
+   "aulas": [
+    {
+     "mod": 31,
+     "modulo": "Saúde Mental",
+     "aula": "Reforma Psiquiátrica",
+     "min": 37
+    }
+   ]
+  },
+  {
+   "id": "ss-127",
+   "fila": "ss",
+   "min": 41,
+   "aulas": [
+    {
+     "mod": 31,
+     "modulo": "Saúde Mental",
+     "aula": "Lei 10.216/2001: Política Nacional de Saúde Mental",
+     "min": 41
+    }
+   ]
+  },
+  {
+   "id": "ss-128",
+   "fila": "ss",
+   "min": 33,
+   "aulas": [
+    {
+     "mod": 37,
+     "modulo": "SINASE",
+     "aula": "Disposições Gerais",
+     "min": 33
+    }
+   ]
+  },
+  {
+   "id": "ss-129",
+   "fila": "ss",
+   "min": 27,
+   "aulas": [
+    {
+     "mod": 37,
+     "modulo": "SINASE",
+     "aula": "Das competências",
+     "min": 27
+    }
+   ]
+  },
+  {
+   "id": "ss-130",
+   "fila": "ss",
+   "min": 32,
+   "aulas": [
+    {
+     "mod": 37,
+     "modulo": "SINASE",
+     "aula": "Planos e Programas de Atendimento Socioeducativo",
+     "min": 32
+    }
+   ]
+  },
+  {
+   "id": "ss-131",
+   "fila": "ss",
+   "min": 32,
+   "aulas": [
+    {
+     "mod": 37,
+     "modulo": "SINASE",
+     "aula": "Execução das Medidas",
+     "min": 32
+    }
+   ]
+  },
+  {
+   "id": "ss-132",
+   "fila": "ss",
+   "min": 47,
+   "aulas": [
+    {
+     "mod": 17,
+     "modulo": "Crise do Capital",
+     "aula": "Crise",
+     "min": 47
+    }
+   ]
+  },
+  {
+   "id": "ss-133",
+   "fila": "ss",
+   "min": 47,
+   "aulas": [
+    {
+     "mod": 17,
+     "modulo": "Crise do Capital",
+     "aula": "Reestruturação Produtiva",
+     "min": 47
+    }
+   ]
+  },
+  {
+   "id": "ss-134",
+   "fila": "ss",
+   "min": 31,
+   "aulas": [
+    {
+     "mod": 17,
+     "modulo": "Crise do Capital",
+     "aula": "Contrarreforma do Estado e Neoliberalismo",
+     "min": 31
+    }
+   ]
+  },
+  {
+   "id": "ss-135",
+   "fila": "ss",
+   "min": 31,
+   "aulas": [
+    {
+     "mod": 17,
+     "modulo": "Crise do Capital",
+     "aula": "Neoliberalismo e Pós-modernidade",
+     "min": 31
+    }
+   ]
+  },
+  {
+   "id": "ss-136",
+   "fila": "ss",
+   "min": 60,
+   "aulas": [
+    {
+     "mod": 19,
+     "modulo": "Interdisciplinaridade",
+     "aula": "Inter/Multi/Pluri/Transdisciplinaridade",
+     "min": 60
+    }
+   ]
+  },
+  {
+   "id": "ss-137",
+   "fila": "ss",
+   "min": 41,
+   "aulas": [
+    {
+     "mod": 19,
+     "modulo": "Interdisciplinaridade",
+     "aula": "Interdisciplinaridade e Serviço Social",
+     "min": 41
+    }
+   ]
+  },
+  {
+   "id": "ss-138",
+   "fila": "ss",
+   "min": 44,
+   "aulas": [
+    {
+     "mod": 18,
+     "modulo": "Assessoria e Consultoria",
+     "aula": "Introdução à assessoria e consultoria",
+     "min": 44
+    }
+   ]
+  },
+  {
+   "id": "ss-139",
+   "fila": "ss",
+   "min": 25,
+   "aulas": [
+    {
+     "mod": 18,
+     "modulo": "Assessoria e Consultoria",
+     "aula": "Conceitos de assessoria e consultoria",
+     "min": 25
+    }
+   ]
+  },
+  {
+   "id": "ss-140",
+   "fila": "ss",
+   "min": 30,
+   "aulas": [
+    {
+     "mod": 20,
+     "modulo": "Dimensão Investigativa e Pesquisa",
+     "aula": "Pesquisa",
+     "min": 30
+    }
+   ]
+  },
+  {
+   "id": "ss-141",
+   "fila": "ss",
+   "min": 33,
+   "aulas": [
+    {
+     "mod": 20,
+     "modulo": "Dimensão Investigativa e Pesquisa",
+     "aula": "Pesquisa e Serviço Social",
+     "min": 33
+    }
+   ]
+  },
+  {
+   "id": "ss-142",
+   "fila": "ss",
+   "min": 32,
+   "aulas": [
+    {
+     "mod": 20,
+     "modulo": "Dimensão Investigativa e Pesquisa",
+     "aula": "Tipos de Pesquisa",
+     "min": 32
+    }
+   ]
+  },
+  {
+   "id": "ss-143",
+   "fila": "ss",
+   "min": 37,
+   "aulas": [
+    {
+     "mod": 7,
+     "modulo": "Formação Profissional (ABEPSS)",
+     "aula": "Diretrizes Curriculares da ABEPSS",
+     "min": 37
+    }
+   ]
+  },
+  {
+   "id": "ss-144",
+   "fila": "ss",
+   "min": 39,
+   "aulas": [
+    {
+     "mod": 7,
+     "modulo": "Formação Profissional (ABEPSS)",
+     "aula": "Estruturas e Conteúdos das Diretrizes",
+     "min": 39
+    }
+   ]
+  },
+  {
+   "id": "pt-001",
+   "fila": "pt",
+   "min": 132,
+   "aulas": [
+    {
+     "mod": 61,
+     "modulo": "Questões Comentadas de Português",
+     "aula": "Questões comentadas FGV: Bloco 01",
+     "min": 132
+    }
+   ]
+  },
+  {
+   "id": "pt-002",
+   "fila": "pt",
+   "min": 25,
+   "aulas": [
+    {
+     "mod": 61,
+     "modulo": "Questões Comentadas de Português",
+     "aula": "Questões comentadas FGV: Bloco 02",
+     "min": 25
+    }
+   ]
+  },
+  {
+   "id": "pt-003",
+   "fila": "pt",
+   "min": 116,
+   "aulas": [
+    {
+     "mod": 61,
+     "modulo": "Questões Comentadas de Português",
+     "aula": "Clube As FGV: Bloco 01",
+     "min": 116
+    }
+   ]
+  },
+  {
+   "id": "pt-004",
+   "fila": "pt",
+   "min": 97,
+   "aulas": [
+    {
+     "mod": 61,
+     "modulo": "Questões Comentadas de Português",
+     "aula": "Clube As FGV: Bloco 02",
+     "min": 97
+    }
+   ]
+  },
+  {
+   "id": "pt-005",
+   "fila": "pt",
+   "min": 102,
+   "aulas": [
+    {
+     "mod": 61,
+     "modulo": "Questões Comentadas de Português",
+     "aula": "Mentoria ao vivo de Língua Portuguesa (Prof. Jobson)",
+     "min": 102
+    }
+   ]
+  },
+  {
+   "id": "pt-006",
+   "fila": "pt",
+   "min": 42,
+   "aulas": [
+    {
+     "mod": 61,
+     "modulo": "Questões Comentadas de Português",
+     "aula": "Questões comentadas FCC: Bloco 01",
+     "min": 42
+    }
+   ]
+  },
+  {
+   "id": "pt-007",
+   "fila": "pt",
+   "min": 29,
+   "aulas": [
+    {
+     "mod": 61,
+     "modulo": "Questões Comentadas de Português",
+     "aula": "Questões comentadas FCC: Bloco 02",
+     "min": 29
+    }
+   ]
+  },
+  {
+   "id": "pt-008",
+   "fila": "pt",
+   "min": 98,
+   "aulas": [
+    {
+     "mod": 61,
+     "modulo": "Questões Comentadas de Português",
+     "aula": "Questões comentadas IBFC",
+     "min": 98
+    }
+   ]
+  },
+  {
+   "id": "pt-009",
+   "fila": "pt",
+   "min": 57,
+   "aulas": [
+    {
+     "mod": 61,
+     "modulo": "Questões Comentadas de Português",
+     "aula": "Questões comentadas IDECAN: Bloco 01",
+     "min": 57
+    }
+   ]
+  },
+  {
+   "id": "pt-010",
+   "fila": "pt",
+   "min": 31,
+   "aulas": [
+    {
+     "mod": 61,
+     "modulo": "Questões Comentadas de Português",
+     "aula": "Questões comentadas IDECAN: Bloco 02",
+     "min": 31
+    }
+   ]
+  },
+  {
+   "id": "sab-001",
+   "fila": "sab",
+   "min": 20,
+   "aulas": [
+    {
+     "mod": 5,
+     "modulo": "Fundamentos",
+     "aula": "Simulado: Fundamentos do Serviço Social",
+     "min": 20
+    }
+   ]
+  },
+  {
+   "id": "sab-002",
+   "fila": "sab",
+   "min": 128,
+   "aulas": [
+    {
+     "mod": 5,
+     "modulo": "Fundamentos",
+     "aula": "Mentoria Além do Gabarito: Fundamentos",
+     "min": 128
+    }
+   ]
+  },
+  {
+   "id": "sab-003",
+   "fila": "sab",
+   "min": 113,
+   "aulas": [
+    {
+     "mod": 8,
+     "modulo": "Ética",
+     "aula": "Mentoria Direto na Questão: Ética, Legislação Profissional e Resoluções",
+     "min": 113
+    }
+   ]
+  },
+  {
+   "id": "sab-004",
+   "fila": "sab",
+   "min": 20,
+   "aulas": [
+    {
+     "mod": 11,
+     "modulo": "Resoluções",
+     "aula": "Simulado: Resoluções do CFESS",
+     "min": 20
+    }
+   ]
+  },
+  {
+   "id": "sab-005",
+   "fila": "sab",
+   "min": 81,
+   "aulas": [
+    {
+     "mod": 23,
+     "modulo": "Assistência Social",
+     "aula": "Revisão de Assistência Social para Concursos: SEDES-DF",
+     "min": 81
+    }
+   ]
+  },
+  {
+   "id": "sab-006",
+   "fila": "sab",
+   "min": 152,
+   "aulas": [
+    {
+     "mod": 23,
+     "modulo": "Assistência Social",
+     "aula": "Assistência Social como Direito",
+     "min": 152
+    }
+   ]
+  },
+  {
+   "id": "sab-007",
+   "fila": "sab",
+   "min": 134,
+   "aulas": [
+    {
+     "mod": 50,
+     "modulo": "Questões de Serviço Social",
+     "aula": "Mentoria Direto na Questão: Assistência Social",
+     "min": 134
+    }
+   ]
+  },
+  {
+   "id": "sab-008",
+   "fila": "sab",
+   "min": 117,
+   "aulas": [
+    {
+     "mod": 16,
+     "modulo": "Política Social",
+     "aula": "Master Mentoria: Política Social",
+     "min": 117
+    }
+   ]
+  },
+  {
+   "id": "sab-009",
+   "fila": "sab",
+   "min": 96,
+   "aulas": [
+    {
+     "mod": 21,
+     "modulo": "Planejamento",
+     "aula": "Mentoria ao Vivo: Planejamento",
+     "min": 96
+    }
+   ]
+  },
+  {
+   "id": "sab-010",
+   "fila": "sab",
+   "min": 127,
+   "aulas": [
+    {
+     "mod": 33,
+     "modulo": "ECA",
+     "aula": "Direto na Questão: ECA",
+     "min": 127
+    }
+   ]
+  },
+  {
+   "id": "sab-011",
+   "fila": "sab",
+   "min": 142,
+   "aulas": [
+    {
+     "mod": 38,
+     "modulo": "Pessoa Idosa",
+     "aula": "Mentoria: Política Nacional do Idoso",
+     "min": 142
+    }
+   ]
+  },
+  {
+   "id": "sab-012",
+   "fila": "sab",
+   "min": 130,
+   "aulas": [
+    {
+     "mod": 66,
+     "modulo": "FGV",
+     "aula": "Clube As FGV: Questões de Serviço Social 1",
+     "min": 130
+    }
+   ]
+  },
+  {
+   "id": "sab-013",
+   "fila": "sab",
+   "min": 126,
+   "aulas": [
+    {
+     "mod": 66,
+     "modulo": "FGV",
+     "aula": "Clube As FGV: Questões de Serviço Social 2",
+     "min": 126
+    }
+   ]
+  },
+  {
+   "id": "sab-014",
+   "fila": "sab",
+   "min": 154,
+   "aulas": [
+    {
+     "mod": 29,
+     "modulo": "Saúde",
+     "aula": "Mentoria Direto na Questão: Intensivão da Saúde",
+     "min": 154
+    }
+   ]
+  },
+  {
+   "id": "sab-015",
+   "fila": "sab",
+   "min": 105,
+   "aulas": [
+    {
+     "mod": 67,
+     "modulo": "FGV",
+     "aula": "Clube As FGV: Questões de Serviço Social 3",
+     "min": 105
+    }
+   ]
+  },
+  {
+   "id": "sab-016",
+   "fila": "sab",
+   "min": 116,
+   "aulas": [
+    {
+     "mod": 67,
+     "modulo": "FGV",
+     "aula": "Clube As FGV: Questões de Serviço Social 4",
+     "min": 116
+    }
+   ]
+  },
+  {
+   "id": "sab-017",
+   "fila": "sab",
+   "min": 150,
+   "aulas": [
+    {
+     "mod": 67,
+     "modulo": "FGV",
+     "aula": "Revisão FGV 1: Questões de Serviço Social",
+     "min": 150
+    }
+   ]
+  },
+  {
+   "id": "sab-018",
+   "fila": "sab",
+   "min": 170,
+   "aulas": [
+    {
+     "mod": 67,
+     "modulo": "FGV",
+     "aula": "Revisão FGV 2: Questões de Serviço Social",
+     "min": 170
+    }
+   ]
+  },
+  {
+   "id": "sab-019",
+   "fila": "sab",
+   "min": 189,
+   "aulas": [
+    {
+     "mod": 67,
+     "modulo": "FGV",
+     "aula": "Mentoria Esquenta FCC e FGV: Direto na Questão",
+     "min": 189
+    }
+   ]
+  },
+  {
+   "id": "sab-020",
+   "fila": "sab",
+   "min": 159,
+   "aulas": [
+    {
+     "mod": 50,
+     "modulo": "Revisão",
+     "aula": "Mentoria Mega Revisão Direto na Questão de Serviço Social",
+     "min": 159
+    }
+   ]
+  },
+  {
+   "id": "sab-021",
+   "fila": "sab",
+   "min": 181,
+   "aulas": [
+    {
+     "mod": 50,
+     "modulo": "Revisão",
+     "aula": "Mentoria Mega Revisão para Concursos",
+     "min": 181
+    }
+   ]
+  }
+ ]
+}

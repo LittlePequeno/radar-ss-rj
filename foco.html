@@ -57,6 +57,13 @@ body.pausa .btn.main{background:var(--br)}
 .goal.ok .chk{background:var(--a1);border-color:var(--a1)}
 .goal.ok{color:var(--t1)}
 
+.ask{display:none;position:fixed;inset:0;background:rgba(5,9,11,.86);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);z-index:50;align-items:center;justify-content:center;padding:20px}
+.ask.on{display:flex}
+.askbox{background:var(--panel);border:1px solid var(--a4);border-radius:18px;padding:22px;max-width:420px;width:100%;text-align:center}
+.askbox b{display:block;font:700 20px/1.25 "Space Grotesk";margin:8px 0 6px}
+.askbox p{color:var(--t2);font-size:13px;margin:0 0 16px}
+.askbox .row{display:flex;flex-direction:column;gap:8px}
+.askbox .btn{min-width:0;width:100%}
 /* modo imersivo: enquanto o timer roda */
 body.imm .tabbar,body.imm .nav,body.imm .stats,body.imm .goal,body.imm #dica,body.imm #skip,body.imm #reset{display:none !important}
 body.imm{padding-bottom:0 !important;background:#05090b}
@@ -92,6 +99,15 @@ body.imm .exit{display:block}
     <div class="center"><div class="phase" id="phase">Foco</div><div class="time" id="time">45:00</div><div class="sess" id="sess"></div></div>
   </div>
 
+  <div class="ask" id="ask">
+    <div class="askbox">
+      <div class="eyebrow">Sessão de foco concluída</div>
+      <b id="askQ"></b>
+      <p id="askA"></p>
+      <div class="row"><button class="btn" id="askY">Sim, terminei</button><button class="btn ghost" id="askN">Ainda não</button></div>
+    </div>
+  </div>
+
   <div class="again" id="again">
     <b>Sessão concluída ✓</b>
     <p id="againTx">Meta do dia batida. Quer rodar mais 45/15?</p>
@@ -118,6 +134,7 @@ body.imm .exit{display:block}
   <a href="foco.html" class="on"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2M9 2h6"/></svg>Foco</a>
 </nav>
 
+<script src="curso.js"></script>
 <script>
 const FOCO = 45*60, PAUSA = 15*60;
 const $ = s => document.querySelector(s);
@@ -126,22 +143,27 @@ const pad = n => String(n).padStart(2,"0");
 const iso = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
 const hoje = () => { const d = new Date(); d.setHours(0,0,0,0); return d; };
 const WD = ["Domingo","Segunda","Terça","Quarta","Quinta","Sexta","Sábado"];
-const FASES = [["2026-12-13","2027-03-31","Fundamentos, ética e SUAS"],["2027-04-01","2027-06-30","Políticas sociais"],["2027-07-01","2027-09-30","Questões FGV e Cesgranrio"],["2027-10-01","2027-12-31","Revisão + edital aberto"]];
-const fase = d => (FASES.find(f=>iso(d)>=f[0]&&iso(d)<=f[1])||FASES[0])[2];
 function materia(d){
-  const w = d.getDay();
-  if(w>=1 && w<=3) return {t:`SS · ${fase(d)}`, s:"20 min de teoria + resto em questões", meta:1};
-  if(w===4) return {t:"Legislação social", s:"SUAS, LOAS, ECA, 8.662", meta:1};
-  if(w===5) return {t:"Português", s:"Questões da banca", meta:1};
-  if(w===6) return {t:"Bloco de 2h", s:"Prova antiga cronometrada + correção", meta:2};
-  return {t:"Folga", s:"Domingo é descanso. Se quiser estudar, o timer está aí.", meta:0};
+  const h = Curso.hoje(d), w = d.getDay();
+  return {t: h.bloco ? h.bloco.aulas[0].modulo : h.titulo, s: h.bloco ? h.bloco.aulas.map(a=>a.aula).join(" + ") + ` · ≈${Curso.fast(h.bloco.min)} min em 1,5x` : h.sub,
+          meta: w===0 ? 0 : w===6 ? 2 : 1, bloco: h.bloco};
 }
-
 /* estado do timer: {phase:'idle'|'foco'|'pausa', endAt, left, running} */
 let S = store.get("radar-timer", {phase:"idle", running:false, left:FOCO, endAt:0});
 const save = () => store.set("radar-timer", S);
 const R = 2*Math.PI*54; $("#arc").style.strokeDasharray = R;
 
+function askIfNeeded(){
+  const m = materia(hoje());
+  if(m.bloco && !Curso.done(m.bloco.id)) store.set("radar-ask", m.bloco.id);
+}
+function drawAsk(){
+  const id = store.get("radar-ask", null), b = id && Curso.data ? Curso.data.blocos.find(x=>x.id===id) : null;
+  $("#ask").classList.toggle("on", !!b);
+  if(!b) return;
+  $("#askQ").textContent = `Conseguiu finalizar ${b.aulas.length>1 ? "as aulas" : "a aula"} de hoje?`;
+  $("#askA").textContent = b.aulas.map(a=>a.aula).join(" + ");
+}
 function log(){ return store.get("radar-foco", {}); }  // {"2026-12-14": {min:45, ses:1}}
 function addSession(){
   const L = log(), k = iso(hoje()); L[k] = L[k] || {min:0, ses:0}; L[k].min += 45; L[k].ses += 1; store.set("radar-foco", L);
@@ -174,7 +196,7 @@ function tick(){
   if(S.running && remaining() <= 0){
     S.running = false;
     if(S.phase === "foco"){
-      addSession(); beep();
+      addSession(); beep(); askIfNeeded();
       const pEnd = S.endAt + PAUSA*1000;           // pausa conta a partir do fim do foco
       if(pEnd > Date.now()){ S.phase = "pausa"; S.running = true; S.endAt = pEnd; S.left = PAUSA; save(); }
       else { S.phase = "fim"; S.left = 0; save(); keepAwake(false); }
@@ -222,11 +244,15 @@ $("#skip").onclick = () => {
   else if(S.phase === "pausa"){ S.running = false; S.phase = "fim"; S.left = 0; save(); keepAwake(false); draw(); }
 };
 $("#reset").onclick = () => { S = {phase:"idle", running:false, left:FOCO, endAt:0}; save(); keepAwake(false); draw(); };
+$("#askY").onclick = () => { const id = store.get("radar-ask", null); if(id) Curso.mark(id, true); store.set("radar-ask", null); drawAsk(); draw(); };
+$("#askN").onclick = () => { store.set("radar-ask", null); drawAsk(); };
 $("#more").onclick = () => start("foco", FOCO);
 $("#stop").onclick = () => { S = {phase:"idle", running:false, left:FOCO, endAt:0}; save(); draw(); };
 document.addEventListener("visibilitychange", () => { if(!document.hidden){ tick(); if(S.running) keepAwake(true); } });
 
+Curso.load().then(()=>{ draw(); drawAsk(); });
 draw(); setInterval(tick, 500);
+const _d = draw; draw = function(){ _d(); drawAsk(); };
 </script>
 </body>
 </html>

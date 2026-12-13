@@ -17,240 +17,4829 @@ TZNAME:-03
 END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
-UID:rotina-ss-0@radar-ss-rj
-DTSTAMP:20261213T151620Z
+UID:plano-20261214@radar-ss-rj
+DTSTAMP:20261213T154736Z
 DTSTART;TZID=America/Sao_Paulo:20261214T073000
 DTEND;TZID=America/Sao_Paulo:20261214T083000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE;UNTIL=20270331T235959Z
-SUMMARY:📚 SS · Fundamentos\, ética e SUAS
-DESCRIPTION:20 min de teoria + 40 min de questões.\nhttps://littlepequeno.
- github.io/radar-ss-rj/estudos.html
+SUMMARY:📚 Introdução aos Fundamentos do Serviço Social
+DESCRIPTION:Módulo 5 · Fundamentos Históricos e Teórico-Metodológicos\
+ n• Introdução aos Fundamentos do Serviço Social (13 min em 1\,5x)\nRe
+ sto da sessão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/fo
+ co.html
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:📚 SS · Fundamentos\, ética e SUAS
+DESCRIPTION:📚 Introdução aos Fundamentos do Serviço Social
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rotina-leg-0@radar-ss-rj
-DTSTAMP:20261213T151620Z
+UID:plano-20261215@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20261215T073000
+DTEND;TZID=America/Sao_Paulo:20261215T083000
+SUMMARY:📚 Serviço Social: gênese da profissão e o capitalismo monopol
+ ista
+DESCRIPTION:Módulo 5 · Fundamentos Históricos e Teórico-Metodológicos\
+ n• Serviço Social: gênese da profissão e o capitalismo monopolista (1
+ 9 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.githu
+ b.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Serviço Social: gênese da profissão e o capitalismo mon
+ opolista
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20261216@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20261216T073000
+DTEND;TZID=America/Sao_Paulo:20261216T083000
+SUMMARY:📚 Serviço Social: protoformas e a Igreja Católica
+DESCRIPTION:Módulo 5 · Fundamentos Históricos e Teórico-Metodológicos\
+ n• Serviço Social: protoformas e a Igreja Católica (19 min em 1\,5x)\n
+ Resto da sessão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/
+ foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Serviço Social: protoformas e a Igreja Católica
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20261217@radar-ss-rj
+DTSTAMP:20261213T154736Z
 DTSTART;TZID=America/Sao_Paulo:20261217T073000
 DTEND;TZID=America/Sao_Paulo:20261217T083000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T235959Z
-SUMMARY:⚖️ Legislação social (SUAS\, LOAS\, ECA\, 8.662)
-DESCRIPTION:https://littlepequeno.github.io/radar-ss-rj/estudos.html
+SUMMARY:📚 Serviço Social: institucionalização e o positivismo
+DESCRIPTION:Módulo 5 · Fundamentos Históricos e Teórico-Metodológicos\
+ n• Serviço Social: institucionalização e o positivismo (17 min em 1\,
+ 5x)\nResto da sessão: questões.\nhttps://littlepequeno.github.io/radar-s
+ s-rj/foco.html
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚖️ Legislação social (SUAS\, LOAS\, ECA\, 8.662)
+DESCRIPTION:📚 Serviço Social: institucionalização e o positivismo
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rotina-pt-0@radar-ss-rj
-DTSTAMP:20261213T151620Z
+UID:plano-20261218@radar-ss-rj
+DTSTAMP:20261213T154736Z
 DTSTART;TZID=America/Sao_Paulo:20261218T073000
 DTEND;TZID=America/Sao_Paulo:20261218T083000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T235959Z
-SUMMARY:✍️ Português
-DESCRIPTION:https://littlepequeno.github.io/radar-ss-rj/estudos.html
+SUMMARY:✍️ Questões comentadas FGV: Bloco 01
+DESCRIPTION:Módulo 61 · Questões Comentadas de Português\n• Questões
+  comentadas FGV: Bloco 01 (88 min em 1\,5x)\nResto da sessão: questões.\
+ nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:✍️ Português
+DESCRIPTION:✍️ Questões comentadas FGV: Bloco 01
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rotina-sab-0@radar-ss-rj
-DTSTAMP:20261213T151620Z
+UID:plano-20261219@radar-ss-rj
+DTSTAMP:20261213T154736Z
 DTSTART;VALUE=DATE:20261219
 DTEND;VALUE=DATE:20261220
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T235959Z
-SUMMARY:🧪 Bloco de 2h: prova antiga + correção
-DESCRIPTION:Sem horário fixo. Cronometre e corrija os erros.\nhttps://litt
- lepequeno.github.io/radar-ss-rj/estudos.html
+SUMMARY:🧪 Simulado: Fundamentos do Serviço Social
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nMódulo 5 · Fundamentos\n•
+  Simulado: Fundamentos do Serviço Social (13 min em 1\,5x)\nResto da sess
+ ão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🧪 Bloco de 2h: prova antiga + correção
+DESCRIPTION:🧪 Simulado: Fundamentos do Serviço Social
 TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rotina-ss-1@radar-ss-rj
-DTSTAMP:20261213T151620Z
-DTSTART;TZID=America/Sao_Paulo:20270405T073000
-DTEND;TZID=America/Sao_Paulo:20270405T083000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE;UNTIL=20270630T235959Z
-SUMMARY:📚 SS · Políticas sociais
-DESCRIPTION:20 min de teoria + 40 min de questões.\nhttps://littlepequeno.
- github.io/radar-ss-rj/estudos.html
+UID:plano-20261221@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20261221T073000
+DTEND;TZID=America/Sao_Paulo:20261221T083000
+SUMMARY:📚 Serviço Social de caso\, grupo e comunidade
+DESCRIPTION:Módulo 5 · Fundamentos Históricos e Teórico-Metodológicos\
+ n• Serviço Social de caso\, grupo e comunidade (29 min em 1\,5x)\nResto
+  da sessão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.
+ html
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:📚 SS · Políticas sociais
+DESCRIPTION:📚 Serviço Social de caso\, grupo e comunidade
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rotina-leg-1@radar-ss-rj
-DTSTAMP:20261213T151620Z
+UID:plano-20261222@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20261222T073000
+DTEND;TZID=America/Sao_Paulo:20261222T083000
+SUMMARY:📚 Sincretismo: a tese de José Paulo Netto
+DESCRIPTION:Módulo 5 · Fundamentos Históricos e Teórico-Metodológicos\
+ n• Sincretismo: a tese de José Paulo Netto (13 min em 1\,5x)\nResto da 
+ sessão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Sincretismo: a tese de José Paulo Netto
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20261223@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20261223T073000
+DTEND;TZID=America/Sao_Paulo:20261223T083000
+SUMMARY:📚 Movimento de Reconceituação
+DESCRIPTION:Módulo 5 · Fundamentos Históricos e Teórico-Metodológicos\
+ n• Movimento de Reconceituação (19 min em 1\,5x)\nResto da sessão: qu
+ estões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Movimento de Reconceituação
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20261224@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20261224T073000
+DTEND;TZID=America/Sao_Paulo:20261224T083000
+SUMMARY:📚 Serviço Social e Contemporaneidade
+DESCRIPTION:Módulo 5 · Fundamentos Históricos e Teórico-Metodológicos\
+ n• Serviço Social e Contemporaneidade (34 min em 1\,5x)\nResto da sess
+ ão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Serviço Social e Contemporaneidade
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20261225@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20261225T073000
+DTEND;TZID=America/Sao_Paulo:20261225T083000
+SUMMARY:✍️ Questões comentadas FGV: Bloco 02
+DESCRIPTION:Módulo 61 · Questões Comentadas de Português\n• Questões
+  comentadas FGV: Bloco 02 (17 min em 1\,5x)\nResto da sessão: questões.\
+ nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Questões comentadas FGV: Bloco 02
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20261226@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20261226
+DTEND;VALUE=DATE:20261227
+SUMMARY:🧪 Mentoria Além do Gabarito: Fundamentos
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nMódulo 5 · Fundamentos\n•
+  Mentoria Além do Gabarito: Fundamentos (85 min em 1\,5x)\nResto da sess
+ ão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Mentoria Além do Gabarito: Fundamentos
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20261228@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20261228T073000
+DTEND;TZID=America/Sao_Paulo:20261228T083000
+SUMMARY:📚 Questões Comentadas de Fundamentos
+DESCRIPTION:Módulo 5 · Fundamentos Históricos e Teórico-Metodológicos\
+ n• Questões Comentadas de Fundamentos (17 min em 1\,5x)\nResto da sess
+ ão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões Comentadas de Fundamentos
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20261229@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20261229T073000
+DTEND;TZID=America/Sao_Paulo:20261229T083000
+SUMMARY:📚 Conceito de "questão social" e o pauperismo
+DESCRIPTION:Módulo 6 · Questão Social e Serviço Social\n• Conceito de
+  "questão social" e o pauperismo (21 min em 1\,5x)\nResto da sessão: que
+ stões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Conceito de "questão social" e o pauperismo
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20261230@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20261230T073000
+DTEND;TZID=America/Sao_Paulo:20261230T083000
+SUMMARY:📚 Elementos históricos da "questão social"
+DESCRIPTION:Módulo 6 · Questão Social e Serviço Social\n• Elementos h
+ istóricos da "questão social" (26 min em 1\,5x)\nResto da sessão: quest
+ ões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Elementos históricos da "questão social"
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20261231@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20261231T073000
+DTEND;TZID=America/Sao_Paulo:20261231T083000
+SUMMARY:📚 O objeto de trabalho do Serviço Social
+DESCRIPTION:Módulo 6 · Questão Social e Serviço Social\n• O objeto de
+  trabalho do Serviço Social (31 min em 1\,5x)\nResto da sessão: questõe
+ s.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 O objeto de trabalho do Serviço Social
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270101@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270101T073000
+DTEND;TZID=America/Sao_Paulo:20270101T083000
+SUMMARY:✍️ Clube As FGV: Bloco 01
+DESCRIPTION:Módulo 61 · Questões Comentadas de Português\n• Clube As 
+ FGV: Bloco 01 (77 min em 1\,5x)\nResto da sessão: questões.\nhttps://lit
+ tlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Clube As FGV: Bloco 01
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270102@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:🧪 Mentoria Direto na Questão: Ética\, Legislação Profissiona
+ l e Resoluções
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nMódulo 8 · Ética\n• Ment
+ oria Direto na Questão: Ética\, Legislação Profissional e Resoluções
+  (75 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.gi
+ thub.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Mentoria Direto na Questão: Ética\, Legislação Profiss
+ ional e Resoluções
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270104@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270104T073000
+DTEND;TZID=America/Sao_Paulo:20270104T083000
+SUMMARY:📚 Questão Social e desafios contemporâneos no neoliberalismo
+DESCRIPTION:Módulo 6 · Questão Social e Serviço Social\n• Questão So
+ cial e desafios contemporâneos no neoliberalismo (21 min em 1\,5x)\nResto
+  da sessão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.
+ html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questão Social e desafios contemporâneos no neoliberalis
+ mo
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270105@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270105T073000
+DTEND;TZID=America/Sao_Paulo:20270105T083000
+SUMMARY:📚 Novas expressões\, a pobreza e a exclusão social
+DESCRIPTION:Módulo 6 · Questão Social e Serviço Social\n• Novas expre
+ ssões\, a pobreza e a exclusão social (21 min em 1\,5x)\nResto da sessã
+ o: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Novas expressões\, a pobreza e a exclusão social
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270106@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270106T073000
+DTEND;TZID=America/Sao_Paulo:20270106T083000
+SUMMARY:📚 Fundamentos da Ética\, a Moral e o Cotidiano
+DESCRIPTION:Módulo 8 · Ética Profissional e Projeto Ético-Político\n
+ • Fundamentos da Ética\, a Moral e o Cotidiano (29 min em 1\,5x)\nResto
+  da sessão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.
+ html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Fundamentos da Ética\, a Moral e o Cotidiano
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270107@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270107T073000
+DTEND;TZID=America/Sao_Paulo:20270107T083000
+SUMMARY:📚 Ética Profissional
+DESCRIPTION:Módulo 8 · Ética Profissional e Projeto Ético-Político\n
+ • Ética Profissional (31 min em 1\,5x)\nResto da sessão: questões.\nh
+ ttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Ética Profissional
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270108@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270108T073000
+DTEND;TZID=America/Sao_Paulo:20270108T083000
+SUMMARY:✍️ Clube As FGV: Bloco 02
+DESCRIPTION:Módulo 61 · Questões Comentadas de Português\n• Clube As 
+ FGV: Bloco 02 (65 min em 1\,5x)\nResto da sessão: questões.\nhttps://lit
+ tlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Clube As FGV: Bloco 02
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270109@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270110
+SUMMARY:🧪 Simulado: Resoluções do CFESS
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nMódulo 11 · Resoluções\n
+ • Simulado: Resoluções do CFESS (13 min em 1\,5x)\nResto da sessão: q
+ uestões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Simulado: Resoluções do CFESS
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270111@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270111T073000
+DTEND;TZID=America/Sao_Paulo:20270111T083000
+SUMMARY:📚 Projeto Ético-político
+DESCRIPTION:Módulo 8 · Ética Profissional e Projeto Ético-Político\n
+ • Projeto Ético-político (31 min em 1\,5x)\nResto da sessão: questõe
+ s.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Projeto Ético-político
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270112@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270112T073000
+DTEND;TZID=America/Sao_Paulo:20270112T083000
+SUMMARY:📚 Introdução
+DESCRIPTION:Módulo 9 · Código de Ética Profissional\n• Introdução (
+ 19 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.gith
+ ub.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Introdução
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270113@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270113T073000
+DTEND;TZID=America/Sao_Paulo:20270113T083000
+SUMMARY:📚 Princípios Profissionais + 1
+DESCRIPTION:Módulo 9 · Código de Ética Profissional\n• Princípios Pr
+ ofissionais (16 min em 1\,5x)\n• Conjunto CFESS/CRESS (6 min em 1\,5x)\n
+ Resto da sessão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/
+ foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Princípios Profissionais + 1
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270114@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270114T073000
+DTEND;TZID=America/Sao_Paulo:20270114T083000
+SUMMARY:📚 Direitos e Responsabilidades Gerais
+DESCRIPTION:Módulo 9 · Código de Ética Profissional\n• Direitos e Res
+ ponsabilidades Gerais (25 min em 1\,5x)\nResto da sessão: questões.\nhtt
+ ps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Direitos e Responsabilidades Gerais
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270115@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270115T073000
+DTEND;TZID=America/Sao_Paulo:20270115T083000
+SUMMARY:✍️ Mentoria ao vivo de Língua Portuguesa (Prof. Jobson)
+DESCRIPTION:Módulo 61 · Questões Comentadas de Português\n• Mentoria 
+ ao vivo de Língua Portuguesa (Prof. Jobson) (68 min em 1\,5x)\nResto da s
+ essão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Mentoria ao vivo de Língua Portuguesa (Prof. Jobson)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270116@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:🧪 Revisão de Assistência Social para Concursos: SEDES-DF
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nMódulo 23 · Assistência So
+ cial\n• Revisão de Assistência Social para Concursos: SEDES-DF (54 min
+  em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.github.io/
+ radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Revisão de Assistência Social para Concursos: SEDES-DF
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270118@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270118T073000
+DTEND;TZID=America/Sao_Paulo:20270118T083000
+SUMMARY:📚 Relações Profissionais: direitos\, deveres e vedações + 1
+DESCRIPTION:Módulo 9 · Código de Ética Profissional\n• Relações Pro
+ fissionais: direitos\, deveres e vedações (9 min em 1\,5x)\n• Sigilo e
+  relação profissional com a justiça (11 min em 1\,5x)\nResto da sessão
+ : questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Relações Profissionais: direitos\, deveres e vedações 
+ + 1
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270119@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270119T073000
+DTEND;TZID=America/Sao_Paulo:20270119T083000
+SUMMARY:📚 Infrações disciplinares e penalidades
+DESCRIPTION:Módulo 9 · Código de Ética Profissional\n• Infrações di
+ sciplinares e penalidades (17 min em 1\,5x)\nResto da sessão: questões.\
+ nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Infrações disciplinares e penalidades
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270120@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270120T073000
+DTEND;TZID=America/Sao_Paulo:20270120T083000
+SUMMARY:📚 Introdução e requisitos para o exercício + 1
+DESCRIPTION:Módulo 10 · Lei de Regulamentação (Lei 8.662/93)\n• Intro
+ dução e requisitos para o exercício (11 min em 1\,5x)\n• Competência
+ s e atribuições profissionais (11 min em 1\,5x)\nResto da sessão: quest
+ ões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Introdução e requisitos para o exercício + 1
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270121@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270121T073000
+DTEND;TZID=America/Sao_Paulo:20270121T083000
+SUMMARY:📚 Atribuições privativas e 30h semanais
+DESCRIPTION:Módulo 10 · Lei de Regulamentação (Lei 8.662/93)\n• Atrib
+ uições privativas e 30h semanais (19 min em 1\,5x)\nResto da sessão: qu
+ estões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Atribuições privativas e 30h semanais
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270122@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270122T073000
+DTEND;TZID=America/Sao_Paulo:20270122T083000
+SUMMARY:✍️ Questões comentadas FCC: Bloco 01
+DESCRIPTION:Módulo 61 · Questões Comentadas de Português\n• Questões
+  comentadas FCC: Bloco 01 (28 min em 1\,5x)\nResto da sessão: questões.\
+ nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Questões comentadas FCC: Bloco 01
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270123@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:🧪 Assistência Social como Direito
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nMódulo 23 · Assistência So
+ cial\n• Assistência Social como Direito (101 min em 1\,5x)\nResto da se
+ ssão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Assistência Social como Direito
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270125@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270125T073000
+DTEND;TZID=America/Sao_Paulo:20270125T083000
+SUMMARY:📚 Entidades da categoria: CFESS/CRESS
+DESCRIPTION:Módulo 10 · Lei de Regulamentação (Lei 8.662/93)\n• Entid
+ ades da categoria: CFESS/CRESS (19 min em 1\,5x)\nResto da sessão: quest
+ ões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Entidades da categoria: CFESS/CRESS
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270126@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270126T073000
+DTEND;TZID=America/Sao_Paulo:20270126T083000
+SUMMARY:📚 Penalidades\, anuidade e outras disposições
+DESCRIPTION:Módulo 10 · Lei de Regulamentação (Lei 8.662/93)\n• Penal
+ idades\, anuidade e outras disposições (16 min em 1\,5x)\nResto da sess
+ ão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Penalidades\, anuidade e outras disposições
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270127@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270127T073000
+DTEND;TZID=America/Sao_Paulo:20270127T083000
+SUMMARY:📚 Resolução 533/2008 (Supervisão Direta de Estágio)
+DESCRIPTION:Módulo 11 · Resoluções do CFESS\n• Resolução 533/2008 (
+ Supervisão Direta de Estágio) (25 min em 1\,5x)\nResto da sessão: quest
+ ões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Resolução 533/2008 (Supervisão Direta de Estágio)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270128@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270128T073000
+DTEND;TZID=America/Sao_Paulo:20270128T083000
+SUMMARY:📚 Resolução 557/2009 (Documentos em equipe multi)
+DESCRIPTION:Módulo 11 · Resoluções do CFESS\n• Resolução 557/2009 (
+ Documentos em equipe multi) (21 min em 1\,5x)\nResto da sessão: questões
+ .\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Resolução 557/2009 (Documentos em equipe multi)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270129@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270129T073000
+DTEND;TZID=America/Sao_Paulo:20270129T083000
+SUMMARY:✍️ Questões comentadas FCC: Bloco 02
+DESCRIPTION:Módulo 61 · Questões Comentadas de Português\n• Questões
+  comentadas FCC: Bloco 02 (19 min em 1\,5x)\nResto da sessão: questões.\
+ nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Questões comentadas FCC: Bloco 02
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270130@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270130
+DTEND;VALUE=DATE:20270131
+SUMMARY:🧪 Mentoria Direto na Questão: Assistência Social
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nMódulo 50 · Questões de Se
+ rviço Social\n• Mentoria Direto na Questão: Assistência Social (89 mi
+ n em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.github.io
+ /radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Mentoria Direto na Questão: Assistência Social
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270201@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270201T073000
+DTEND;TZID=America/Sao_Paulo:20270201T083000
+SUMMARY:📚 Resolução 568/2010 (Multas)
+DESCRIPTION:Módulo 11 · Resoluções do CFESS\n• Resolução 568/2010 (
+ Multas) (13 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepeq
+ ueno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Resolução 568/2010 (Multas)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270202@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270202T073000
+DTEND;TZID=America/Sao_Paulo:20270202T083000
+SUMMARY:📚 Resolução 569/2010 (Vedação de terapias)
+DESCRIPTION:Módulo 11 · Resoluções do CFESS\n• Resolução 569/2010 (
+ Vedação de terapias) (17 min em 1\,5x)\nResto da sessão: questões.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Resolução 569/2010 (Vedação de terapias)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270203@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270203T073000
+DTEND;TZID=America/Sao_Paulo:20270203T083000
+SUMMARY:📚 Resolução 572/2010 (Registro/cargos genéricos)
+DESCRIPTION:Módulo 11 · Resoluções do CFESS\n• Resolução 572/2010 (
+ Registro/cargos genéricos) (15 min em 1\,5x)\nResto da sessão: questões
+ .\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Resolução 572/2010 (Registro/cargos genéricos)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270204@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270204T073000
+DTEND;TZID=America/Sao_Paulo:20270204T083000
+SUMMARY:📚 Instrumentalidade: introdução
+DESCRIPTION:Módulo 13 · Instrumentalidade\n• Instrumentalidade: introdu
+ ção (18 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepeque
+ no.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Instrumentalidade: introdução
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270205@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270205T073000
+DTEND;TZID=America/Sao_Paulo:20270205T083000
+SUMMARY:✍️ Questões comentadas IBFC
+DESCRIPTION:Módulo 61 · Questões Comentadas de Português\n• Questões
+  comentadas IBFC (65 min em 1\,5x)\nResto da sessão: questões.\nhttps://
+ littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Questões comentadas IBFC
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270206@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:🧪 Master Mentoria: Política Social
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nMódulo 16 · Política Socia
+ l\n• Master Mentoria: Política Social (78 min em 1\,5x)\nResto da sess
+ ão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Master Mentoria: Política Social
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270208@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270208T073000
+DTEND;TZID=America/Sao_Paulo:20270208T083000
+SUMMARY:📚 Compreendendo a Instrumentalidade + 1
+DESCRIPTION:Módulo 13 · Instrumentalidade\n• Compreendendo a Instrument
+ alidade (14 min em 1\,5x)\n• Condições objetivas e subjetivas e catego
+ rias importantes (12 min em 1\,5x)\nResto da sessão: questões.\nhttps://
+ littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Compreendendo a Instrumentalidade + 1
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270209@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270209T073000
+DTEND;TZID=America/Sao_Paulo:20270209T083000
+SUMMARY:📚 Racionalidade e utilidade social da profissão
+DESCRIPTION:Módulo 13 · Instrumentalidade\n• Racionalidade e utilidade 
+ social da profissão (23 min em 1\,5x)\nResto da sessão: questões.\nhttp
+ s://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Racionalidade e utilidade social da profissão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270210@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270210T073000
+DTEND;TZID=America/Sao_Paulo:20270210T083000
+SUMMARY:📚 Dimensões da profissão
+DESCRIPTION:Módulo 13 · Instrumentalidade\n• Dimensões da profissão (
+ 15 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.gith
+ ub.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Dimensões da profissão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270211@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270211T073000
+DTEND;TZID=America/Sao_Paulo:20270211T083000
+SUMMARY:📚 Instrumentos Profissionais
+DESCRIPTION:Módulo 14 · Instrumentos Profissionais\n• Instrumentos Prof
+ issionais (25 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlep
+ equeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Instrumentos Profissionais
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270212@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270212T073000
+DTEND;TZID=America/Sao_Paulo:20270212T083000
+SUMMARY:✍️ Questões comentadas IDECAN: Bloco 01
+DESCRIPTION:Módulo 61 · Questões Comentadas de Português\n• Questões
+  comentadas IDECAN: Bloco 01 (38 min em 1\,5x)\nResto da sessão: questõe
+ s.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Questões comentadas IDECAN: Bloco 01
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270213@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270214
+SUMMARY:🧪 Mentoria ao Vivo: Planejamento
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nMódulo 21 · Planejamento\n
+ • Mentoria ao Vivo: Planejamento (64 min em 1\,5x)\nResto da sessão: qu
+ estões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Mentoria ao Vivo: Planejamento
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270215@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270215T073000
+DTEND;TZID=America/Sao_Paulo:20270215T083000
+SUMMARY:📚 Estudo Social
+DESCRIPTION:Módulo 14 · Instrumentos Profissionais\n• Estudo Social (30
+  min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.github
+ .io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Estudo Social
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270216@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270216T073000
+DTEND;TZID=America/Sao_Paulo:20270216T083000
+SUMMARY:📚 Estudo Socioeconômico
+DESCRIPTION:Módulo 14 · Instrumentos Profissionais\n• Estudo Socioecon
+ ômico (22 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequ
+ eno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Estudo Socioeconômico
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270217@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270217T073000
+DTEND;TZID=America/Sao_Paulo:20270217T083000
+SUMMARY:📚 Entrevista
+DESCRIPTION:Módulo 14 · Instrumentos Profissionais\n• Entrevista (31 mi
+ n em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.github.io
+ /radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Entrevista
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270218@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270218T073000
+DTEND;TZID=America/Sao_Paulo:20270218T083000
+SUMMARY:📚 Entrevista institucional e domiciliar
+DESCRIPTION:Módulo 14 · Instrumentos Profissionais\n• Entrevista instit
+ ucional e domiciliar (23 min em 1\,5x)\nResto da sessão: questões.\nhttp
+ s://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Entrevista institucional e domiciliar
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270219@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270219T073000
+DTEND;TZID=America/Sao_Paulo:20270219T083000
+SUMMARY:✍️ Questões comentadas IDECAN: Bloco 02
+DESCRIPTION:Módulo 61 · Questões Comentadas de Português\n• Questões
+  comentadas IDECAN: Bloco 02 (21 min em 1\,5x)\nResto da sessão: questõe
+ s.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Questões comentadas IDECAN: Bloco 02
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270220@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270220
+DTEND;VALUE=DATE:20270221
+SUMMARY:🧪 Direto na Questão: ECA
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nMódulo 33 · ECA\n• Direto
+  na Questão: ECA (85 min em 1\,5x)\nResto da sessão: questões.\nhttps:/
+ /littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Direto na Questão: ECA
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270222@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270222T073000
+DTEND;TZID=America/Sao_Paulo:20270222T083000
+SUMMARY:📚 Orientação\, encaminhamento e articulação da rede
+DESCRIPTION:Módulo 14 · Instrumentos Profissionais\n• Orientação\, en
+ caminhamento e articulação da rede (16 min em 1\,5x)\nResto da sessão: 
+ questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Orientação\, encaminhamento e articulação da rede
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270223@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270223T073000
+DTEND;TZID=America/Sao_Paulo:20270223T083000
+SUMMARY:📚 Documentos: Registros
+DESCRIPTION:Módulo 14 · Instrumentos Profissionais\n• Documentos: Regis
+ tros (19 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequen
+ o.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Documentos: Registros
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270224@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270224T073000
+DTEND;TZID=America/Sao_Paulo:20270224T083000
+SUMMARY:📚 Declaração de Atendimento + 1
+DESCRIPTION:Módulo 14 · Instrumentos Profissionais\n• Declaração de A
+ tendimento (12 min em 1\,5x)\n• Encaminhamento (11 min em 1\,5x)\nResto 
+ da sessão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.h
+ tml
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Declaração de Atendimento + 1
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270225@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270225T073000
+DTEND;TZID=America/Sao_Paulo:20270225T083000
+SUMMARY:📚 Formulário e Prontuários + 2
+DESCRIPTION:Módulo 14 · Instrumentos Profissionais\n• Formulário e Pro
+ ntuários (7 min em 1\,5x)\n• Informe em Serviço Social (7 min em 1\,5x
+ )\n• Diário de campo (10 min em 1\,5x)\nResto da sessão: questões.\nh
+ ttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Formulário e Prontuários + 2
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270226@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270226T073000
+DTEND;TZID=America/Sao_Paulo:20270226T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270227@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:🧪 Mentoria: Política Nacional do Idoso
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nMódulo 38 · Pessoa Idosa\n
+ • Mentoria: Política Nacional do Idoso (95 min em 1\,5x)\nResto da sess
+ ão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Mentoria: Política Nacional do Idoso
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270301@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270301T073000
+DTEND;TZID=America/Sao_Paulo:20270301T083000
+SUMMARY:📚 Relatório Social
+DESCRIPTION:Módulo 14 · Instrumentos Profissionais\n• Relatório Social
+  (13 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.gi
+ thub.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Relatório Social
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270302@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270302T073000
+DTEND;TZID=America/Sao_Paulo:20270302T083000
+SUMMARY:📚 Laudo Social
+DESCRIPTION:Módulo 14 · Instrumentos Profissionais\n• Laudo Social (19 
+ min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.github.
+ io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Laudo Social
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270303@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270303T073000
+DTEND;TZID=America/Sao_Paulo:20270303T083000
+SUMMARY:📚 Parecer Social
+DESCRIPTION:Módulo 14 · Instrumentos Profissionais\n• Parecer Social (2
+ 4 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.githu
+ b.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Parecer Social
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270304@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270304T073000
+DTEND;TZID=America/Sao_Paulo:20270304T083000
+SUMMARY:📚 Perícia Social em Serviço Social
+DESCRIPTION:Módulo 14 · Instrumentos Profissionais\n• Perícia Social e
+ m Serviço Social (14 min em 1\,5x)\nResto da sessão: questões.\nhttps:/
+ /littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Perícia Social em Serviço Social
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270305@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270305T073000
+DTEND;TZID=America/Sao_Paulo:20270305T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270306@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+SUMMARY:🧪 Clube As FGV: Questões de Serviço Social 1
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nMódulo 66 · FGV\n• Clube 
+ As FGV: Questões de Serviço Social 1 (87 min em 1\,5x)\nResto da sessão
+ : questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Clube As FGV: Questões de Serviço Social 1
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270308@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270308T073000
+DTEND;TZID=America/Sao_Paulo:20270308T083000
+SUMMARY:📚 LOAS: objetivos e entidades da Assistência Social
+DESCRIPTION:Módulo 22 · LOAS (Lei 8.742/93)\n• LOAS: objetivos e entida
+ des da Assistência Social (23 min em 1\,5x)\nResto da sessão: questões.
+ \nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 LOAS: objetivos e entidades da Assistência Social
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270309@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270309T073000
+DTEND;TZID=America/Sao_Paulo:20270309T083000
+SUMMARY:📚 LOAS: princípios e diretrizes
+DESCRIPTION:Módulo 22 · LOAS (Lei 8.742/93)\n• LOAS: princípios e dire
+ trizes (16 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequ
+ eno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 LOAS: princípios e diretrizes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270310@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270310T073000
+DTEND;TZID=America/Sao_Paulo:20270310T083000
+SUMMARY:📚 LOAS: Organização e Gestão: SUAS\, proteções sociais e Ca
+ dÚnico
+DESCRIPTION:Módulo 22 · LOAS (Lei 8.742/93)\n• LOAS: Organização e Ge
+ stão: SUAS\, proteções sociais e CadÚnico (18 min em 1\,5x)\nResto da 
+ sessão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 LOAS: Organização e Gestão: SUAS\, proteções sociais 
+ e CadÚnico
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270311@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270311T073000
+DTEND;TZID=America/Sao_Paulo:20270311T083000
+SUMMARY:📚 LOAS: competências da União\, estados\, municípios e DF
+DESCRIPTION:Módulo 22 · LOAS (Lei 8.742/93)\n• LOAS: competências da U
+ nião\, estados\, municípios e DF (23 min em 1\,5x)\nResto da sessão: qu
+ estões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 LOAS: competências da União\, estados\, municípios e DF
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270312@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270312T073000
+DTEND;TZID=America/Sao_Paulo:20270312T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270313@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270313
+DTEND;VALUE=DATE:20270314
+SUMMARY:🧪 Clube As FGV: Questões de Serviço Social 2
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nMódulo 66 · FGV\n• Clube 
+ As FGV: Questões de Serviço Social 2 (84 min em 1\,5x)\nResto da sessão
+ : questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Clube As FGV: Questões de Serviço Social 2
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270315@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270315T073000
+DTEND;TZID=America/Sao_Paulo:20270315T083000
+SUMMARY:📚 LOAS: conselhos de Assistência Social
+DESCRIPTION:Módulo 22 · LOAS (Lei 8.742/93)\n• LOAS: conselhos de Assis
+ tência Social (18 min em 1\,5x)\nResto da sessão: questões.\nhttps://li
+ ttlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 LOAS: conselhos de Assistência Social
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270316@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270316T073000
+DTEND;TZID=America/Sao_Paulo:20270316T083000
+SUMMARY:📚 LOAS: BPC
+DESCRIPTION:Módulo 22 · LOAS (Lei 8.742/93)\n• LOAS: BPC (19 min em 1\,
+ 5x)\nResto da sessão: questões.\nhttps://littlepequeno.github.io/radar-s
+ s-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 LOAS: BPC
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270317@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270317T073000
+DTEND;TZID=America/Sao_Paulo:20270317T083000
+SUMMARY:📚 LOAS: benefícios eventuais
+DESCRIPTION:Módulo 22 · LOAS (Lei 8.742/93)\n• LOAS: benefícios eventu
+ ais (15 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno
+ .github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 LOAS: benefícios eventuais
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270318@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270318T073000
+DTEND;TZID=America/Sao_Paulo:20270318T083000
+SUMMARY:📚 LOAS: serviços\, programas e projetos
+DESCRIPTION:Módulo 22 · LOAS (Lei 8.742/93)\n• LOAS: serviços\, progra
+ mas e projetos (18 min em 1\,5x)\nResto da sessão: questões.\nhttps://li
+ ttlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 LOAS: serviços\, programas e projetos
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270319@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270319T073000
+DTEND;TZID=America/Sao_Paulo:20270319T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270320@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:🧪 Mentoria Direto na Questão: Intensivão da Saúde
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nMódulo 29 · Saúde\n• Men
+ toria Direto na Questão: Intensivão da Saúde (103 min em 1\,5x)\nResto 
+ da sessão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.h
+ tml
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Mentoria Direto na Questão: Intensivão da Saúde
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270322@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270322T073000
+DTEND;TZID=America/Sao_Paulo:20270322T083000
+SUMMARY:📚 LOAS: auxílio-inclusão
+DESCRIPTION:Módulo 22 · LOAS (Lei 8.742/93)\n• LOAS: auxílio-inclusão
+  (20 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.gi
+ thub.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 LOAS: auxílio-inclusão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270323@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270323T073000
+DTEND;TZID=America/Sao_Paulo:20270323T083000
+SUMMARY:📚 LOAS: financiamento + 1
+DESCRIPTION:Módulo 22 · LOAS (Lei 8.742/93)\n• LOAS: financiamento (15 
+ min em 1\,5x)\n• LOAS: disposições gerais (11 min em 1\,5x)\nResto da 
+ sessão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 LOAS: financiamento + 1
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270324@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270324T073000
+DTEND;TZID=America/Sao_Paulo:20270324T083000
+SUMMARY:📚 Política Nacional de Assistência Social (PNAS)
+DESCRIPTION:Módulo 23 · Política de Assistência Social e SUAS\n• Pol
+ ítica Nacional de Assistência Social (PNAS) (25 min em 1\,5x)\nResto da 
+ sessão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Política Nacional de Assistência Social (PNAS)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270325@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270325T073000
+DTEND;TZID=America/Sao_Paulo:20270325T083000
+SUMMARY:📚 Tipificação Nacional dos Serviços Socioassistenciais
+DESCRIPTION:Módulo 23 · Política de Assistência Social e SUAS\n• Tipi
+ ficação Nacional dos Serviços Socioassistenciais (27 min em 1\,5x)\nRes
+ to da sessão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foc
+ o.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Tipificação Nacional dos Serviços Socioassistenciais
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270326@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270326T073000
+DTEND;TZID=America/Sao_Paulo:20270326T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270327@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270327
+DTEND;VALUE=DATE:20270328
+SUMMARY:🧪 Clube As FGV: Questões de Serviço Social 3
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nMódulo 67 · FGV\n• Clube 
+ As FGV: Questões de Serviço Social 3 (70 min em 1\,5x)\nResto da sessão
+ : questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Clube As FGV: Questões de Serviço Social 3
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270329@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270329T073000
+DTEND;TZID=America/Sao_Paulo:20270329T083000
+SUMMARY:📚 Programa Bolsa Família e Condicionalidades
+DESCRIPTION:Módulo 23 · Política de Assistência Social e SUAS\n• Prog
+ rama Bolsa Família e Condicionalidades (23 min em 1\,5x)\nResto da sessã
+ o: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Programa Bolsa Família e Condicionalidades
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270330@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270330T073000
+DTEND;TZID=America/Sao_Paulo:20270330T083000
+SUMMARY:📚 Parâmetros de Atuação na Assistência Social
+DESCRIPTION:Módulo 23 · Política de Assistência Social e SUAS\n• Par
+ âmetros de Atuação na Assistência Social (24 min em 1\,5x)\nResto da s
+ essão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Parâmetros de Atuação na Assistência Social
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270331@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270331T073000
+DTEND;TZID=America/Sao_Paulo:20270331T083000
+SUMMARY:📚 NOB/SUAS 2012: Partes 1 a 3
+DESCRIPTION:Módulo 24 · NOB/SUAS 2012\n• NOB/SUAS 2012: Partes 1 a 3 (2
+ 3 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.githu
+ b.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 NOB/SUAS 2012: Partes 1 a 3
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270401@radar-ss-rj
+DTSTAMP:20261213T154736Z
 DTSTART;TZID=America/Sao_Paulo:20270401T073000
 DTEND;TZID=America/Sao_Paulo:20270401T083000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270630T235959Z
-SUMMARY:⚖️ Legislação social (SUAS\, LOAS\, ECA\, 8.662)
-DESCRIPTION:https://littlepequeno.github.io/radar-ss-rj/estudos.html
+SUMMARY:📚 NOB/SUAS 2012: Partes 4 a 6
+DESCRIPTION:Módulo 24 · NOB/SUAS 2012\n• NOB/SUAS 2012: Partes 4 a 6 (2
+ 4 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.githu
+ b.io/radar-ss-rj/foco.html
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚖️ Legislação social (SUAS\, LOAS\, ECA\, 8.662)
+DESCRIPTION:📚 NOB/SUAS 2012: Partes 4 a 6
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rotina-pt-1@radar-ss-rj
-DTSTAMP:20261213T151620Z
+UID:plano-20270402@radar-ss-rj
+DTSTAMP:20261213T154736Z
 DTSTART;TZID=America/Sao_Paulo:20270402T073000
 DTEND;TZID=America/Sao_Paulo:20270402T083000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270630T235959Z
-SUMMARY:✍️ Português
-DESCRIPTION:https://littlepequeno.github.io/radar-ss-rj/estudos.html
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:✍️ Português
+DESCRIPTION:✍️ Português: prova antiga
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rotina-sab-1@radar-ss-rj
-DTSTAMP:20261213T151620Z
+UID:plano-20270403@radar-ss-rj
+DTSTAMP:20261213T154736Z
 DTSTART;VALUE=DATE:20270403
 DTEND;VALUE=DATE:20270404
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270630T235959Z
-SUMMARY:🧪 Bloco de 2h: prova antiga + correção
-DESCRIPTION:Sem horário fixo. Cronometre e corrija os erros.\nhttps://litt
- lepequeno.github.io/radar-ss-rj/estudos.html
+SUMMARY:🧪 Clube As FGV: Questões de Serviço Social 4
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nMódulo 67 · FGV\n• Clube 
+ As FGV: Questões de Serviço Social 4 (77 min em 1\,5x)\nResto da sessão
+ : questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🧪 Bloco de 2h: prova antiga + correção
+DESCRIPTION:🧪 Clube As FGV: Questões de Serviço Social 4
 TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rotina-ss-2@radar-ss-rj
-DTSTAMP:20261213T151620Z
-DTSTART;TZID=America/Sao_Paulo:20270705T073000
-DTEND;TZID=America/Sao_Paulo:20270705T083000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE;UNTIL=20270930T235959Z
-SUMMARY:📚 SS · Questões FGV e Cesgranrio
-DESCRIPTION:20 min de teoria + 40 min de questões.\nhttps://littlepequeno.
- github.io/radar-ss-rj/estudos.html
+UID:plano-20270405@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270405T073000
+DTEND;TZID=America/Sao_Paulo:20270405T083000
+SUMMARY:📚 NOB/SUAS 2012: Questões Comentadas
+DESCRIPTION:Módulo 24 · NOB/SUAS 2012\n• NOB/SUAS 2012: Questões Comen
+ tadas (22 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepeque
+ no.github.io/radar-ss-rj/foco.html
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:📚 SS · Questões FGV e Cesgranrio
+DESCRIPTION:📚 NOB/SUAS 2012: Questões Comentadas
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rotina-leg-2@radar-ss-rj
-DTSTAMP:20261213T151620Z
+UID:plano-20270406@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270406T073000
+DTEND;TZID=America/Sao_Paulo:20270406T083000
+SUMMARY:📚 História da Família
+DESCRIPTION:Módulo 32 · Famílias e Serviço Social\n• História da Fam
+ ília (28 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepeque
+ no.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 História da Família
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270407@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270407T073000
+DTEND;TZID=America/Sao_Paulo:20270407T083000
+SUMMARY:📚 Conceitos e tipos de famílias
+DESCRIPTION:Módulo 32 · Famílias e Serviço Social\n• Conceitos e tipo
+ s de famílias (13 min em 1\,5x)\nResto da sessão: questões.\nhttps://li
+ ttlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Conceitos e tipos de famílias
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270408@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270408T073000
+DTEND;TZID=America/Sao_Paulo:20270408T083000
+SUMMARY:📚 Proteção social: propostas familista e protetiva
+DESCRIPTION:Módulo 32 · Famílias e Serviço Social\n• Proteção socia
+ l: propostas familista e protetiva (21 min em 1\,5x)\nResto da sessão: qu
+ estões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Proteção social: propostas familista e protetiva
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270409@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270409T073000
+DTEND;TZID=America/Sao_Paulo:20270409T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270410@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270410
+DTEND;VALUE=DATE:20270411
+SUMMARY:🧪 Revisão FGV 1: Questões de Serviço Social
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nMódulo 67 · FGV\n• Revis
+ ão FGV 1: Questões de Serviço Social (100 min em 1\,5x)\nResto da sess
+ ão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Revisão FGV 1: Questões de Serviço Social
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270412@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270412T073000
+DTEND;TZID=America/Sao_Paulo:20270412T083000
+SUMMARY:📚 Serviço Social e trabalho com famílias
+DESCRIPTION:Módulo 32 · Famílias e Serviço Social\n• Serviço Social 
+ e trabalho com famílias (30 min em 1\,5x)\nResto da sessão: questões.\n
+ https://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Serviço Social e trabalho com famílias
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270413@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270413T073000
+DTEND;TZID=America/Sao_Paulo:20270413T083000
+SUMMARY:📚 Concepção e Conceito
+DESCRIPTION:Módulo 15 · Política Social e Serviço Social\n• Concepç
+ ão e Conceito (18 min em 1\,5x)\nResto da sessão: questões.\nhttps://li
+ ttlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Concepção e Conceito
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270414@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270414T073000
+DTEND;TZID=America/Sao_Paulo:20270414T083000
+SUMMARY:📚 Fundamentos Históricos e Econômicos
+DESCRIPTION:Módulo 15 · Política Social e Serviço Social\n• Fundament
+ os Históricos e Econômicos (30 min em 1\,5x)\nResto da sessão: questõe
+ s.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Fundamentos Históricos e Econômicos
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270415@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270415T073000
+DTEND;TZID=America/Sao_Paulo:20270415T083000
+SUMMARY:📚 Welfare State e o Estado de Bem-Estar Social
+DESCRIPTION:Módulo 15 · Política Social e Serviço Social\n• Welfare S
+ tate e o Estado de Bem-Estar Social (21 min em 1\,5x)\nResto da sessão: q
+ uestões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Welfare State e o Estado de Bem-Estar Social
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270416@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270416T073000
+DTEND;TZID=America/Sao_Paulo:20270416T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270417@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+SUMMARY:🧪 Revisão FGV 2: Questões de Serviço Social
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nMódulo 67 · FGV\n• Revis
+ ão FGV 2: Questões de Serviço Social (113 min em 1\,5x)\nResto da sess
+ ão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Revisão FGV 2: Questões de Serviço Social
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270419@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270419T073000
+DTEND;TZID=America/Sao_Paulo:20270419T083000
+SUMMARY:📚 Formação Histórica no Brasil
+DESCRIPTION:Módulo 15 · Política Social e Serviço Social\n• Formaçã
+ o Histórica no Brasil (23 min em 1\,5x)\nResto da sessão: questões.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Formação Histórica no Brasil
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270420@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270420T073000
+DTEND;TZID=America/Sao_Paulo:20270420T083000
+SUMMARY:📚 Crise\, Neoliberalismo e Contrarreformas
+DESCRIPTION:Módulo 15 · Política Social e Serviço Social\n• Crise\, N
+ eoliberalismo e Contrarreformas (17 min em 1\,5x)\nResto da sessão: quest
+ ões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Crise\, Neoliberalismo e Contrarreformas
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270421@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270421T073000
+DTEND;TZID=America/Sao_Paulo:20270421T083000
+SUMMARY:📚 A Relação com o Serviço Social e o Projeto Ético-Político
+DESCRIPTION:Módulo 15 · Política Social e Serviço Social\n• A Relaç
+ ão com o Serviço Social e o Projeto Ético-Político (12 min em 1\,5x)\n
+ Resto da sessão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/
+ foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 A Relação com o Serviço Social e o Projeto Ético-Polí
+ tico
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270422@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270422T073000
+DTEND;TZID=America/Sao_Paulo:20270422T083000
+SUMMARY:📚 Conceitos e Tipologias
+DESCRIPTION:Módulo 16 · Políticas Públicas\n• Conceitos e Tipologias 
+ (13 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.git
+ hub.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Conceitos e Tipologias
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270423@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270423T073000
+DTEND;TZID=America/Sao_Paulo:20270423T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270424@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270425
+SUMMARY:🧪 Mentoria Esquenta FCC e FGV: Direto na Questão
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nMódulo 67 · FGV\n• Mentor
+ ia Esquenta FCC e FGV: Direto na Questão (126 min em 1\,5x)\nResto da ses
+ são: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Mentoria Esquenta FCC e FGV: Direto na Questão
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270426@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270426T073000
+DTEND;TZID=America/Sao_Paulo:20270426T083000
+SUMMARY:📚 Ciclos de Políticas Públicas
+DESCRIPTION:Módulo 16 · Políticas Públicas\n• Ciclos de Políticas P
+ úblicas (18 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepe
+ queno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Ciclos de Políticas Públicas
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270427@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270427T073000
+DTEND;TZID=America/Sao_Paulo:20270427T083000
+SUMMARY:📚 Federalismo\, Descentralização e Sistemas
+DESCRIPTION:Módulo 16 · Políticas Públicas\n• Federalismo\, Descentra
+ lização e Sistemas (19 min em 1\,5x)\nResto da sessão: questões.\nhttp
+ s://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Federalismo\, Descentralização e Sistemas
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270428@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270428T073000
+DTEND;TZID=America/Sao_Paulo:20270428T083000
+SUMMARY:📚 Intersetorialidade e Trabalho em Rede
+DESCRIPTION:Módulo 16 · Políticas Públicas\n• Intersetorialidade e Tr
+ abalho em Rede (25 min em 1\,5x)\nResto da sessão: questões.\nhttps://li
+ ttlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Intersetorialidade e Trabalho em Rede
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270429@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270429T073000
+DTEND;TZID=America/Sao_Paulo:20270429T083000
+SUMMARY:📚 Planejamento em Serviço Social
+DESCRIPTION:Módulo 21 · Planejamento em Serviço Social\n• Planejamento
+  em Serviço Social (29 min em 1\,5x)\nResto da sessão: questões.\nhttps
+ ://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Planejamento em Serviço Social
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270430@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270430T073000
+DTEND;TZID=America/Sao_Paulo:20270430T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270501@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270502
+SUMMARY:🧪 Mentoria Mega Revisão Direto na Questão de Serviço Social
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nMódulo 50 · Revisão\n• M
+ entoria Mega Revisão Direto na Questão de Serviço Social (106 min em 1\
+ ,5x)\nResto da sessão: questões.\nhttps://littlepequeno.github.io/radar-
+ ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Mentoria Mega Revisão Direto na Questão de Serviço Soci
+ al
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270503@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270503T073000
+DTEND;TZID=America/Sao_Paulo:20270503T083000
+SUMMARY:📚 Avaliação de projetos sociais
+DESCRIPTION:Módulo 21 · Planejamento em Serviço Social\n• Avaliação 
+ de projetos sociais (27 min em 1\,5x)\nResto da sessão: questões.\nhttps
+ ://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Avaliação de projetos sociais
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270504@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270504T073000
+DTEND;TZID=America/Sao_Paulo:20270504T083000
+SUMMARY:📚 Projetos Sociais
+DESCRIPTION:Módulo 21 · Planejamento em Serviço Social\n• Projetos Soc
+ iais (16 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequen
+ o.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Projetos Sociais
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270505@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270505T073000
+DTEND;TZID=America/Sao_Paulo:20270505T083000
+SUMMARY:📚 Disposições Preliminares do ECA
+DESCRIPTION:Módulo 33 · ECA\n• Disposições Preliminares do ECA (23 mi
+ n em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.github.io
+ /radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Disposições Preliminares do ECA
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270506@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270506T073000
+DTEND;TZID=America/Sao_Paulo:20270506T083000
+SUMMARY:📚 Direitos Fundamentais das Crianças e Adolescentes
+DESCRIPTION:Módulo 33 · ECA\n• Direitos Fundamentais das Crianças e Ad
+ olescentes (19 min em 1\,5x)\nResto da sessão: questões.\nhttps://little
+ pequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Direitos Fundamentais das Crianças e Adolescentes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270507@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270507T073000
+DTEND;TZID=America/Sao_Paulo:20270507T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270508@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:🧪 Mentoria Mega Revisão para Concursos
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nMódulo 50 · Revisão\n• M
+ entoria Mega Revisão para Concursos (121 min em 1\,5x)\nResto da sessão:
+  questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Mentoria Mega Revisão para Concursos
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270510@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270510T073000
+DTEND;TZID=America/Sao_Paulo:20270510T083000
+SUMMARY:📚 Família e Direito à Convivência Familiar e Comunitária
+DESCRIPTION:Módulo 33 · ECA\n• Família e Direito à Convivência Famil
+ iar e Comunitária (23 min em 1\,5x)\nResto da sessão: questões.\nhttps:
+ //littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Família e Direito à Convivência Familiar e Comunitária
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270511@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270511T073000
+DTEND;TZID=America/Sao_Paulo:20270511T083000
+SUMMARY:📚 Família Natural e Extensa
+DESCRIPTION:Módulo 33 · ECA\n• Família Natural e Extensa (23 min em 1\
+ ,5x)\nResto da sessão: questões.\nhttps://littlepequeno.github.io/radar-
+ ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Família Natural e Extensa
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270512@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270512T073000
+DTEND;TZID=America/Sao_Paulo:20270512T083000
+SUMMARY:📚 Família substituta: Guarda e Tutela
+DESCRIPTION:Módulo 33 · ECA\n• Família substituta: Guarda e Tutela (16
+  min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.github
+ .io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Família substituta: Guarda e Tutela
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270513@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270513T073000
+DTEND;TZID=America/Sao_Paulo:20270513T083000
+SUMMARY:📚 Família substituta: adoção
+DESCRIPTION:Módulo 33 · ECA\n• Família substituta: adoção (27 min em
+  1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.github.io/rad
+ ar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Família substituta: adoção
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270514@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270514T073000
+DTEND;TZID=America/Sao_Paulo:20270514T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270515@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270517@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270517T073000
+DTEND;TZID=America/Sao_Paulo:20270517T083000
+SUMMARY:📚 Educação\, Cultura\, Esporte\, Lazer e Profissionalização
+DESCRIPTION:Módulo 33 · ECA\n• Educação\, Cultura\, Esporte\, Lazer e
+  Profissionalização (22 min em 1\,5x)\nResto da sessão: questões.\nhtt
+ ps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Educação\, Cultura\, Esporte\, Lazer e Profissionalizaç
+ ão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270518@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270518T073000
+DTEND;TZID=America/Sao_Paulo:20270518T083000
+SUMMARY:📚 Prevenção\, produtos e serviços e autorização para viajar
+DESCRIPTION:Módulo 33 · ECA\n• Prevenção\, produtos e serviços e aut
+ orização para viajar (13 min em 1\,5x)\nResto da sessão: questões.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Prevenção\, produtos e serviços e autorização para vi
+ ajar
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270519@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270519T073000
+DTEND;TZID=America/Sao_Paulo:20270519T083000
+SUMMARY:📚 Política de Atendimento e das Entidades
+DESCRIPTION:Módulo 33 · ECA\n• Política de Atendimento e das Entidades
+  (19 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.gi
+ thub.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Política de Atendimento e das Entidades
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270520@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270520T073000
+DTEND;TZID=America/Sao_Paulo:20270520T083000
+SUMMARY:📚 Das Medidas de Proteção
+DESCRIPTION:Módulo 33 · ECA\n• Das Medidas de Proteção (29 min em 1\,
+ 5x)\nResto da sessão: questões.\nhttps://littlepequeno.github.io/radar-s
+ s-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Das Medidas de Proteção
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270521@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270521T073000
+DTEND;TZID=America/Sao_Paulo:20270521T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270522@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270522
+DTEND;VALUE=DATE:20270523
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270524@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270524T073000
+DTEND;TZID=America/Sao_Paulo:20270524T083000
+SUMMARY:📚 Ato Infracional e Medidas Socioeducativas + 1
+DESCRIPTION:Módulo 33 · ECA\n• Ato Infracional e Medidas Socioeducativa
+ s (17 min em 1\,5x)\n• Medidas Pertinentes aos Pais ou Responsável (7 m
+ in em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.github.i
+ o/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Ato Infracional e Medidas Socioeducativas + 1
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270525@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270525T073000
+DTEND;TZID=America/Sao_Paulo:20270525T083000
+SUMMARY:📚 Conselho Tutelar
+DESCRIPTION:Módulo 33 · ECA\n• Conselho Tutelar (28 min em 1\,5x)\nRest
+ o da sessão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco
+ .html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Conselho Tutelar
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270526@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270526T073000
+DTEND;TZID=America/Sao_Paulo:20270526T083000
+SUMMARY:📚 Disposições Preliminares e Direitos Fundamentais
+DESCRIPTION:Módulo 38 · Estatuto da Pessoa Idosa\n• Disposições Preli
+ minares e Direitos Fundamentais (28 min em 1\,5x)\nResto da sessão: quest
+ ões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Disposições Preliminares e Direitos Fundamentais
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270527@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270527T073000
+DTEND;TZID=America/Sao_Paulo:20270527T083000
+SUMMARY:📚 Direito à Vida\, Liberdade e Respeito\, Saúde e Alimentos
+DESCRIPTION:Módulo 38 · Estatuto da Pessoa Idosa\n• Direito à Vida\, L
+ iberdade e Respeito\, Saúde e Alimentos (19 min em 1\,5x)\nResto da sess
+ ão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Direito à Vida\, Liberdade e Respeito\, Saúde e Alimento
+ s
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270528@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270528T073000
+DTEND;TZID=America/Sao_Paulo:20270528T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270529@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270529
+DTEND;VALUE=DATE:20270530
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270531@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270531T073000
+DTEND;TZID=America/Sao_Paulo:20270531T083000
+SUMMARY:📚 Direito à Educação\, Lazer\, Trabalho e Previdência
+DESCRIPTION:Módulo 38 · Estatuto da Pessoa Idosa\n• Direito à Educaç
+ ão\, Lazer\, Trabalho e Previdência (20 min em 1\,5x)\nResto da sessão:
+  questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Direito à Educação\, Lazer\, Trabalho e Previdência
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270601@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270601T073000
+DTEND;TZID=America/Sao_Paulo:20270601T083000
+SUMMARY:📚 Direito à Assistência Social\, Habitação e Transporte
+DESCRIPTION:Módulo 38 · Estatuto da Pessoa Idosa\n• Direito à Assistê
+ ncia Social\, Habitação e Transporte (19 min em 1\,5x)\nResto da sessão
+ : questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Direito à Assistência Social\, Habitação e Transporte
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270602@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270602T073000
+DTEND;TZID=America/Sao_Paulo:20270602T083000
+SUMMARY:📚 Medidas de Proteção e Política de Atendimento
+DESCRIPTION:Módulo 38 · Estatuto da Pessoa Idosa\n• Medidas de Proteç
+ ão e Política de Atendimento (25 min em 1\,5x)\nResto da sessão: quest
+ ões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Medidas de Proteção e Política de Atendimento
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270603@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270603T073000
+DTEND;TZID=America/Sao_Paulo:20270603T083000
+SUMMARY:📚 Do Acesso à Justiça + 1
+DESCRIPTION:Módulo 38 · Estatuto da Pessoa Idosa\n• Do Acesso à Justi
+ ça (9 min em 1\,5x)\n• Questões Comentadas (7 min em 1\,5x)\nResto da 
+ sessão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Do Acesso à Justiça + 1
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270604@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270604T073000
+DTEND;TZID=America/Sao_Paulo:20270604T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270605@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270607@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270607T073000
+DTEND;TZID=America/Sao_Paulo:20270607T083000
+SUMMARY:📚 Proteção às Pessoas com Deficiência
+DESCRIPTION:Módulo 40 · Estatuto da Pessoa com Deficiência\n• Proteç
+ ão às Pessoas com Deficiência (16 min em 1\,5x)\nResto da sessão: ques
+ tões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Proteção às Pessoas com Deficiência
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270608@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270608T073000
+DTEND;TZID=America/Sao_Paulo:20270608T083000
+SUMMARY:📚 Disposições Gerais
+DESCRIPTION:Módulo 40 · Estatuto da Pessoa com Deficiência\n• Disposi
+ ções Gerais (26 min em 1\,5x)\nResto da sessão: questões.\nhttps://lit
+ tlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Disposições Gerais
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270609@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270609T073000
+DTEND;TZID=America/Sao_Paulo:20270609T083000
+SUMMARY:📚 Definições
+DESCRIPTION:Módulo 40 · Estatuto da Pessoa com Deficiência\n• Definiç
+ ões (17 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequen
+ o.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Definições
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270610@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270610T073000
+DTEND;TZID=America/Sao_Paulo:20270610T083000
+SUMMARY:📚 Igualdade e Não Discriminação
+DESCRIPTION:Módulo 40 · Estatuto da Pessoa com Deficiência\n• Igualdad
+ e e Não Discriminação (20 min em 1\,5x)\nResto da sessão: questões.\n
+ https://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Igualdade e Não Discriminação
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270611@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270611T073000
+DTEND;TZID=America/Sao_Paulo:20270611T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270612@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270614@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270614T073000
+DTEND;TZID=America/Sao_Paulo:20270614T083000
+SUMMARY:📚 Direito à Habilitação e Reabilitação + 2
+DESCRIPTION:Módulo 40 · Estatuto da Pessoa com Deficiência\n• Direito 
+ à Habilitação e Reabilitação (8 min em 1\,5x)\n• Direito à Saúde 
+ (12 min em 1\,5x)\n• Direito à Assistência Social e Previdência Socia
+ l (7 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.gi
+ thub.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Direito à Habilitação e Reabilitação + 2
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270615@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270615T073000
+DTEND;TZID=America/Sao_Paulo:20270615T083000
+SUMMARY:📚 Acessibilidade e Disposições Gerais
+DESCRIPTION:Módulo 40 · Estatuto da Pessoa com Deficiência\n• Acessibi
+ lidade e Disposições Gerais (7 min em 1\,5x)\nResto da sessão: questõe
+ s.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Acessibilidade e Disposições Gerais
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270616@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270616T073000
+DTEND;TZID=America/Sao_Paulo:20270616T083000
+SUMMARY:📚 Disposições Preliminares
+DESCRIPTION:Módulo 39 · Lei Maria da Penha\n• Disposições Preliminare
+ s (17 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.g
+ ithub.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Disposições Preliminares
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270617@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270617T073000
+DTEND;TZID=America/Sao_Paulo:20270617T083000
+SUMMARY:📚 Da Violência Doméstica e Familiar Contra a Mulher + 1
+DESCRIPTION:Módulo 39 · Lei Maria da Penha\n• Da Violência Doméstica 
+ e Familiar Contra a Mulher (10 min em 1\,5x)\n• Das Formas de Violência
+  (15 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.gi
+ thub.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Da Violência Doméstica e Familiar Contra a Mulher + 1
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270618@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270618T073000
+DTEND;TZID=America/Sao_Paulo:20270618T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270619@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270619
+DTEND;VALUE=DATE:20270620
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270621@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270621T073000
+DTEND;TZID=America/Sao_Paulo:20270621T083000
+SUMMARY:📚 Prevenção e Assistência à Mulher em Situação de Violênc
+ ia
+DESCRIPTION:Módulo 39 · Lei Maria da Penha\n• Prevenção e Assistênci
+ a à Mulher em Situação de Violência (19 min em 1\,5x)\nResto da sessã
+ o: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Prevenção e Assistência à Mulher em Situação de Viol
+ ência
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270622@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270622T073000
+DTEND;TZID=America/Sao_Paulo:20270622T083000
+SUMMARY:📚 Das Medidas Protetivas de Urgência
+DESCRIPTION:Módulo 39 · Lei Maria da Penha\n• Das Medidas Protetivas de
+  Urgência (13 min em 1\,5x)\nResto da sessão: questões.\nhttps://little
+ pequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Das Medidas Protetivas de Urgência
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270623@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270623T073000
+DTEND;TZID=America/Sao_Paulo:20270623T083000
+SUMMARY:📚 Equipe de Atendimento Multidisciplinar e Disposições Finais
+DESCRIPTION:Módulo 39 · Lei Maria da Penha\n• Equipe de Atendimento Mul
+ tidisciplinar e Disposições Finais (20 min em 1\,5x)\nResto da sessão: 
+ questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Equipe de Atendimento Multidisciplinar e Disposições Fin
+ ais
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270624@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270624T073000
+DTEND;TZID=America/Sao_Paulo:20270624T083000
+SUMMARY:📚 História da Saúde no Brasil
+DESCRIPTION:Módulo 27 · Política de Saúde\n• História da Saúde no B
+ rasil (20 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepeque
+ no.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 História da Saúde no Brasil
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270625@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270625T073000
+DTEND;TZID=America/Sao_Paulo:20270625T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270626@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270628@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270628T073000
+DTEND;TZID=America/Sao_Paulo:20270628T083000
+SUMMARY:📚 Modelos e determinantes sociais
+DESCRIPTION:Módulo 27 · Política de Saúde\n• Modelos e determinantes 
+ sociais (26 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepeq
+ ueno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Modelos e determinantes sociais
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270629@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270629T073000
+DTEND;TZID=America/Sao_Paulo:20270629T083000
+SUMMARY:📚 SUS na Constituição Federal
+DESCRIPTION:Módulo 27 · Política de Saúde\n• SUS na Constituição Fe
+ deral (27 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepeque
+ no.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 SUS na Constituição Federal
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270630@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270630T073000
+DTEND;TZID=America/Sao_Paulo:20270630T083000
+SUMMARY:📚 8.080: disposição preliminar e disposições gerais
+DESCRIPTION:Módulo 28 · SUS: Lei 8.080/90\n• 8.080: disposição prelim
+ inar e disposições gerais (21 min em 1\,5x)\nResto da sessão: questões
+ .\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 8.080: disposição preliminar e disposições gerais
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270701@radar-ss-rj
+DTSTAMP:20261213T154736Z
 DTSTART;TZID=America/Sao_Paulo:20270701T073000
 DTEND;TZID=America/Sao_Paulo:20270701T083000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270930T235959Z
-SUMMARY:⚖️ Legislação social (SUAS\, LOAS\, ECA\, 8.662)
-DESCRIPTION:https://littlepequeno.github.io/radar-ss-rj/estudos.html
+SUMMARY:📚 8.080: objetivos e atribuições
+DESCRIPTION:Módulo 28 · SUS: Lei 8.080/90\n• 8.080: objetivos e atribui
+ ções (30 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequ
+ eno.github.io/radar-ss-rj/foco.html
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚖️ Legislação social (SUAS\, LOAS\, ECA\, 8.662)
+DESCRIPTION:📚 8.080: objetivos e atribuições
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rotina-pt-2@radar-ss-rj
-DTSTAMP:20261213T151620Z
+UID:plano-20270702@radar-ss-rj
+DTSTAMP:20261213T154736Z
 DTSTART;TZID=America/Sao_Paulo:20270702T073000
 DTEND;TZID=America/Sao_Paulo:20270702T083000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270930T235959Z
-SUMMARY:✍️ Português
-DESCRIPTION:https://littlepequeno.github.io/radar-ss-rj/estudos.html
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:✍️ Português
+DESCRIPTION:✍️ Português: prova antiga
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rotina-sab-2@radar-ss-rj
-DTSTAMP:20261213T151620Z
+UID:plano-20270703@radar-ss-rj
+DTSTAMP:20261213T154736Z
 DTSTART;VALUE=DATE:20270703
 DTEND;VALUE=DATE:20270704
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270930T235959Z
-SUMMARY:🧪 Bloco de 2h: prova antiga + correção
-DESCRIPTION:Sem horário fixo. Cronometre e corrija os erros.\nhttps://litt
- lepequeno.github.io/radar-ss-rj/estudos.html
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🧪 Bloco de 2h: prova antiga + correção
+DESCRIPTION:🧪 Prova antiga cronometrada
 TRIGGER:PT9H
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rotina-ss-3@radar-ss-rj
-DTSTAMP:20261213T151620Z
-DTSTART;TZID=America/Sao_Paulo:20271004T073000
-DTEND;TZID=America/Sao_Paulo:20271004T083000
-RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE;UNTIL=20271231T235959Z
-SUMMARY:📚 SS · Revisão + edital aberto
-DESCRIPTION:20 min de teoria + 40 min de questões.\nhttps://littlepequeno.
- github.io/radar-ss-rj/estudos.html
+UID:plano-20270705@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270705T073000
+DTEND;TZID=America/Sao_Paulo:20270705T083000
+SUMMARY:📚 8.080: princípios e diretrizes
+DESCRIPTION:Módulo 28 · SUS: Lei 8.080/90\n• 8.080: princípios e diret
+ rizes (15 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepeque
+ no.github.io/radar-ss-rj/foco.html
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:📚 SS · Revisão + edital aberto
+DESCRIPTION:📚 8.080: princípios e diretrizes
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rotina-leg-3@radar-ss-rj
-DTSTAMP:20261213T151620Z
-DTSTART;TZID=America/Sao_Paulo:20271007T073000
-DTEND;TZID=America/Sao_Paulo:20271007T083000
-RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20271231T235959Z
-SUMMARY:⚖️ Legislação social (SUAS\, LOAS\, ECA\, 8.662)
-DESCRIPTION:https://littlepequeno.github.io/radar-ss-rj/estudos.html
+UID:plano-20270706@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270706T073000
+DTEND;TZID=America/Sao_Paulo:20270706T083000
+SUMMARY:📚 8.080: organização\, direção e gestão
+DESCRIPTION:Módulo 28 · SUS: Lei 8.080/90\n• 8.080: organização\, dir
+ eção e gestão (21 min em 1\,5x)\nResto da sessão: questões.\nhttps://
+ littlepequeno.github.io/radar-ss-rj/foco.html
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:⚖️ Legislação social (SUAS\, LOAS\, ECA\, 8.662)
+DESCRIPTION:📚 8.080: organização\, direção e gestão
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rotina-pt-3@radar-ss-rj
-DTSTAMP:20261213T151620Z
+UID:plano-20270707@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270707T073000
+DTEND;TZID=America/Sao_Paulo:20270707T083000
+SUMMARY:📚 8.080: competência e atribuições
+DESCRIPTION:Módulo 28 · SUS: Lei 8.080/90\n• 8.080: competência e atri
+ buições (39 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlep
+ equeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 8.080: competência e atribuições
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270708@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270708T073000
+DTEND;TZID=America/Sao_Paulo:20270708T083000
+SUMMARY:📚 8.080: financiamento\, planejamento e orçamento
+DESCRIPTION:Módulo 28 · SUS: Lei 8.080/90\n• 8.080: financiamento\, pla
+ nejamento e orçamento (22 min em 1\,5x)\nResto da sessão: questões.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 8.080: financiamento\, planejamento e orçamento
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270709@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270709T073000
+DTEND;TZID=America/Sao_Paulo:20270709T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270710@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270710
+DTEND;VALUE=DATE:20270711
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270712@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270712T073000
+DTEND;TZID=America/Sao_Paulo:20270712T083000
+SUMMARY:📚 Lei 8.142/1990: controle social e financiamento
+DESCRIPTION:Módulo 29 · Legislações do SUS\n• Lei 8.142/1990: control
+ e social e financiamento (19 min em 1\,5x)\nResto da sessão: questões.\n
+ https://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Lei 8.142/1990: controle social e financiamento
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270713@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270713T073000
+DTEND;TZID=America/Sao_Paulo:20270713T083000
+SUMMARY:📚 Política Nacional de Humanização (PNH)
+DESCRIPTION:Módulo 29 · Legislações do SUS\n• Política Nacional de H
+ umanização (PNH) (21 min em 1\,5x)\nResto da sessão: questões.\nhttps:
+ //littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Política Nacional de Humanização (PNH)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270714@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270714T073000
+DTEND;TZID=America/Sao_Paulo:20270714T083000
+SUMMARY:📚 PNAB: Política Nacional de Atenção Básica
+DESCRIPTION:Módulo 29 · Legislações do SUS\n• PNAB: Política Naciona
+ l de Atenção Básica (43 min em 1\,5x)\nResto da sessão: questões.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 PNAB: Política Nacional de Atenção Básica
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270715@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270715T073000
+DTEND;TZID=America/Sao_Paulo:20270715T083000
+SUMMARY:📚 Redes de Atenção à Saúde (RAS)
+DESCRIPTION:Módulo 29 · Legislações do SUS\n• Redes de Atenção à S
+ aúde (RAS) (28 min em 1\,5x)\nResto da sessão: questões.\nhttps://littl
+ epequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Redes de Atenção à Saúde (RAS)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270716@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270716T073000
+DTEND;TZID=America/Sao_Paulo:20270716T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270717@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270719@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270719T073000
+DTEND;TZID=America/Sao_Paulo:20270719T083000
+SUMMARY:📚 Parâmetros de Atuação do Assistente Social na Saúde
+DESCRIPTION:Módulo 26 · Serviço Social e Saúde\n• Parâmetros de Atua
+ ção do Assistente Social na Saúde (113 min em 1\,5x)\nResto da sessão:
+  questões.\nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Parâmetros de Atuação do Assistente Social na Saúde
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270720@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270720T073000
+DTEND;TZID=America/Sao_Paulo:20270720T083000
+SUMMARY:📚 Reforma Psiquiátrica
+DESCRIPTION:Módulo 31 · Saúde Mental\n• Reforma Psiquiátrica (25 min 
+ em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.github.io/r
+ adar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Reforma Psiquiátrica
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270721@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270721T073000
+DTEND;TZID=America/Sao_Paulo:20270721T083000
+SUMMARY:📚 Lei 10.216/2001: Política Nacional de Saúde Mental
+DESCRIPTION:Módulo 31 · Saúde Mental\n• Lei 10.216/2001: Política Nac
+ ional de Saúde Mental (27 min em 1\,5x)\nResto da sessão: questões.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Lei 10.216/2001: Política Nacional de Saúde Mental
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270722@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270722T073000
+DTEND;TZID=America/Sao_Paulo:20270722T083000
+SUMMARY:📚 Disposições Gerais
+DESCRIPTION:Módulo 37 · SINASE\n• Disposições Gerais (22 min em 1\,5x
+ )\nResto da sessão: questões.\nhttps://littlepequeno.github.io/radar-ss-
+ rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Disposições Gerais
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270723@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270723T073000
+DTEND;TZID=America/Sao_Paulo:20270723T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270724@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270726@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270726T073000
+DTEND;TZID=America/Sao_Paulo:20270726T083000
+SUMMARY:📚 Das competências
+DESCRIPTION:Módulo 37 · SINASE\n• Das competências (18 min em 1\,5x)\n
+ Resto da sessão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/
+ foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Das competências
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270727@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270727T073000
+DTEND;TZID=America/Sao_Paulo:20270727T083000
+SUMMARY:📚 Planos e Programas de Atendimento Socioeducativo
+DESCRIPTION:Módulo 37 · SINASE\n• Planos e Programas de Atendimento Soc
+ ioeducativo (21 min em 1\,5x)\nResto da sessão: questões.\nhttps://littl
+ epequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Planos e Programas de Atendimento Socioeducativo
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270728@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270728T073000
+DTEND;TZID=America/Sao_Paulo:20270728T083000
+SUMMARY:📚 Execução das Medidas
+DESCRIPTION:Módulo 37 · SINASE\n• Execução das Medidas (21 min em 1\,
+ 5x)\nResto da sessão: questões.\nhttps://littlepequeno.github.io/radar-s
+ s-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Execução das Medidas
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270729@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270729T073000
+DTEND;TZID=America/Sao_Paulo:20270729T083000
+SUMMARY:📚 Crise
+DESCRIPTION:Módulo 17 · Crise do Capital\n• Crise (31 min em 1\,5x)\nRe
+ sto da sessão: questões.\nhttps://littlepequeno.github.io/radar-ss-rj/fo
+ co.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Crise
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270730@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270730T073000
+DTEND;TZID=America/Sao_Paulo:20270730T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270731@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270731
+DTEND;VALUE=DATE:20270801
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270802@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270802T073000
+DTEND;TZID=America/Sao_Paulo:20270802T083000
+SUMMARY:📚 Reestruturação Produtiva
+DESCRIPTION:Módulo 17 · Crise do Capital\n• Reestruturação Produtiva 
+ (31 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.git
+ hub.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Reestruturação Produtiva
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270803@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270803T073000
+DTEND;TZID=America/Sao_Paulo:20270803T083000
+SUMMARY:📚 Contrarreforma do Estado e Neoliberalismo
+DESCRIPTION:Módulo 17 · Crise do Capital\n• Contrarreforma do Estado e 
+ Neoliberalismo (21 min em 1\,5x)\nResto da sessão: questões.\nhttps://li
+ ttlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Contrarreforma do Estado e Neoliberalismo
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270804@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270804T073000
+DTEND;TZID=America/Sao_Paulo:20270804T083000
+SUMMARY:📚 Neoliberalismo e Pós-modernidade
+DESCRIPTION:Módulo 17 · Crise do Capital\n• Neoliberalismo e Pós-moder
+ nidade (21 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequ
+ eno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Neoliberalismo e Pós-modernidade
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270805@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270805T073000
+DTEND;TZID=America/Sao_Paulo:20270805T083000
+SUMMARY:📚 Inter/Multi/Pluri/Transdisciplinaridade
+DESCRIPTION:Módulo 19 · Interdisciplinaridade\n• Inter/Multi/Pluri/Tran
+ sdisciplinaridade (40 min em 1\,5x)\nResto da sessão: questões.\nhttps:/
+ /littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Inter/Multi/Pluri/Transdisciplinaridade
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270806@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270806T073000
+DTEND;TZID=America/Sao_Paulo:20270806T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270807@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270809@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270809T073000
+DTEND;TZID=America/Sao_Paulo:20270809T083000
+SUMMARY:📚 Interdisciplinaridade e Serviço Social
+DESCRIPTION:Módulo 19 · Interdisciplinaridade\n• Interdisciplinaridade 
+ e Serviço Social (27 min em 1\,5x)\nResto da sessão: questões.\nhttps:/
+ /littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Interdisciplinaridade e Serviço Social
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270810@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270810T073000
+DTEND;TZID=America/Sao_Paulo:20270810T083000
+SUMMARY:📚 Introdução à assessoria e consultoria
+DESCRIPTION:Módulo 18 · Assessoria e Consultoria\n• Introdução à ass
+ essoria e consultoria (29 min em 1\,5x)\nResto da sessão: questões.\nhtt
+ ps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Introdução à assessoria e consultoria
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270811@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270811T073000
+DTEND;TZID=America/Sao_Paulo:20270811T083000
+SUMMARY:📚 Conceitos de assessoria e consultoria
+DESCRIPTION:Módulo 18 · Assessoria e Consultoria\n• Conceitos de assess
+ oria e consultoria (17 min em 1\,5x)\nResto da sessão: questões.\nhttps:
+ //littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Conceitos de assessoria e consultoria
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270812@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270812T073000
+DTEND;TZID=America/Sao_Paulo:20270812T083000
+SUMMARY:📚 Pesquisa
+DESCRIPTION:Módulo 20 · Dimensão Investigativa e Pesquisa\n• Pesquisa 
+ (20 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepequeno.git
+ hub.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Pesquisa
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270813@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270813T073000
+DTEND;TZID=America/Sao_Paulo:20270813T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270814@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270816@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270816T073000
+DTEND;TZID=America/Sao_Paulo:20270816T083000
+SUMMARY:📚 Pesquisa e Serviço Social
+DESCRIPTION:Módulo 20 · Dimensão Investigativa e Pesquisa\n• Pesquisa 
+ e Serviço Social (22 min em 1\,5x)\nResto da sessão: questões.\nhttps:/
+ /littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Pesquisa e Serviço Social
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270817@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270817T073000
+DTEND;TZID=America/Sao_Paulo:20270817T083000
+SUMMARY:📚 Tipos de Pesquisa
+DESCRIPTION:Módulo 20 · Dimensão Investigativa e Pesquisa\n• Tipos de 
+ Pesquisa (21 min em 1\,5x)\nResto da sessão: questões.\nhttps://littlepe
+ queno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Tipos de Pesquisa
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270818@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270818T073000
+DTEND;TZID=America/Sao_Paulo:20270818T083000
+SUMMARY:📚 Diretrizes Curriculares da ABEPSS
+DESCRIPTION:Módulo 7 · Formação Profissional (ABEPSS)\n• Diretrizes C
+ urriculares da ABEPSS (25 min em 1\,5x)\nResto da sessão: questões.\nhtt
+ ps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Diretrizes Curriculares da ABEPSS
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270819@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270819T073000
+DTEND;TZID=America/Sao_Paulo:20270819T083000
+SUMMARY:📚 Estruturas e Conteúdos das Diretrizes
+DESCRIPTION:Módulo 7 · Formação Profissional (ABEPSS)\n• Estruturas e
+  Conteúdos das Diretrizes (26 min em 1\,5x)\nResto da sessão: questões.
+ \nhttps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Estruturas e Conteúdos das Diretrizes
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270820@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270820T073000
+DTEND;TZID=America/Sao_Paulo:20270820T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270821@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270823@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270823T073000
+DTEND;TZID=America/Sao_Paulo:20270823T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270824@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270824T073000
+DTEND;TZID=America/Sao_Paulo:20270824T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270825@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270825T073000
+DTEND;TZID=America/Sao_Paulo:20270825T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270826@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270826T073000
+DTEND;TZID=America/Sao_Paulo:20270826T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270827@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270827T073000
+DTEND;TZID=America/Sao_Paulo:20270827T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270828@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270830@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270830T073000
+DTEND;TZID=America/Sao_Paulo:20270830T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270831@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270831T073000
+DTEND;TZID=America/Sao_Paulo:20270831T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270901@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270901T073000
+DTEND;TZID=America/Sao_Paulo:20270901T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270902@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270902T073000
+DTEND;TZID=America/Sao_Paulo:20270902T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270903@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270903T073000
+DTEND;TZID=America/Sao_Paulo:20270903T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270904@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270905
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270906@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270906T073000
+DTEND;TZID=America/Sao_Paulo:20270906T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270907@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270907T073000
+DTEND;TZID=America/Sao_Paulo:20270907T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270908@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270908T073000
+DTEND;TZID=America/Sao_Paulo:20270908T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270909@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270909T073000
+DTEND;TZID=America/Sao_Paulo:20270909T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270910@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270910T073000
+DTEND;TZID=America/Sao_Paulo:20270910T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270911@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270913@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270913T073000
+DTEND;TZID=America/Sao_Paulo:20270913T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270914@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270914T073000
+DTEND;TZID=America/Sao_Paulo:20270914T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270915@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270915T073000
+DTEND;TZID=America/Sao_Paulo:20270915T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270916@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270916T073000
+DTEND;TZID=America/Sao_Paulo:20270916T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270917@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270917T073000
+DTEND;TZID=America/Sao_Paulo:20270917T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270918@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270920@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270920T073000
+DTEND;TZID=America/Sao_Paulo:20270920T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270921@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270921T073000
+DTEND;TZID=America/Sao_Paulo:20270921T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270922@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270922T073000
+DTEND;TZID=America/Sao_Paulo:20270922T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270923@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270923T073000
+DTEND;TZID=America/Sao_Paulo:20270923T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270924@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270924T073000
+DTEND;TZID=America/Sao_Paulo:20270924T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270925@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20270925
+DTEND;VALUE=DATE:20270926
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270927@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270927T073000
+DTEND;TZID=America/Sao_Paulo:20270927T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270928@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270928T073000
+DTEND;TZID=America/Sao_Paulo:20270928T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270929@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270929T073000
+DTEND;TZID=America/Sao_Paulo:20270929T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20270930@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20270930T073000
+DTEND;TZID=America/Sao_Paulo:20270930T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271001@radar-ss-rj
+DTSTAMP:20261213T154736Z
 DTSTART;TZID=America/Sao_Paulo:20271001T073000
 DTEND;TZID=America/Sao_Paulo:20271001T083000
-RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20271231T235959Z
-SUMMARY:✍️ Português
-DESCRIPTION:https://littlepequeno.github.io/radar-ss-rj/estudos.html
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:✍️ Português
+DESCRIPTION:✍️ Português: prova antiga
 TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:rotina-sab-3@radar-ss-rj
-DTSTAMP:20261213T151620Z
+UID:plano-20271002@radar-ss-rj
+DTSTAMP:20261213T154736Z
 DTSTART;VALUE=DATE:20271002
 DTEND;VALUE=DATE:20271003
-RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20271231T235959Z
-SUMMARY:🧪 Bloco de 2h: prova antiga + correção
-DESCRIPTION:Sem horário fixo. Cronometre e corrija os erros.\nhttps://litt
- lepequeno.github.io/radar-ss-rj/estudos.html
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
 BEGIN:VALARM
 ACTION:DISPLAY
-DESCRIPTION:🧪 Bloco de 2h: prova antiga + correção
+DESCRIPTION:🧪 Prova antiga cronometrada
 TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271004@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271004T073000
+DTEND;TZID=America/Sao_Paulo:20271004T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271005@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271005T073000
+DTEND;TZID=America/Sao_Paulo:20271005T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271006@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271006T073000
+DTEND;TZID=America/Sao_Paulo:20271006T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271007@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271007T073000
+DTEND;TZID=America/Sao_Paulo:20271007T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271008@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271008T073000
+DTEND;TZID=America/Sao_Paulo:20271008T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271009@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20271009
+DTEND;VALUE=DATE:20271010
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271011@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271011T073000
+DTEND;TZID=America/Sao_Paulo:20271011T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271012@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271012T073000
+DTEND;TZID=America/Sao_Paulo:20271012T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271013@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271013T073000
+DTEND;TZID=America/Sao_Paulo:20271013T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271014@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271014T073000
+DTEND;TZID=America/Sao_Paulo:20271014T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271015@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271015T073000
+DTEND;TZID=America/Sao_Paulo:20271015T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271016@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271018@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271018T073000
+DTEND;TZID=America/Sao_Paulo:20271018T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271019@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271019T073000
+DTEND;TZID=America/Sao_Paulo:20271019T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271020@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271020T073000
+DTEND;TZID=America/Sao_Paulo:20271020T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271021@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271021T073000
+DTEND;TZID=America/Sao_Paulo:20271021T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271022@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271022T073000
+DTEND;TZID=America/Sao_Paulo:20271022T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271023@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20271023
+DTEND;VALUE=DATE:20271024
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271025@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271025T073000
+DTEND;TZID=America/Sao_Paulo:20271025T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271026@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271026T073000
+DTEND;TZID=America/Sao_Paulo:20271026T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271027@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271027T073000
+DTEND;TZID=America/Sao_Paulo:20271027T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271028@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271028T073000
+DTEND;TZID=America/Sao_Paulo:20271028T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271029@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271029T073000
+DTEND;TZID=America/Sao_Paulo:20271029T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271030@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271101@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271101T073000
+DTEND;TZID=America/Sao_Paulo:20271101T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271102@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271102T073000
+DTEND;TZID=America/Sao_Paulo:20271102T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271103@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271103T073000
+DTEND;TZID=America/Sao_Paulo:20271103T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271104@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271104T073000
+DTEND;TZID=America/Sao_Paulo:20271104T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271105@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271105T073000
+DTEND;TZID=America/Sao_Paulo:20271105T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271106@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271108@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271108T073000
+DTEND;TZID=America/Sao_Paulo:20271108T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271109@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271109T073000
+DTEND;TZID=America/Sao_Paulo:20271109T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271110@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271110T073000
+DTEND;TZID=America/Sao_Paulo:20271110T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271111@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271111T073000
+DTEND;TZID=America/Sao_Paulo:20271111T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271112@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271112T073000
+DTEND;TZID=America/Sao_Paulo:20271112T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271113@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271115@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271115T073000
+DTEND;TZID=America/Sao_Paulo:20271115T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271116@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271116T073000
+DTEND;TZID=America/Sao_Paulo:20271116T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271117@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271117T073000
+DTEND;TZID=America/Sao_Paulo:20271117T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271118@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271118T073000
+DTEND;TZID=America/Sao_Paulo:20271118T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271119@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271119T073000
+DTEND;TZID=America/Sao_Paulo:20271119T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271120@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20271120
+DTEND;VALUE=DATE:20271121
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271122@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271122T073000
+DTEND;TZID=America/Sao_Paulo:20271122T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271123@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271123T073000
+DTEND;TZID=America/Sao_Paulo:20271123T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271124@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271124T073000
+DTEND;TZID=America/Sao_Paulo:20271124T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271125@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271125T073000
+DTEND;TZID=America/Sao_Paulo:20271125T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271126@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271126T073000
+DTEND;TZID=America/Sao_Paulo:20271126T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271127@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20271127
+DTEND;VALUE=DATE:20271128
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271129@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271129T073000
+DTEND;TZID=America/Sao_Paulo:20271129T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271130@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271130T073000
+DTEND;TZID=America/Sao_Paulo:20271130T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271201@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271201T073000
+DTEND;TZID=America/Sao_Paulo:20271201T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271202@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271202T073000
+DTEND;TZID=America/Sao_Paulo:20271202T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271203@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271203T073000
+DTEND;TZID=America/Sao_Paulo:20271203T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271204@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20271204
+DTEND;VALUE=DATE:20271205
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271206@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271206T073000
+DTEND;TZID=America/Sao_Paulo:20271206T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271207@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271207T073000
+DTEND;TZID=America/Sao_Paulo:20271207T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271208@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271208T073000
+DTEND;TZID=America/Sao_Paulo:20271208T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271209@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271209T073000
+DTEND;TZID=America/Sao_Paulo:20271209T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271210@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271210T073000
+DTEND;TZID=America/Sao_Paulo:20271210T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271211@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20271211
+DTEND;VALUE=DATE:20271212
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271213@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271213T073000
+DTEND;TZID=America/Sao_Paulo:20271213T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271214@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271214T073000
+DTEND;TZID=America/Sao_Paulo:20271214T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271215@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271215T073000
+DTEND;TZID=America/Sao_Paulo:20271215T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271216@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271216T073000
+DTEND;TZID=America/Sao_Paulo:20271216T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271217@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271217T073000
+DTEND;TZID=America/Sao_Paulo:20271217T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271218@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271220@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271220T073000
+DTEND;TZID=America/Sao_Paulo:20271220T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271221@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271221T073000
+DTEND;TZID=America/Sao_Paulo:20271221T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271222@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271222T073000
+DTEND;TZID=America/Sao_Paulo:20271222T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271223@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271223T073000
+DTEND;TZID=America/Sao_Paulo:20271223T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271224@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271224T073000
+DTEND;TZID=America/Sao_Paulo:20271224T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271225@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;VALUE=DATE:20271225
+DTEND;VALUE=DATE:20271226
+SUMMARY:🧪 Prova antiga cronometrada
+DESCRIPTION:Bloco de 2h\, sem horário fixo.\nBanco de Provas do curso.\nht
+ tps://littlepequeno.github.io/radar-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Prova antiga cronometrada
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271227@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271227T073000
+DTEND;TZID=America/Sao_Paulo:20271227T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271228@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271228T073000
+DTEND;TZID=America/Sao_Paulo:20271228T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271229@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271229T073000
+DTEND;TZID=America/Sao_Paulo:20271229T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271230@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271230T073000
+DTEND;TZID=America/Sao_Paulo:20271230T083000
+SUMMARY:📚 Questões de revisão
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 Questões de revisão
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:plano-20271231@radar-ss-rj
+DTSTAMP:20261213T154736Z
+DTSTART;TZID=America/Sao_Paulo:20271231T073000
+DTEND;TZID=America/Sao_Paulo:20271231T083000
+SUMMARY:✍️ Português: prova antiga
+DESCRIPTION:Banco de Provas do curso.\nhttps://littlepequeno.github.io/rada
+ r-ss-rj/foco.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português: prova antiga
+TRIGGER:-PT10M
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:insc-ses-rj-2026@radar-ss-rj
-DTSTAMP:20261213T151620Z
+DTSTAMP:20261213T154736Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:⏳ Último dia de inscrição: SES RJ · Administração Central
@@ -265,7 +4854,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:prova-ses-rj-2026@radar-ss-rj
-DTSTAMP:20261213T151620Z
+DTSTAMP:20261213T154736Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:📝 Prova: SES RJ · Administração Central
@@ -279,7 +4868,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:insc-iaserj-2026@radar-ss-rj
-DTSTAMP:20261213T151620Z
+DTSTAMP:20261213T154736Z
 DTSTART;VALUE=DATE:20260915
 DTEND;VALUE=DATE:20260916
 SUMMARY:⏳ Último dia de inscrição: IASERJ · Hospital Central
@@ -293,7 +4882,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:prova-iaserj-2026@radar-ss-rj
-DTSTAMP:20261213T151620Z
+DTSTAMP:20261213T154736Z
 DTSTART;VALUE=DATE:20261101
 DTEND;VALUE=DATE:20261102
 SUMMARY:📝 Prova: IASERJ · Hospital Central
@@ -307,7 +4896,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:insc-tjrj-2025@radar-ss-rj
-DTSTAMP:20261213T151620Z
+DTSTAMP:20261213T154736Z
 DTSTART;VALUE=DATE:20251128
 DTEND;VALUE=DATE:20251129
 SUMMARY:⏳ Último dia de inscrição: TJRJ · Analista Assistente Social
@@ -322,7 +4911,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:prova-tjrj-2025@radar-ss-rj
-DTSTAMP:20261213T151620Z
+DTSTAMP:20261213T154736Z
 DTSTART;VALUE=DATE:20260201
 DTEND;VALUE=DATE:20260202
 SUMMARY:📝 Prova: TJRJ · Analista Assistente Social
@@ -336,7 +4925,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:insc-unirio-2025@radar-ss-rj
-DTSTAMP:20261213T151620Z
+DTSTAMP:20261213T154736Z
 DTSTART;VALUE=DATE:20251210
 DTEND;VALUE=DATE:20251211
 SUMMARY:⏳ Último dia de inscrição: UNIRIO · Técnico-administrativo
@@ -351,7 +4940,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:prova-unirio-2025@radar-ss-rj
-DTSTAMP:20261213T151620Z
+DTSTAMP:20261213T154736Z
 DTSTART;VALUE=DATE:20260201
 DTEND;VALUE=DATE:20260202
 SUMMARY:📝 Prova: UNIRIO · Técnico-administrativo
@@ -365,7 +4954,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:prova-transpetro-2026@radar-ss-rj
-DTSTAMP:20261213T151620Z
+DTSTAMP:20261213T154736Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
 SUMMARY:📝 Prova: Transpetro 2026.4 · Ênfase 33
@@ -379,7 +4968,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:insc-queimados-2026@radar-ss-rj
-DTSTAMP:20261213T151620Z
+DTSTAMP:20261213T154736Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:⏳ Último dia de inscrição: Prefeitura de Queimados
@@ -395,7 +4984,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:prova-queimados-2026@radar-ss-rj
-DTSTAMP:20261213T151620Z
+DTSTAMP:20261213T154736Z
 DTSTART;VALUE=DATE:20261120
 DTEND;VALUE=DATE:20261121
 SUMMARY:📝 Prova: Prefeitura de Queimados

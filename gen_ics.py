@@ -34,32 +34,33 @@ L += ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Radar SS-RJ//PT-BR", "CALSCAL
       "BEGIN:VTIMEZONE", f"TZID:{TZ}", "BEGIN:STANDARD", "DTSTART:19700101T000000",
       "TZOFFSETFROM:-0300", "TZOFFSETTO:-0300", "TZNAME:-03", "END:STANDARD", "END:VTIMEZONE"]
 
-# Rotina de estudos 2027: seg a sex 7h30-8h30, sábado bloco de 2h (dia inteiro, sem horário fixo)
-FASES = [
-    ("2026-12-14", "2027-03-31", "Fundamentos, ética e SUAS"),
-    ("2027-04-01", "2027-06-30", "Políticas sociais"),
-    ("2027-07-01", "2027-09-30", "Questões FGV e Cesgranrio"),
-    ("2027-10-01", "2027-12-31", "Revisão + edital aberto"),
-]
-for i, (ini, fim, tema) in enumerate(FASES):
-    until = d8(fim) + "T235959Z"
-    first = dt.date.fromisoformat(ini)
-    def first_wd(wd):  # 0=seg
-        return first + dt.timedelta(days=(wd - first.weekday()) % 7)
-    s = first_wd(0)
-    ev(f"rotina-ss-{i}", f"📚 SS · {tema}", s.strftime("%Y%m%d") + "T073000", s.strftime("%Y%m%d") + "T083000",
-       rrule=f"FREQ=WEEKLY;BYDAY=MO,TU,WE;UNTIL={until}", desc="20 min de teoria + 40 min de questões.\n" + SITE + "estudos.html",
-       alarm="-PT10M")
-    s = first_wd(3)
-    ev(f"rotina-leg-{i}", "⚖️ Legislação social (SUAS, LOAS, ECA, 8.662)", s.strftime("%Y%m%d") + "T073000", s.strftime("%Y%m%d") + "T083000",
-       rrule=f"FREQ=WEEKLY;BYDAY=TH;UNTIL={until}", desc=SITE + "estudos.html", alarm="-PT10M")
-    s = first_wd(4)
-    ev(f"rotina-pt-{i}", "✍️ Português", s.strftime("%Y%m%d") + "T073000", s.strftime("%Y%m%d") + "T083000",
-       rrule=f"FREQ=WEEKLY;BYDAY=FR;UNTIL={until}", desc=SITE + "estudos.html", alarm="-PT10M")
-    s = first_wd(5)
-    ev(f"rotina-sab-{i}", "🧪 Bloco de 2h: prova antiga + correção", s.strftime("%Y%m%d"), (s + dt.timedelta(days=1)).strftime("%Y%m%d"),
-       allday=True, rrule=f"FREQ=WEEKLY;BYDAY=SA;UNTIL={until}", desc="Sem horário fixo. Cronometre e corrija os erros.\n" + SITE + "estudos.html",
-       alarm="PT9H")
+# Rotina de estudos: plano ideal da fila do curso (data/curso.json), sem faltas, a partir de 14/12/2026.
+# O app usa fila (aula não vista espera); o calendário mostra o plano ideal.
+CUR = json.load(open("data/curso.json"))
+filas = {f: [b for b in CUR["blocos"] if b["fila"] == f] for f in ("ss", "pt", "sab")}
+idx = {"ss": 0, "pt": 0, "sab": 0}
+fast = lambda mi: max(5, round(mi / CUR.get("velocidade", 1.5)))
+dia, fim = dt.date(2026, 12, 14), dt.date(2027, 12, 31)
+while dia <= fim:
+    w = dia.weekday()  # 0=seg
+    f = "ss" if w <= 3 else "pt" if w == 4 else "sab" if w == 5 else None
+    if f:
+        b = filas[f][idx[f]] if idx[f] < len(filas[f]) else None
+        idx[f] += 1
+        if b:
+            a = b["aulas"]
+            tit = a[0]["aula"] + (f" + {len(a)-1}" if len(a) > 1 else "")
+            desc = f"Módulo {a[0]['mod']} · {a[0]['modulo']}\n" + "\n".join(f"• {x['aula']} ({fast(x['min'])} min em 1,5x)" for x in a) + "\nResto da sessão: questões.\n" + SITE + "foco.html"
+        else:
+            tit = {"ss": "Questões de revisão", "pt": "Português: prova antiga", "sab": "Prova antiga cronometrada"}[f]
+            desc = "Banco de Provas do curso.\n" + SITE + "foco.html"
+        emoji = {"ss": "📚", "pt": "✍️", "sab": "🧪"}[f]
+        ds = dia.strftime("%Y%m%d")
+        if f == "sab":
+            ev(f"plano-{ds}", f"{emoji} {tit}", ds, (dia + dt.timedelta(days=1)).strftime("%Y%m%d"), allday=True, desc="Bloco de 2h, sem horário fixo.\n" + desc, alarm="PT9H")
+        else:
+            ev(f"plano-{ds}", f"{emoji} {tit}", ds + "T073000", ds + "T083000", desc=desc, alarm="-PT10M")
+    dia += dt.timedelta(days=1)
 
 # Prazos e alertas dos concursos
 for c in D["concursos"]:

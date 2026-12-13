@@ -1,0 +1,412 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Radar SS-RJ//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Radar SS·RJ
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:PT6H
+X-PUBLISHED-TTL:PT6H
+BEGIN:VTIMEZONE
+TZID:America/Sao_Paulo
+BEGIN:STANDARD
+DTSTART:19700101T000000
+TZOFFSETFROM:-0300
+TZOFFSETTO:-0300
+TZNAME:-03
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:rotina-ss-0@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;TZID=America/Sao_Paulo:20261214T073000
+DTEND;TZID=America/Sao_Paulo:20261214T083000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE;UNTIL=20270331T235959Z
+SUMMARY:📚 SS · Fundamentos\, ética e SUAS
+DESCRIPTION:20 min de teoria + 40 min de questões.\nhttps://littlepequeno.
+ github.io/radar-ss-rj/estudos.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 SS · Fundamentos\, ética e SUAS
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rotina-leg-0@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;TZID=America/Sao_Paulo:20261217T073000
+DTEND;TZID=America/Sao_Paulo:20261217T083000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270331T235959Z
+SUMMARY:⚖️ Legislação social (SUAS\, LOAS\, ECA\, 8.662)
+DESCRIPTION:https://littlepequeno.github.io/radar-ss-rj/estudos.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚖️ Legislação social (SUAS\, LOAS\, ECA\, 8.662)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rotina-pt-0@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;TZID=America/Sao_Paulo:20261218T073000
+DTEND;TZID=America/Sao_Paulo:20261218T083000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270331T235959Z
+SUMMARY:✍️ Português
+DESCRIPTION:https://littlepequeno.github.io/radar-ss-rj/estudos.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rotina-sab-0@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;VALUE=DATE:20261219
+DTEND;VALUE=DATE:20261220
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270331T235959Z
+SUMMARY:🧪 Bloco de 2h: prova antiga + correção
+DESCRIPTION:Sem horário fixo. Cronometre e corrija os erros.\nhttps://litt
+ lepequeno.github.io/radar-ss-rj/estudos.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Bloco de 2h: prova antiga + correção
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rotina-ss-1@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;TZID=America/Sao_Paulo:20270405T073000
+DTEND;TZID=America/Sao_Paulo:20270405T083000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE;UNTIL=20270630T235959Z
+SUMMARY:📚 SS · Políticas sociais
+DESCRIPTION:20 min de teoria + 40 min de questões.\nhttps://littlepequeno.
+ github.io/radar-ss-rj/estudos.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 SS · Políticas sociais
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rotina-leg-1@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;TZID=America/Sao_Paulo:20270401T073000
+DTEND;TZID=America/Sao_Paulo:20270401T083000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270630T235959Z
+SUMMARY:⚖️ Legislação social (SUAS\, LOAS\, ECA\, 8.662)
+DESCRIPTION:https://littlepequeno.github.io/radar-ss-rj/estudos.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚖️ Legislação social (SUAS\, LOAS\, ECA\, 8.662)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rotina-pt-1@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;TZID=America/Sao_Paulo:20270402T073000
+DTEND;TZID=America/Sao_Paulo:20270402T083000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270630T235959Z
+SUMMARY:✍️ Português
+DESCRIPTION:https://littlepequeno.github.io/radar-ss-rj/estudos.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rotina-sab-1@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270404
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270630T235959Z
+SUMMARY:🧪 Bloco de 2h: prova antiga + correção
+DESCRIPTION:Sem horário fixo. Cronometre e corrija os erros.\nhttps://litt
+ lepequeno.github.io/radar-ss-rj/estudos.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Bloco de 2h: prova antiga + correção
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rotina-ss-2@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;TZID=America/Sao_Paulo:20270705T073000
+DTEND;TZID=America/Sao_Paulo:20270705T083000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE;UNTIL=20270930T235959Z
+SUMMARY:📚 SS · Questões FGV e Cesgranrio
+DESCRIPTION:20 min de teoria + 40 min de questões.\nhttps://littlepequeno.
+ github.io/radar-ss-rj/estudos.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 SS · Questões FGV e Cesgranrio
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rotina-leg-2@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;TZID=America/Sao_Paulo:20270701T073000
+DTEND;TZID=America/Sao_Paulo:20270701T083000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20270930T235959Z
+SUMMARY:⚖️ Legislação social (SUAS\, LOAS\, ECA\, 8.662)
+DESCRIPTION:https://littlepequeno.github.io/radar-ss-rj/estudos.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚖️ Legislação social (SUAS\, LOAS\, ECA\, 8.662)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rotina-pt-2@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;TZID=America/Sao_Paulo:20270702T073000
+DTEND;TZID=America/Sao_Paulo:20270702T083000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20270930T235959Z
+SUMMARY:✍️ Português
+DESCRIPTION:https://littlepequeno.github.io/radar-ss-rj/estudos.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rotina-sab-2@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20270930T235959Z
+SUMMARY:🧪 Bloco de 2h: prova antiga + correção
+DESCRIPTION:Sem horário fixo. Cronometre e corrija os erros.\nhttps://litt
+ lepequeno.github.io/radar-ss-rj/estudos.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Bloco de 2h: prova antiga + correção
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rotina-ss-3@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;TZID=America/Sao_Paulo:20271004T073000
+DTEND;TZID=America/Sao_Paulo:20271004T083000
+RRULE:FREQ=WEEKLY;BYDAY=MO,TU,WE;UNTIL=20271231T235959Z
+SUMMARY:📚 SS · Revisão + edital aberto
+DESCRIPTION:20 min de teoria + 40 min de questões.\nhttps://littlepequeno.
+ github.io/radar-ss-rj/estudos.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📚 SS · Revisão + edital aberto
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rotina-leg-3@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;TZID=America/Sao_Paulo:20271007T073000
+DTEND;TZID=America/Sao_Paulo:20271007T083000
+RRULE:FREQ=WEEKLY;BYDAY=TH;UNTIL=20271231T235959Z
+SUMMARY:⚖️ Legislação social (SUAS\, LOAS\, ECA\, 8.662)
+DESCRIPTION:https://littlepequeno.github.io/radar-ss-rj/estudos.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⚖️ Legislação social (SUAS\, LOAS\, ECA\, 8.662)
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rotina-pt-3@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;TZID=America/Sao_Paulo:20271001T073000
+DTEND;TZID=America/Sao_Paulo:20271001T083000
+RRULE:FREQ=WEEKLY;BYDAY=FR;UNTIL=20271231T235959Z
+SUMMARY:✍️ Português
+DESCRIPTION:https://littlepequeno.github.io/radar-ss-rj/estudos.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:✍️ Português
+TRIGGER:-PT10M
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:rotina-sab-3@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;VALUE=DATE:20271002
+DTEND;VALUE=DATE:20271003
+RRULE:FREQ=WEEKLY;BYDAY=SA;UNTIL=20271231T235959Z
+SUMMARY:🧪 Bloco de 2h: prova antiga + correção
+DESCRIPTION:Sem horário fixo. Cronometre e corrija os erros.\nhttps://litt
+ lepequeno.github.io/radar-ss-rj/estudos.html
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:🧪 Bloco de 2h: prova antiga + correção
+TRIGGER:PT9H
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:insc-ses-rj-2026@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:⏳ Último dia de inscrição: SES RJ · Administração Central
+DESCRIPTION:https://concursos.ibdoprojetos.org.br/informacoes/103/
+URL:https://concursos.ibdoprojetos.org.br/informacoes/103/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Último dia de inscrição: SES RJ · Administração Centr
+ al
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prova-ses-rj-2026@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:📝 Prova: SES RJ · Administração Central
+DESCRIPTION:https://concursos.ibdoprojetos.org.br/informacoes/103/
+URL:https://concursos.ibdoprojetos.org.br/informacoes/103/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📝 Prova: SES RJ · Administração Central
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:insc-iaserj-2026@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;VALUE=DATE:20260915
+DTEND;VALUE=DATE:20260916
+SUMMARY:⏳ Último dia de inscrição: IASERJ · Hospital Central
+DESCRIPTION:https://concursos.ibdoprojetos.org.br/informacoes/103/
+URL:https://concursos.ibdoprojetos.org.br/informacoes/103/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Último dia de inscrição: IASERJ · Hospital Central
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prova-iaserj-2026@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;VALUE=DATE:20261101
+DTEND;VALUE=DATE:20261102
+SUMMARY:📝 Prova: IASERJ · Hospital Central
+DESCRIPTION:https://concursos.ibdoprojetos.org.br/informacoes/103/
+URL:https://concursos.ibdoprojetos.org.br/informacoes/103/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📝 Prova: IASERJ · Hospital Central
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:insc-tjrj-2025@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;VALUE=DATE:20251128
+DTEND;VALUE=DATE:20251129
+SUMMARY:⏳ Último dia de inscrição: TJRJ · Analista Assistente Social
+DESCRIPTION:https://conhecimento.fgv.br/concursos/tjrjservidores25/01
+URL:https://conhecimento.fgv.br/concursos/tjrjservidores25/01
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Último dia de inscrição: TJRJ · Analista Assistente Soc
+ ial
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prova-tjrj-2025@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+SUMMARY:📝 Prova: TJRJ · Analista Assistente Social
+DESCRIPTION:https://conhecimento.fgv.br/concursos/tjrjservidores25/01
+URL:https://conhecimento.fgv.br/concursos/tjrjservidores25/01
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📝 Prova: TJRJ · Analista Assistente Social
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:insc-unirio-2025@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;VALUE=DATE:20251210
+DTEND;VALUE=DATE:20251211
+SUMMARY:⏳ Último dia de inscrição: UNIRIO · Técnico-administrativo
+DESCRIPTION:https://ssparaconcursos.com.br/sspc_editais/11183/
+URL:https://ssparaconcursos.com.br/sspc_editais/11183/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Último dia de inscrição: UNIRIO · Técnico-administrati
+ vo
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prova-unirio-2025@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;VALUE=DATE:20260201
+DTEND;VALUE=DATE:20260202
+SUMMARY:📝 Prova: UNIRIO · Técnico-administrativo
+DESCRIPTION:https://ssparaconcursos.com.br/sspc_editais/11183/
+URL:https://ssparaconcursos.com.br/sspc_editais/11183/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📝 Prova: UNIRIO · Técnico-administrativo
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prova-transpetro-2026@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;VALUE=DATE:20261206
+DTEND;VALUE=DATE:20261207
+SUMMARY:📝 Prova: Transpetro 2026.4 · Ênfase 33
+DESCRIPTION:https://www.cesgranrio.org.br/
+URL:https://www.cesgranrio.org.br/
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📝 Prova: Transpetro 2026.4 · Ênfase 33
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:insc-queimados-2026@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:⏳ Último dia de inscrição: Prefeitura de Queimados
+DESCRIPTION:https://noticias.meupreparatorio.com.br/concursos/concurso-pref
+ eitura-de-queimados-rj-edital-463-vagas-inscricoes-ate-3-11
+URL:https://noticias.meupreparatorio.com.br/concursos/concurso-prefeitura-d
+ e-queimados-rj-edital-463-vagas-inscricoes-ate-3-11
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:⏳ Último dia de inscrição: Prefeitura de Queimados
+TRIGGER:-P3D
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:prova-queimados-2026@radar-ss-rj
+DTSTAMP:20261213T145745Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+SUMMARY:📝 Prova: Prefeitura de Queimados
+DESCRIPTION:https://noticias.meupreparatorio.com.br/concursos/concurso-pref
+ eitura-de-queimados-rj-edital-463-vagas-inscricoes-ate-3-11
+URL:https://noticias.meupreparatorio.com.br/concursos/concurso-prefeitura-d
+ e-queimados-rj-edital-463-vagas-inscricoes-ate-3-11
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:📝 Prova: Prefeitura de Queimados
+TRIGGER:-P7D
+END:VALARM
+END:VEVENT
+END:VCALENDAR

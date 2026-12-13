@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Estudos · Radar SS·RJ</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Radar SS">
+<meta name="theme-color" content="#0f2a2b">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0f12;--panel:#0f171a;--card:#111c1f;--line:#1d2a2e;--t1:#e6f4f1;--t2:#99c9c3;--t3:#6b958f;--a1:#5eead4;--a2:#2dd4bf;--a3:#14b8a6;--a4:#0f766e;--a5:#134e4a;--a6:#0d2a29}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--t1);font:15px/1.5 Inter,system-ui,sans-serif}
+a{color:var(--a1)}
+.wrap{max-width:1120px;margin:0 auto;padding:0 18px}
+header{border-bottom:1px solid var(--line);background:linear-gradient(180deg,#0f2a2b 0%,var(--bg) 100%);padding-top:env(safe-area-inset-top)}
+.nav{display:flex;gap:6px;padding:14px 0 0}
+.nav a{font:600 13px Inter;text-decoration:none;color:var(--t2);border:1px solid var(--line);border-radius:99px;padding:6px 14px}
+.nav a.on{background:var(--a1);color:#042f2e;border-color:var(--a1)}
+.top{padding:22px 0 22px;display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between}
+.eyebrow{font:700 12px Inter;letter-spacing:.2em;color:var(--a1);text-transform:uppercase}
+h1{font:700 40px/1.05 "Space Grotesk",sans-serif;margin:8px 0 4px;letter-spacing:-.02em}
+.sub{color:var(--t2);margin:0}
+.btn{display:inline-block;font:700 13px Inter;text-decoration:none;border-radius:10px;padding:10px 14px;background:var(--a1);color:#042f2e;border:0;cursor:pointer}
+.btn.ghost{background:transparent;color:var(--a1);border:1px solid var(--a4)}
+section{margin:22px 0}
+h2{font:700 20px "Space Grotesk";margin:0 0 12px;display:flex;align-items:center;gap:10px}
+h2 small{font:500 12px Inter;color:var(--t3)}
+.panel{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:16px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+/* alvos */
+.alvos{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:10px}
+.alvo{background:var(--card);border:2px solid var(--a1);border-radius:12px;padding:14px}
+.alvo b{display:block;font:700 16px/1.2 "Space Grotesk"}
+.alvo .m{color:var(--t3);font-size:12px;margin:2px 0 8px}
+.alvo .c{font:700 26px "Space Grotesk";color:var(--a1);line-height:1}
+.alvo .c small{font:500 12px Inter;color:var(--t2)}
+.pill{display:inline-block;font:700 11px Inter;letter-spacing:.08em;text-transform:uppercase;border-radius:99px;padding:3px 10px;background:var(--a6);color:var(--a1);border:1px solid var(--a4);margin-bottom:8px}
+/* checklist */
+.week{display:flex;justify-content:space-between;align-items:center;margin-bottom:10px}
+.week button{background:transparent;border:1px solid var(--line);color:var(--t2);border-radius:8px;padding:6px 10px;font:600 13px Inter;cursor:pointer}
+.week span{font:600 14px Inter}
+.days{display:flex;flex-direction:column;gap:8px}
+.day{display:flex;gap:12px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;user-select:none}
+.day.today{border-color:var(--a3)}
+.day .box{width:26px;height:26px;border-radius:8px;border:2px solid var(--a4);flex:none;display:grid;place-items:center;font-weight:700;color:#042f2e}
+.day.done .box{background:var(--a1);border-color:var(--a1)}
+.day.done .tx b{text-decoration:line-through;color:var(--t3)}
+.day .tx b{display:block;font-weight:600}
+.day .tx small{color:var(--t3);font-size:12px}
+.day .wd{margin-left:auto;font:700 12px Inter;color:var(--t3);text-transform:uppercase;letter-spacing:.06em}
+.prog{height:8px;background:var(--a6);border-radius:99px;overflow:hidden;margin-top:12px}
+.prog i{display:block;height:100%;background:var(--a1);border-radius:99px;transition:width .3s}
+.progtx{font-size:12px;color:var(--t2);margin-top:6px}
+/* cronograma */
+.fases{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.fase{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;position:relative}
+.fase.now{border:2px solid var(--a1)}
+.fase.past{opacity:.55}
+.fase .q{font:700 11px Inter;letter-spacing:.1em;color:var(--a1);text-transform:uppercase}
+.fase b{display:block;font:700 17px/1.2 "Space Grotesk";margin:4px 0 8px}
+.fase ul{margin:0;padding-left:16px;font-size:13px;color:var(--t2)}
+.fase .tag{position:absolute;top:-10px;right:10px;background:var(--a1);color:#042f2e;font:700 10px Inter;letter-spacing:.08em;border-radius:99px;padding:2px 8px}
+/* placar */
+form.add{display:grid;grid-template-columns:1.6fr .6fr .6fr .9fr auto;gap:8px;align-items:end}
+label{font-size:11px;color:var(--t3);letter-spacing:.06em;text-transform:uppercase;display:block;margin-bottom:4px}
+input,select{width:100%;background:var(--bg);color:var(--t1);border:1px solid var(--line);border-radius:9px;padding:9px 10px;font:500 15px Inter;color-scheme:dark}
+.bars{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.bar .h{display:flex;justify-content:space-between;font-size:13px;margin-bottom:4px}
+.bar .h b{font-weight:600}
+.bar .h span{color:var(--t2)}
+.bar .t{height:10px;background:var(--a6);border-radius:99px;overflow:hidden}
+.bar .t i{display:block;height:100%;background:linear-gradient(90deg,var(--a4),var(--a1));border-radius:99px}
+.hist{margin-top:14px;font-size:13px}
+.hist div{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--line);align-items:center}
+.hist time{color:var(--t3);width:46px;flex:none}
+.hist .p{margin-left:auto;font-weight:700;color:var(--a1)}
+.hist button{background:none;border:0;color:var(--t3);cursor:pointer;font-size:16px}
+.empty{color:var(--t3);font-size:13px;padding:10px 0}
+.tools{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.note{font-size:12px;color:var(--t3);margin-top:8px}
+.cal{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.cal p{margin:0;color:var(--t2);font-size:13px;flex:1;min-width:220px}
+footer{color:var(--t3);font-size:12px;border-top:1px solid var(--line);padding:20px 0 calc(40px + env(safe-area-inset-bottom))}
+@media (max-width:860px){.grid2{grid-template-columns:1fr}.fases{grid-template-columns:1fr 1fr}form.add{grid-template-columns:1fr 1fr}h1{font-size:32px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <nav class="nav"><a href="index.html">Radar</a><a href="estudos.html" class="on">Estudos</a></nav>
+    <div class="top">
+      <div>
+        <div class="eyebrow">Plano 2027 · Serviço Social</div>
+        <h1>Estudos</h1>
+        <p class="sub">1h por dia, 7h30 às 8h30. Sábado: bloco de 2h.</p>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="wrap">
+  <section>
+    <h2>★ Meus alvos <small>marque no Radar com o botão ☆ Quero</small></h2>
+    <div class="alvos" id="alvos"></div>
+  </section>
+
+  <section class="panel cal">
+    <p><b style="color:var(--t1)">Calendário no iPhone.</b> Assine uma vez e a rotina, os prazos e os alertas de edital aparecem sozinhos no app Calendário, atualizados toda semana.</p>
+    <a class="btn" href="webcal://littlepequeno.github.io/radar-ss-rj/agenda.ics">Assinar calendário</a>
+  </section>
+
+  <div class="grid2">
+    <section class="panel">
+      <h2>Checklist da semana</h2>
+      <div class="week"><button id="wprev">‹</button><span id="wlabel"></span><button id="wnext">›</button></div>
+      <div class="days" id="days"></div>
+      <div class="prog"><i id="wbar"></i></div>
+      <div class="progtx" id="wtx"></div>
+    </section>
+
+    <section class="panel">
+      <h2>Placar de questões</h2>
+      <form class="add" id="fadd">
+        <div><label>Matéria</label><select id="fm"></select></div>
+        <div><label>Acertos</label><input id="fa" type="number" min="0" inputmode="numeric" required></div>
+        <div><label>Total</label><input id="ft" type="number" min="1" inputmode="numeric" required></div>
+        <div><label>Data</label><input id="fd" type="date" required></div>
+        <button class="btn" type="submit">+</button>
+      </form>
+      <div class="bars" id="bars"></div>
+      <div class="hist" id="hist"></div>
+      <div class="tools">
+        <button class="btn ghost" id="exp">Exportar backup</button>
+        <label class="btn ghost" style="margin:0;text-transform:none;letter-spacing:0;font:700 13px Inter">Importar<input type="file" id="imp" accept="application/json" hidden></label>
+      </div>
+      <div class="note">Checklist e placar ficam salvos neste aparelho. Use o backup pra passar pra outro.</div>
+    </section>
+  </div>
+
+  <section>
+    <h2>Cronograma do ano</h2>
+    <div class="fases" id="fases"></div>
+  </section>
+
+  <footer>Radar SS·RJ · Estudos</footer>
+</div>
+
+<script>
+const $ = s => document.querySelector(s);
+const store = {
+  get(k, d){ try{ const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; }catch(e){ return d; } },
+  set(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+};
+const esc = s => String(s ?? "").replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const pad = n => String(n).padStart(2,"0");
+const iso = d => `${d.getFullYear()}-${pad(d.getMonth()+1)}-${pad(d.getDate())}`;
+const br = s => s ? s.split("-").reverse().join("/") : "—";
+const hoje = () => { const d = new Date(); d.setHours(0,0,0,0); return d; };
+
+const FASES = [
+  {ini:"2026-12-14", fim:"2027-03-31", q:"Dez a mar", t:"Fundamentos, ética e SUAS",
+   it:["Fundamentos histórico-metodológicos","Código de Ética (1993) e Lei 8.662","Instrumentalidade e instrumentais","PNAS, NOB-SUAS e Tipificação"]},
+  {ini:"2027-04-01", fim:"2027-06-30", q:"Abr a jun", t:"Políticas sociais",
+   it:["Assistência: LOAS, BPC, CadÚnico","Saúde: SUS e reforma sanitária","Criança e adolescente: ECA, SINASE","Idoso, PcD e previdência"]},
+  {ini:"2027-07-01", fim:"2027-09-30", q:"Jul a set", t:"Questões FGV e Cesgranrio",
+   it:["Provas FGV (SMAS, Niterói 2018)","Provas Cesgranrio (Transpetro)","1 simulado completo por semana","Caderno de erros"]},
+  {ini:"2027-10-01", fim:"2027-12-31", q:"Out a dez", t:"Revisão + edital aberto",
+   it:["Revisar o caderno de erros","Conteúdo do edital que estiver aberto","Provas da banca do edital","Português afiado"]}
+];
+const faseDe = d => FASES.find(f => iso(d) >= f.ini && iso(d) <= f.fim) || FASES[0];
+const ROT = [
+  null,
+  d => ({t:`SS · ${faseDe(d).t}`, s:"20 min teoria + 40 min questões"}),
+  d => ({t:`SS · ${faseDe(d).t}`, s:"20 min teoria + 40 min questões"}),
+  d => ({t:`SS · ${faseDe(d).t}`, s:"20 min teoria + 40 min questões"}),
+  d => ({t:"Legislação social", s:"SUAS, LOAS, ECA, 8.662"}),
+  d => ({t:"Português", s:"Questões da banca"}),
+  d => ({t:"Bloco de 2h", s:"Prova antiga cronometrada + correção"})
+];
+const WD = ["dom","seg","ter","qua","qui","sex","sáb"];
+
+/* ---------- alvos (JSON + marcações locais) ---------- */
+const ST = {previsto:"Previsto",autorizado:"No forno",aberto:"Inscrições abertas",andamento:"Em andamento",encerrado:"Encerrado"};
+function renderAlvos(data){
+  const loc = store.get("radar-quero", {});
+  const H = iso(hoje());
+  const list = data.concursos.filter(c => (c.id in loc ? loc[c.id] : !!c.quero));
+  $("#alvos").innerHTML = list.length ? list.map(c => {
+    const evs = c.eventos.filter(e => e.data <= H).sort((a,b) => a.data.localeCompare(b.data));
+    const last = evs[evs.length-1]; let st = last ? last.status : "previsto";
+    if(st === "aberto" && c.inscricoes_ate && H > c.inscricoes_ate) st = "andamento";
+    let big = "Sem data", small = "aguardando edital";
+    const dd = s => Math.round((new Date(s) - hoje())/864e5);
+    if(st === "aberto" && c.inscricoes_ate){ big = dd(c.inscricoes_ate) + "d"; small = "pra fim das inscrições"; }
+    else if(c.prova && c.prova >= H){ big = dd(c.prova) + "d"; small = "pra prova"; }
+    return `<div class="alvo"><span class="pill">${ST[st]||st}</span><b>${esc(c.nome)}</b>
+      <div class="m">${esc(c.banca || "Banca a definir")}${last ? " · " + br(last.data) : ""}</div>
+      <div class="c">${big} <small>${small}</small></div></div>`;
+  }).join("") : `<div class="empty">Nenhum alvo marcado. Marque no Radar com ☆ Quero.</div>`;
+}
+
+/* ---------- checklist ---------- */
+let wOff = 0;
+function segunda(off){ const d = hoje(); const wd = (d.getDay()+6)%7; d.setDate(d.getDate()-wd+off*7); return d; }
+function renderWeek(){
+  const seg = segunda(wOff), chk = store.get("radar-chk", {});
+  const sab = new Date(seg); sab.setDate(seg.getDate()+5);
+  $("#wlabel").textContent = wOff === 0 ? `Esta semana · ${pad(seg.getDate())}/${pad(seg.getMonth()+1)} a ${pad(sab.getDate())}/${pad(sab.getMonth()+1)}` : `${pad(seg.getDate())}/${pad(seg.getMonth()+1)} a ${pad(sab.getDate())}/${pad(sab.getMonth()+1)}`;
+  let html = "", done = 0;
+  for(let i=0;i<6;i++){
+    const d = new Date(seg); d.setDate(seg.getDate()+i);
+    const r = ROT[d.getDay()](d), k = iso(d), ok = !!chk[k];
+    if(ok) done++;
+    html += `<div class="day${ok?" done":""}${k===iso(hoje())?" today":""}" data-k="${k}"><div class="box">${ok?"✓":""}</div>
+      <div class="tx"><b>${esc(r.t)}</b><small>${esc(r.s)}</small></div><div class="wd">${WD[d.getDay()]} ${pad(d.getDate())}</div></div>`;
+  }
+  $("#days").innerHTML = html;
+  $("#wbar").style.width = (done/6*100) + "%";
+  $("#wtx").textContent = `${done} de 6 dias feitos`;
+}
+$("#days").addEventListener("click", e => {
+  const el = e.target.closest(".day"); if(!el) return;
+  const chk = store.get("radar-chk", {}); const k = el.dataset.k;
+  if(chk[k]) delete chk[k]; else chk[k] = 1;
+  store.set("radar-chk", chk); renderWeek();
+});
+$("#wprev").onclick = () => { wOff--; renderWeek(); };
+$("#wnext").onclick = () => { wOff++; renderWeek(); };
+
+/* ---------- cronograma ---------- */
+function renderFases(){
+  const H = iso(hoje());
+  $("#fases").innerHTML = FASES.map(f => {
+    const cls = H >= f.ini && H <= f.fim ? "now" : (H > f.fim ? "past" : "");
+    return `<div class="fase ${cls}">${cls==="now"?'<span class="tag">AGORA</span>':""}<div class="q">${f.q}</div><b>${f.t}</b><ul>${f.it.map(x=>`<li>${x}</li>`).join("")}</ul></div>`;
+  }).join("");
+}
+
+/* ---------- placar ---------- */
+const MATS = ["Fundamentos e ética","Legislação social","Políticas sociais","Português","Prova completa"];
+$("#fm").innerHTML = MATS.map(m => `<option>${m}</option>`).join("");
+$("#fd").value = iso(hoje());
+function renderPlacar(){
+  const P = store.get("radar-placar", []);
+  const agg = {};
+  P.forEach(p => { (agg[p.m] ||= {a:0,t:0}); agg[p.m].a += p.a; agg[p.m].t += p.t; });
+  $("#bars").innerHTML = Object.keys(agg).length ? MATS.filter(m => agg[m]).map(m => {
+    const pc = Math.round(agg[m].a/agg[m].t*100);
+    return `<div class="bar"><div class="h"><b>${m}</b><span>${agg[m].a}/${agg[m].t} · ${pc}%</span></div><div class="t"><i style="width:${pc}%"></i></div></div>`;
+  }).join("") : `<div class="empty">Registre as questões que fizer. O placar mostra seu % por matéria.</div>`;
+  $("#hist").innerHTML = P.slice().sort((a,b)=>b.d.localeCompare(a.d)).slice(0,8).map(p =>
+    `<div><time>${br(p.d).slice(0,5)}</time><span>${esc(p.m)}</span><span class="p">${p.a}/${p.t}</span><button data-id="${p.id}" title="Apagar">×</button></div>`).join("");
+}
+$("#fadd").onsubmit = e => {
+  e.preventDefault();
+  const a = +$("#fa").value, t = +$("#ft").value;
+  if(!(t > 0) || a < 0 || a > t){ $("#fa").focus(); return; }
+  const P = store.get("radar-placar", []);
+  P.push({id: Date.now(), m: $("#fm").value, a, t, d: $("#fd").value});
+  store.set("radar-placar", P); $("#fa").value = ""; $("#ft").value = ""; renderPlacar();
+};
+$("#hist").addEventListener("click", e => {
+  const b = e.target.closest("button[data-id]"); if(!b) return;
+  store.set("radar-placar", store.get("radar-placar", []).filter(p => String(p.id) !== b.dataset.id)); renderPlacar();
+});
+$("#exp").onclick = () => {
+  const blob = new Blob([JSON.stringify({chk:store.get("radar-chk",{}),placar:store.get("radar-placar",[]),quero:store.get("radar-quero",{})},null,2)],{type:"application/json"});
+  const a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = `radar-backup-${iso(hoje())}.json`; a.click();
+};
+$("#imp").onchange = e => {
+  const f = e.target.files[0]; if(!f) return;
+  f.text().then(t => { try{ const j = JSON.parse(t); if(j.chk) store.set("radar-chk", j.chk); if(j.placar) store.set("radar-placar", j.placar); if(j.quero) store.set("radar-quero", j.quero); renderAll(); }catch(err){} });
+};
+
+let DATA = {concursos:[]};
+function renderAll(){ renderAlvos(DATA); renderWeek(); renderFases(); renderPlacar(); }
+renderAll();
+fetch("data/concursos.json", {cache:"no-store"}).then(r => r.json()).then(j => { DATA = j; renderAlvos(DATA); });
+</script>
+</body>
+</html>

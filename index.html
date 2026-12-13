@@ -2,7 +2,14 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Radar SS">
+<meta name="theme-color" content="#0f2a2b">
 <title>Radar SS·RJ · Concursos de Serviço Social</title>
 <meta name="description" content="Concursos de Assistente Social no Rio e região metropolitana, atualizado toda semana.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -110,6 +117,19 @@ footer{color:var(--t3);font-size:12px;border-top:1px solid var(--line);padding:2
 .card.planob{border-left-style:dashed}
 @media (max-width:860px){.plan .in{grid-template-columns:1fr}}
 
+header{padding-top:env(safe-area-inset-top)}
+.nav{display:flex;gap:6px;padding:14px 0 0}
+.nav a{font:600 13px Inter;text-decoration:none;color:var(--t2);border:1px solid var(--line);border-radius:99px;padding:6px 14px}
+.nav a.on{background:var(--a1);color:#042f2e;border-color:var(--a1)}
+.qbtn{margin-left:auto;border-color:var(--line);color:var(--t2)}
+.qbtn.on{background:#fff;color:#042f2e;border-color:#fff}
+.rec{display:flex;gap:8px;align-items:flex-start;font-size:12px;color:var(--t1);background:var(--a6);border:1px solid var(--a4);border-radius:9px;padding:8px 10px}
+.rec b{flex:none;color:var(--a1);font:700 11px Inter;letter-spacing:.06em;text-transform:uppercase}
+.toast{position:fixed;left:50%;bottom:calc(18px + env(safe-area-inset-bottom));transform:translateX(-50%);max-width:min(560px,92vw);background:#fff;color:#042f2e;border-radius:12px;padding:12px 14px;font-size:13px;box-shadow:0 10px 30px rgba(0,0,0,.4);display:none;z-index:9}
+.toast.on{display:block}
+.toast a{color:#0f766e;font-weight:700}
+.toast button{float:right;background:none;border:0;font-size:18px;line-height:1;cursor:pointer;color:#042f2e;padding:0 0 0 10px}
+
 @media (max-width:860px){
   main{grid-template-columns:1fr}
   aside{position:static}
@@ -121,6 +141,7 @@ footer{color:var(--t3);font-size:12px;border-top:1px solid var(--line);padding:2
 </head>
 <body>
 <header>
+  <div class="wrap"><nav class="nav"><a href="index.html" class="on">Radar</a><a href="estudos.html">Estudos</a></nav></div>
   <div class="wrap top">
     <div>
       <div class="eyebrow">Serviço Social · Rio + região metropolitana</div>
@@ -189,6 +210,7 @@ footer{color:var(--t3);font-size:12px;border-top:1px solid var(--line);padding:2
     </aside>
   </main>
 
+  <div class="toast" id="toast"></div>
   <footer>Dados reunidos de sites de concursos e órgãos oficiais. Sempre confira o edital antes de se inscrever.</footer>
 </div>
 
@@ -207,6 +229,8 @@ const SIM = {
   referencia:{d:"★",l:"referência"}
 };
 const FV = {sim:"Faz",talvez:"Talvez",nao:"Não faz",avaliar:"Avaliar"};
+const store = {get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d;}catch(e){return d;}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}};
+const effQ = c => { const l = store.get("radar-quero", {}); return c.id in l ? l[c.id] : !!c.quero; };
 let DATA = null, filtro = "todos", esfera = "";
 const $ = s => document.querySelector(s);
 const iso = d => d.toISOString().slice(0,10);
@@ -234,16 +258,16 @@ function render(){
   $("#nE").textContent = cnt("andamento");
   $("#nT").textContent = vis.length;
 
-  let list = vis.filter(x => (filtro==="todos" || (filtro==="quero" && x.c.quero) || (filtro==="ss" && (x.c.trilha||"ss")==="ss") || (filtro==="planob" && x.c.trilha==="planob") || x.s.st===filtro || (filtro==="autorizado" && x.s.st==="previsto")) && (!esfera || x.c.esfera===esfera));
-  list.sort((a,b)=> (b.c.quero?1:0)-(a.c.quero?1:0) || (a.c.trilha==="planob")-(b.c.trilha==="planob") || ST[a.s.st].o - ST[b.s.st].o || b.s.last.data.localeCompare(a.s.last.data));
+  let list = vis.filter(x => (filtro==="todos" || (filtro==="quero" && effQ(x.c)) || (filtro==="ss" && (x.c.trilha||"ss")==="ss") || (filtro==="planob" && x.c.trilha==="planob") || x.s.st===filtro || (filtro==="autorizado" && x.s.st==="previsto")) && (!esfera || x.c.esfera===esfera));
+  list.sort((a,b)=> (effQ(b.c)?1:0)-(effQ(a.c)?1:0) || (a.c.trilha==="planob")-(b.c.trilha==="planob") || ST[a.s.st].o - ST[b.s.st].o || b.s.last.data.localeCompare(a.s.last.data));
 
   $("#grid").innerHTML = list.length ? list.map(({c,s})=>{
     const st = ST[s.st], sim = SIM[c.similaridade]||SIM.parecido;
     let cd = "";
     if(s.st==="aberto" && c.inscricoes_ate){ const n=dias(D,c.inscricoes_ate); cd = `<div class="cd">faltam ${n} dia${n===1?"":"s"}</div>`; }
     else if(c.prova && c.prova>=D){ const n=dias(D,c.prova); cd = `<div class="cd">prova em ${n} dia${n===1?"":"s"}</div>`; }
-    return `<article class="card ${s.st}${c.quero?" quero":""}${c.trilha==="planob"?" planob":""}">
-      <div><span class="pill ${st.c}">${st.l}</span>${c.quero?'<span class="want">★ Eu quero</span>':""}${c.trilha==="planob"?'<span class="tb">Plano B</span>':""}
+    return `<article class="card ${s.st}${effQ(c)?" quero":""}${c.trilha==="planob"?" planob":""}">
+      <div><span class="pill ${st.c}">${st.l}</span>${effQ(c)?'<span class="want">★ Eu quero</span>':""}${c.trilha==="planob"?'<span class="tb">Plano B</span>':""}
       <h3>${esc(c.nome)}</h3>
       <div class="meta">${esc(c.banca||"Banca a definir")} · ${esc(c.esfera)} · ${esc(c.municipio)}</div></div>
       <div class="kv">
@@ -255,9 +279,9 @@ function render(){
         <div><span>Prova</span><b>${br(c.prova)}</b>${s.st!=="aberto"?cd:""}</div>
       </div>
       ${c.trilha==="planob" && c.filtro ? `<div class="fv"><b class="v-${c.filtro.veredito}">${FV[c.filtro.veredito]}</b><span>${esc(c.filtro.nota)}</span></div>` : `<div class="sim"><span class="dots">${sim.d}</span> ${sim.l} com a Transpetro</div>`}
-      <div class="last"><small>${br(s.last.data)}</small>${esc(s.last.texto)}</div>
+      ${c.recomendado?`<div class="rec"><b>Sugestão do Radar</b><span>${esc(c.recomendado)}</span></div>`:""}<div class="last"><small>${br(s.last.data)}</small>${esc(s.last.texto)}</div>
       <div class="hist" id="h-${c.id}">${s.evs.slice().reverse().map(e=>`<div class="ev"><time>${br(e.data)}</time>${esc(e.texto)}</div>`).join("")}</div>
-      <div class="acts"><a href="${esc(c.link)}" target="_blank" rel="noopener">Edital / fonte</a><button onclick="document.getElementById('h-${c.id}').classList.toggle('on')">Histórico (${s.evs.length})</button></div>
+      <div class="acts"><a href="${esc(c.link)}" target="_blank" rel="noopener">Edital / fonte</a><button onclick="document.getElementById('h-${c.id}').classList.toggle('on')">Histórico (${s.evs.length})</button><button class="qbtn${effQ(c)?" on":""}" data-q="${c.id}">${effQ(c)?"★ Quero":"☆ Quero"}</button></div>
     </article>`;
   }).join("") : `<div class="empty">Nada nesse filtro em ${br(D)}.</div>`;
 
@@ -277,6 +301,16 @@ fetch("data/concursos.json",{cache:"no-store"}).then(r=>r.json()).then(j=>{
   render();
 });
 $("#d").addEventListener("change", render);
+$("#grid").addEventListener("click", e => {
+  const b = e.target.closest(".qbtn"); if(!b) return;
+  const id = b.dataset.q, c = DATA.concursos.find(x => x.id === id), l = store.get("radar-quero", {});
+  const novo = !effQ(c); l[id] = novo; store.set("radar-quero", l); render();
+  const t = encodeURIComponent((novo ? "quero: " : "nao-quero: ") + id);
+  const body = encodeURIComponent((novo ? "Marcar" : "Desmarcar") + " como Eu quero: " + c.nome + "\n\nEnviado pelo botão do Radar. A atualização de segunda aplica.");
+  const T = $("#toast");
+  T.innerHTML = `<button onclick="this.parentNode.classList.remove('on')">×</button>${novo ? "★ Marcado" : "Desmarcado"} aqui. Pra valer também no e-mail e no calendário, <a href="https://github.com/LittlePequeno/radar-ss-rj/issues/new?title=${t}&body=${body}" target="_blank" rel="noopener">confirme no GitHub</a> (1 toque em "Create").`;
+  T.classList.add("on");
+});
 $("#hoje").onclick = ()=>{ $("#d").value = hojeISO(); render(); };
 $("#esf").onchange = e=>{ esfera = e.target.value; render(); };
 $("#bar").addEventListener("click", e=>{

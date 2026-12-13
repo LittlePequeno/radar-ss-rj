@@ -4,6 +4,9 @@ Site estático (GitHub Pages) que lista concursos de Assistente Social no Rio de
 Dono: Pequeno (raphapequeno@gmail.com). Respostas e textos em português, sem travessão (—).
 
 ## Arquivos
+- `estudos.html`: página de estudos (alvos, checklist da semana, placar de questões, cronograma 2027). Checklist e placar ficam no localStorage do aparelho.
+- `gen_ics.py` → `agenda.ics`: calendário assinável (webcal) com rotina de estudos (seg a sex 7h30 a 8h30, sábado bloco de 2h dia inteiro), prazos (inscrição e prova) e alerta de edital dos alvos. Rodar `python3 gen_ics.py` sempre que mudar o JSON e commitar o `agenda.ics` junto.
+- `manifest.webmanifest` + `icons/`: app na tela inicial do iPhone (Safari > Compartilhar > Adicionar à Tela de Início).
 - `index.html`: site inteiro (HTML/CSS/JS, sem build). Lê `data/concursos.json`.
 - `data/concursos.json`: banco de dados. Nunca apagar eventos antigos: o seletor de data do site depende do histórico.
 - `templates/email-exemplo.html`: modelo do e-mail semanal (Gmail-safe: só tabelas, `bgcolor` + `style`, `<font color>`).
@@ -25,6 +28,8 @@ Dono: Pequeno (raphapequeno@gmail.com). Respostas e textos em português, sem tr
 - Toda semana, pesquisar novidades específicas de cada alvo (edital, banca, cronograma, vagas).
 - No e-mail: seção "★ Seus alvos" sempre no topo, com o status de cada alvo e o que mudou (ou "sem novidade").
 - O usuário pode pedir pra marcar ou desmarcar alvos: basta mudar o campo `quero`.
+- O botão "☆ Quero" do site abre uma issue no GitHub com título `quero: <id>` ou `nao-quero: <id>`. Toda semana, ler as issues abertas pela API pública do GitHub (repo público, sem token, endpoint /repos/LittlePequeno/radar-ss-rj/issues?state=open), aplicar na ordem do número e guardar os números em `issues_processados` no JSON pra não aplicar de novo.
+- Sugestões: quando achar algo que encaixe bem no plano e não esteja marcado, pôr `"recomendado": "<motivo em 1 frase>"` no concurso. O site mostra "Sugestão do Radar" e o e-mail cita na seção de alvos. Ele marca se quiser.
 
 ## Atualização semanal (segunda, 8h)
 1. Pesquisar notícias dos últimos 7 a 10 dias (WebSearch, modo extended): "concurso assistente social" + cada município/órgão; pciconcursos, folha dirigida/qconcursos, estratégia, gran, ssparaconcursos.
@@ -32,6 +37,6 @@ Dono: Pequeno (raphapequeno@gmail.com). Respostas e textos em português, sem tr
    - status: `autorizado` (no forno), `aberto` (inscrições abertas), `andamento` (inscrições fechadas, prova/resultados), `encerrado` (homologado/finalizado), `previsto`.
    - Preencher vagas_ac, salario, inscricoes_ate, prova quando o edital trouxer.
    - `similaridade` com a Transpetro (Cesgranrio, ênfase Serviço Social: fundamentos, ética, Lei 8.662, instrumentalidade, planejamento/avaliação, Serviço Social na empresa, políticas sociais): `muito`, `parecido`, `pouco`.
-3. Atualizar `atualizado_em`. Validar o JSON. Commit "dados: semana de DD/MM" e push na `main`.
+3. Atualizar `atualizado_em`. Validar o JSON. Rodar `python3 gen_ics.py`. Commit "dados: semana de DD/MM" e push na `main`.
 4. Mandar e-mail para raphapequeno@gmail.com no modelo de `templates/email-exemplo.html`: assunto "Radar SS·RJ #N · X editais abertos, Y no forno". Mostrar só o que mudou na semana + o que segue aberto, com link do site. Semana sem novidade: e-mail curto avisando isso.
 5. Nunca inventar dado. Se não confirmar em fonte, não entra.

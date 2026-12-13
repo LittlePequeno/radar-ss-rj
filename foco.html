@@ -56,6 +56,18 @@ body.pausa .btn.main{background:var(--br)}
 .goal .chk{width:24px;height:24px;border-radius:7px;border:2px solid var(--a4);flex:none;display:grid;place-items:center;font-weight:700;color:#042f2e;font-size:14px}
 .goal.ok .chk{background:var(--a1);border-color:var(--a1)}
 .goal.ok{color:var(--t1)}
+
+/* modo imersivo: enquanto o timer roda */
+body.imm .tabbar,body.imm .nav,body.imm .stats,body.imm .goal,body.imm #dica,body.imm #skip,body.imm #reset{display:none !important}
+body.imm{padding-bottom:0 !important;background:#05090b}
+body.imm .wrap{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;justify-content:center;padding-bottom:calc(env(safe-area-inset-bottom) + 24px)}
+body.imm .eyebrow,body.imm .subject{text-align:center}
+body.imm .subject{font-size:20px;color:var(--t2)}
+body.imm .ringbox{width:min(88vw,420px);margin:32px auto 28px}
+body.imm .time{font-size:clamp(64px,22vw,96px)}
+body.imm .btn.main{background:transparent;color:var(--t2);border:1px solid var(--line);min-width:120px;padding:12px 18px;font-size:14px}
+body.imm .exit{display:block}
+.exit{display:none;position:fixed;top:calc(env(safe-area-inset-top) + 12px);right:14px;background:transparent;border:1px solid var(--line);color:var(--t3);border-radius:10px;padding:6px 10px;font:600 12px Inter;cursor:pointer;z-index:40}
 .tabbar{display:none}
 @media (max-width:700px){
   body{padding-bottom:calc(74px + env(safe-area-inset-bottom))}
@@ -68,6 +80,7 @@ body.pausa .btn.main{background:var(--br)}
 </style>
 </head>
 <body>
+<button class="exit" id="exit">Sair da tela cheia</button>
 <div class="wrap">
   <nav class="nav"><a href="index.html">Radar</a><a href="estudos.html">Estudos</a><a href="foco.html" class="on">Foco</a></nav>
   <div class="eyebrow" id="dia"></div>
@@ -136,7 +149,8 @@ function addSession(){
   if(m.meta && L[k].ses >= m.meta){ chk[k] = 1; store.set("radar-chk", chk); }
 }
 
-let audio;
+let audio, forceOut = false;
+$("#exit").onclick = () => { forceOut = true; draw(); };
 function beep(){
   try{
     audio = audio || new (window.AudioContext||window.webkitAudioContext)();
@@ -152,8 +166,9 @@ async function keepAwake(on){
        if(!on && wake){ await wake.release(); wake=null; } }catch(e){}
 }
 
+function tryFull(){ const el = document.documentElement; try{ if(!document.fullscreenElement && el.requestFullscreen) el.requestFullscreen().catch(()=>{}); }catch(e){} }
 function remaining(){ return S.running ? Math.max(0, Math.round((S.endAt - Date.now())/1000)) : S.left; }
-function start(phase, secs){ S.phase = phase; S.running = true; S.endAt = Date.now() + secs*1000; S.left = secs; save(); keepAwake(true); draw(); }
+function start(phase, secs){ forceOut = false; tryFull(); S.phase = phase; S.running = true; S.endAt = Date.now() + secs*1000; S.left = secs; save(); keepAwake(true); draw(); }
 
 function tick(){
   if(S.running && remaining() <= 0){
@@ -174,6 +189,7 @@ function draw(){
   $("#dia").textContent = `${WD[d.getDay()]} · ${pad(d.getDate())}/${pad(d.getMonth()+1)}`;
   $("#mat").textContent = m.t; $("#dica").textContent = m.s;
   const pausa = S.phase === "pausa"; document.body.classList.toggle("pausa", pausa);
+  document.body.classList.toggle("imm", S.running && !forceOut);
   const total = pausa ? PAUSA : FOCO, left = S.phase === "fim" ? 0 : remaining();
   $("#time").textContent = `${pad(Math.floor(left/60))}:${pad(left%60)}`;
   $("#arc").style.strokeDashoffset = R * (1 - (total-left)/total);

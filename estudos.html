@@ -286,7 +286,8 @@ function renderHoje(){
   const seg = segunda(0); let dots = "", done = 0;
   for(let i=0;i<6;i++){ const x = new Date(seg); x.setDate(seg.getDate()+i); const kk = iso(x); if(chk[kk]) done++; dots += `<i class="${chk[kk]?"ok":""}${kk===k?" now":""}"></i>`; }
   const isFolga = !r.h.fila, b = r.h.bloco;
-  const aulas = b ? `<ul class="aulas">${b.aulas.map(a=>`<li>${esc(a.aula)}<span>${Curso.fast(a.min)} min</span></li>`).join("")}</ul>` : "";
+  const nq = b && b.questoes ? b.questoes.length : 0;
+  const aulas = b ? `<ul class="aulas">${b.aulas.map(a=>`<li>📺 ${esc(a.aula)}<span>${Curso.fast(a.min)} min</span></li>`).join("")}${nq ? `<li><a href="questoes.html?b=${b.id}" style="color:var(--a1);text-decoration:none">📝 ${nq} questões FGV sobre o tema</a><span>fazer ›</span></li>` : `<li>📝 Questões: Banco de Provas (FGV)<span></span></li>`}</ul>` : "";
   $("#today").className = "today" + (ok ? " done" : "");
   $("#today").innerHTML = `<div class="lbl">Hoje · ${WD[d.getDay()]} ${pad(d.getDate())}/${pad(d.getMonth()+1)}</div>
     ${ok ? `<div class="big" style="text-decoration:none;color:var(--a1)">Dia feito ✓</div><div class="s">${b ? "Se quiser estender, a próxima da fila é:" : ""}</div>` :

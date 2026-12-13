@@ -13,6 +13,10 @@
      "aula": "Introdução aos Fundamentos do Serviço Social",
      "min": 20
     }
+   ],
+   "questoes": [
+    "sesto-46",
+    "tjrj-31"
    ]
   },
   {
@@ -26,6 +30,10 @@
      "aula": "Serviço Social: gênese da profissão e o capitalismo monopolista",
      "min": 28
     }
+   ],
+   "questoes": [
+    "sesto-52",
+    "tjrj-40"
    ]
   },
   {
@@ -39,6 +47,10 @@
      "aula": "Serviço Social: protoformas e a Igreja Católica",
      "min": 28
     }
+   ],
+   "questoes": [
+    "seducpa-39",
+    "tjrj-41"
    ]
   },
   {
@@ -52,6 +64,10 @@
      "aula": "Serviço Social: institucionalização e o positivismo",
      "min": 25
     }
+   ],
+   "questoes": [
+    "mpes-23",
+    "tjrj-47"
    ]
   },
   {
@@ -65,6 +81,10 @@
      "aula": "Serviço Social de caso, grupo e comunidade",
      "min": 44
     }
+   ],
+   "questoes": [
+    "mpes-24",
+    "tjsc-34"
    ]
   },
   {
@@ -78,6 +98,10 @@
      "aula": "Sincretismo: a tese de José Paulo Netto",
      "min": 20
     }
+   ],
+   "questoes": [
+    "mpes-25",
+    "tjsc-37"
    ]
   },
   {
@@ -91,6 +115,9 @@
      "aula": "Movimento de Reconceituação",
      "min": 29
     }
+   ],
+   "questoes": [
+    "mpes-28"
    ]
   },
   {
@@ -104,6 +131,9 @@
      "aula": "Serviço Social e Contemporaneidade",
      "min": 51
     }
+   ],
+   "questoes": [
+    "mpes-29"
    ]
   },
   {
@@ -117,6 +147,9 @@
      "aula": "Questões Comentadas de Fundamentos",
      "min": 25
     }
+   ],
+   "questoes": [
+    "mpes-30"
    ]
   },
   {
@@ -130,6 +163,10 @@
      "aula": "Conceito de \"questão social\" e o pauperismo",
      "min": 31
     }
+   ],
+   "questoes": [
+    "mpes-21",
+    "alero-75"
    ]
   },
   {
@@ -143,6 +180,9 @@
      "aula": "Elementos históricos da \"questão social\"",
      "min": 39
     }
+   ],
+   "questoes": [
+    "nav-42"
    ]
   },
   {
@@ -156,6 +196,9 @@
      "aula": "O objeto de trabalho do Serviço Social",
      "min": 46
     }
+   ],
+   "questoes": [
+    "nav-68"
    ]
   },
   {
@@ -169,6 +212,9 @@
      "aula": "Questão Social e desafios contemporâneos no neoliberalismo",
      "min": 31
     }
+   ],
+   "questoes": [
+    "tjrj-32"
    ]
   },
   {
@@ -182,6 +228,9 @@
      "aula": "Novas expressões, a pobreza e a exclusão social",
      "min": 31
     }
+   ],
+   "questoes": [
+    "alero-47"
    ]
   },
   {
@@ -195,6 +244,11 @@
      "aula": "Fundamentos da Ética, a Moral e o Cotidiano",
      "min": 44
     }
+   ],
+   "questoes": [
+    "mpes-56",
+    "tjrj-56",
+    "tjsc-40"
    ]
   },
   {
@@ -208,6 +262,10 @@
      "aula": "Ética Profissional",
      "min": 47
     }
+   ],
+   "questoes": [
+    "nav-41",
+    "tjrj-61"
    ]
   },
   {
@@ -221,6 +279,10 @@
      "aula": "Projeto Ético-político",
      "min": 47
     }
+   ],
+   "questoes": [
+    "nav-61",
+    "tjrj-62"
    ]
   },
   {
@@ -234,6 +296,12 @@
      "aula": "Introdução",
      "min": 29
     }
+   ],
+   "questoes": [
+    "sesto-43",
+    "mpes-58",
+    "nav-67",
+    "alero-69"
    ]
   },
   {
@@ -253,6 +321,11 @@
      "aula": "Conjunto CFESS/CRESS",
      "min": 9
     }
+   ],
+   "questoes": [
+    "seducpa-35",
+    "nav-45",
+    "tjrj-38"
    ]
   },
   {
@@ -266,6 +339,11 @@
      "aula": "Direitos e Responsabilidades Gerais",
      "min": 37
     }
+   ],
+   "questoes": [
+    "seducpa-48",
+    "nav-50",
+    "alerj-56"
    ]
   },
   {
@@ -285,6 +363,11 @@
      "aula": "Sigilo e relação profissional com a justiça",
      "min": 16
     }
+   ],
+   "questoes": [
+    "seducpa-56",
+    "nav-54",
+    "alerj-69"
    ]
   },
   {
@@ -298,6 +381,11 @@
      "aula": "Infrações disciplinares e penalidades",
      "min": 25
     }
+   ],
+   "questoes": [
+    "mpes-52",
+    "nav-58",
+    "alero-62"
    ]
   },
   {
@@ -317,6 +405,9 @@
      "aula": "Competências e atribuições profissionais",
      "min": 16
     }
+   ],
+   "questoes": [
+    "seducpa-34"
    ]
   },
   {
@@ -330,6 +421,9 @@
      "aula": "Atribuições privativas e 30h semanais",
      "min": 28
     }
+   ],
+   "questoes": [
+    "seducpa-58"
    ]
   },
   {
@@ -343,6 +437,9 @@
      "aula": "Entidades da categoria: CFESS/CRESS",
      "min": 29
     }
+   ],
+   "questoes": [
+    "mpes-31"
    ]
   },
   {
@@ -356,6 +453,9 @@
      "aula": "Penalidades, anuidade e outras disposições",
      "min": 24
     }
+   ],
+   "questoes": [
+    "alero-71"
    ]
   },
   {
@@ -369,6 +469,9 @@
      "aula": "Resolução 533/2008 (Supervisão Direta de Estágio)",
      "min": 37
     }
+   ],
+   "questoes": [
+    "seducpa-36"
    ]
   },
   {
@@ -382,6 +485,9 @@
      "aula": "Resolução 557/2009 (Documentos em equipe multi)",
      "min": 31
     }
+   ],
+   "questoes": [
+    "nav-49"
    ]
   },
   {
@@ -395,6 +501,9 @@
      "aula": "Resolução 568/2010 (Multas)",
      "min": 20
     }
+   ],
+   "questoes": [
+    "tjrj-60"
    ]
   },
   {
@@ -408,6 +517,9 @@
      "aula": "Resolução 569/2010 (Vedação de terapias)",
      "min": 26
     }
+   ],
+   "questoes": [
+    "alero-63"
    ]
   },
   {
@@ -421,6 +533,9 @@
      "aula": "Resolução 572/2010 (Registro/cargos genéricos)",
      "min": 22
     }
+   ],
+   "questoes": [
+    "alero-67"
    ]
   },
   {
@@ -434,6 +549,13 @@
      "aula": "Instrumentalidade: introdução",
      "min": 27
     }
+   ],
+   "questoes": [
+    "sesto-60",
+    "nav-55",
+    "alero-41",
+    "alero-52",
+    "alero-80"
    ]
   },
   {
@@ -453,6 +575,12 @@
      "aula": "Condições objetivas e subjetivas e categorias importantes",
      "min": 18
     }
+   ],
+   "questoes": [
+    "seducpa-46",
+    "nav-65",
+    "alero-48",
+    "alero-57"
    ]
   },
   {
@@ -466,6 +594,12 @@
      "aula": "Racionalidade e utilidade social da profissão",
      "min": 35
     }
+   ],
+   "questoes": [
+    "mpes-33",
+    "nav-70",
+    "alero-49",
+    "alero-61"
    ]
   },
   {
@@ -479,6 +613,12 @@
      "aula": "Dimensões da profissão",
      "min": 22
     }
+   ],
+   "questoes": [
+    "mpes-40",
+    "tjsc-33",
+    "alero-51",
+    "alero-64"
    ]
   },
   {
@@ -492,6 +632,10 @@
      "aula": "Instrumentos Profissionais",
      "min": 38
     }
+   ],
+   "questoes": [
+    "sesto-35",
+    "alero-44"
    ]
   },
   {
@@ -505,6 +649,10 @@
      "aula": "Estudo Social",
      "min": 45
     }
+   ],
+   "questoes": [
+    "sesto-39",
+    "alero-46"
    ]
   },
   {
@@ -518,6 +666,10 @@
      "aula": "Estudo Socioeconômico",
      "min": 33
     }
+   ],
+   "questoes": [
+    "sesto-47",
+    "alero-53"
    ]
   },
   {
@@ -531,6 +683,10 @@
      "aula": "Entrevista",
      "min": 47
     }
+   ],
+   "questoes": [
+    "seducpa-41",
+    "alero-55"
    ]
   },
   {
@@ -544,6 +700,10 @@
      "aula": "Entrevista institucional e domiciliar",
      "min": 34
     }
+   ],
+   "questoes": [
+    "mpes-34",
+    "alero-68"
    ]
   },
   {
@@ -557,6 +717,9 @@
      "aula": "Orientação, encaminhamento e articulação da rede",
      "min": 24
     }
+   ],
+   "questoes": [
+    "mpes-35"
    ]
   },
   {
@@ -570,6 +733,9 @@
      "aula": "Documentos: Registros",
      "min": 28
     }
+   ],
+   "questoes": [
+    "mpes-37"
    ]
   },
   {
@@ -589,6 +755,9 @@
      "aula": "Encaminhamento",
      "min": 17
     }
+   ],
+   "questoes": [
+    "nav-62"
    ]
   },
   {
@@ -614,6 +783,9 @@
      "aula": "Diário de campo",
      "min": 15
     }
+   ],
+   "questoes": [
+    "tjsc-73"
    ]
   },
   {
@@ -627,6 +799,9 @@
      "aula": "Relatório Social",
      "min": 20
     }
+   ],
+   "questoes": [
+    "tjsc-76"
    ]
   },
   {
@@ -640,6 +815,9 @@
      "aula": "Laudo Social",
      "min": 28
     }
+   ],
+   "questoes": [
+    "tjsc-78"
    ]
   },
   {
@@ -653,6 +831,9 @@
      "aula": "Parecer Social",
      "min": 36
     }
+   ],
+   "questoes": [
+    "alerj-78"
    ]
   },
   {
@@ -666,6 +847,9 @@
      "aula": "Perícia Social em Serviço Social",
      "min": 21
     }
+   ],
+   "questoes": [
+    "alerj-79"
    ]
   },
   {
@@ -679,6 +863,10 @@
      "aula": "LOAS: objetivos e entidades da Assistência Social",
      "min": 34
     }
+   ],
+   "questoes": [
+    "seducpa-43",
+    "alerj-59"
    ]
   },
   {
@@ -692,6 +880,10 @@
      "aula": "LOAS: princípios e diretrizes",
      "min": 24
     }
+   ],
+   "questoes": [
+    "mpes-43",
+    "alerj-63"
    ]
   },
   {
@@ -705,6 +897,10 @@
      "aula": "LOAS: Organização e Gestão: SUAS, proteções sociais e CadÚnico",
      "min": 27
     }
+   ],
+   "questoes": [
+    "mpes-48",
+    "alerj-67"
    ]
   },
   {
@@ -718,6 +914,10 @@
      "aula": "LOAS: competências da União, estados, municípios e DF",
      "min": 34
     }
+   ],
+   "questoes": [
+    "mpes-50",
+    "alerj-76"
    ]
   },
   {
@@ -731,6 +931,10 @@
      "aula": "LOAS: conselhos de Assistência Social",
      "min": 27
     }
+   ],
+   "questoes": [
+    "tjsc-31",
+    "alero-45"
    ]
   },
   {
@@ -744,6 +948,10 @@
      "aula": "LOAS: BPC",
      "min": 28
     }
+   ],
+   "questoes": [
+    "alerj-51",
+    "alero-56"
    ]
   },
   {
@@ -757,6 +965,10 @@
      "aula": "LOAS: benefícios eventuais",
      "min": 22
     }
+   ],
+   "questoes": [
+    "alerj-52",
+    "alero-58"
    ]
   },
   {
@@ -770,6 +982,10 @@
      "aula": "LOAS: serviços, programas e projetos",
      "min": 27
     }
+   ],
+   "questoes": [
+    "alerj-53",
+    "alero-77"
    ]
   },
   {
@@ -783,6 +999,10 @@
      "aula": "LOAS: auxílio-inclusão",
      "min": 30
     }
+   ],
+   "questoes": [
+    "alerj-57",
+    "alero-78"
    ]
   },
   {
@@ -802,6 +1022,9 @@
      "aula": "LOAS: disposições gerais",
      "min": 16
     }
+   ],
+   "questoes": [
+    "alerj-58"
    ]
   },
   {
@@ -815,6 +1038,16 @@
      "aula": "Política Nacional de Assistência Social (PNAS)",
      "min": 37
     }
+   ],
+   "questoes": [
+    "sesto-34",
+    "seducpa-42",
+    "mpes-45",
+    "tjsc-38",
+    "tjsc-65",
+    "alerj-60",
+    "alerj-71",
+    "alero-60"
    ]
   },
   {
@@ -828,6 +1061,16 @@
      "aula": "Tipificação Nacional dos Serviços Socioassistenciais",
      "min": 40
     }
+   ],
+   "questoes": [
+    "sesto-41",
+    "seducpa-49",
+    "mpes-54",
+    "tjsc-45",
+    "tjsc-74",
+    "alerj-64",
+    "alerj-73",
+    "alero-72"
    ]
   },
   {
@@ -841,6 +1084,16 @@
      "aula": "Programa Bolsa Família e Condicionalidades",
      "min": 34
     }
+   ],
+   "questoes": [
+    "sesto-45",
+    "seducpa-60",
+    "mpes-59",
+    "tjsc-47",
+    "tjsc-79",
+    "alerj-66",
+    "alerj-75",
+    "alero-76"
    ]
   },
   {
@@ -854,6 +1107,16 @@
      "aula": "Parâmetros de Atuação na Assistência Social",
      "min": 36
     }
+   ],
+   "questoes": [
+    "sesto-54",
+    "mpes-38",
+    "tjrj-57",
+    "tjsc-62",
+    "alerj-55",
+    "alerj-68",
+    "alerj-77",
+    "alero-79"
    ]
   },
   {
@@ -867,6 +1130,9 @@
      "aula": "NOB/SUAS 2012: Partes 1 a 3",
      "min": 34
     }
+   ],
+   "questoes": [
+    "alerj-61"
    ]
   },
   {
@@ -880,7 +1146,8 @@
      "aula": "NOB/SUAS 2012: Partes 4 a 6",
      "min": 36
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "ss-065",
@@ -893,7 +1160,8 @@
      "aula": "NOB/SUAS 2012: Questões Comentadas",
      "min": 33
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "ss-066",
@@ -906,6 +1174,9 @@
      "aula": "História da Família",
      "min": 42
     }
+   ],
+   "questoes": [
+    "mpes-32"
    ]
   },
   {
@@ -919,6 +1190,9 @@
      "aula": "Conceitos e tipos de famílias",
      "min": 19
     }
+   ],
+   "questoes": [
+    "nav-53"
    ]
   },
   {
@@ -932,6 +1206,9 @@
      "aula": "Proteção social: propostas familista e protetiva",
      "min": 31
     }
+   ],
+   "questoes": [
+    "tjsc-52"
    ]
   },
   {
@@ -945,6 +1222,9 @@
      "aula": "Serviço Social e trabalho com famílias",
      "min": 45
     }
+   ],
+   "questoes": [
+    "tjsc-58"
    ]
   },
   {
@@ -958,6 +1238,10 @@
      "aula": "Concepção e Conceito",
      "min": 27
     }
+   ],
+   "questoes": [
+    "seducpa-47",
+    "tjsc-49"
    ]
   },
   {
@@ -971,6 +1255,10 @@
      "aula": "Fundamentos Históricos e Econômicos",
      "min": 45
     }
+   ],
+   "questoes": [
+    "mpes-27",
+    "alerj-70"
    ]
   },
   {
@@ -984,6 +1272,9 @@
      "aula": "Welfare State e o Estado de Bem-Estar Social",
      "min": 31
     }
+   ],
+   "questoes": [
+    "mpes-41"
    ]
   },
   {
@@ -997,6 +1288,9 @@
      "aula": "Formação Histórica no Brasil",
      "min": 35
     }
+   ],
+   "questoes": [
+    "tjsc-32"
    ]
   },
   {
@@ -1010,6 +1304,9 @@
      "aula": "Crise, Neoliberalismo e Contrarreformas",
      "min": 26
     }
+   ],
+   "questoes": [
+    "tjsc-42"
    ]
   },
   {
@@ -1023,6 +1320,9 @@
      "aula": "A Relação com o Serviço Social e o Projeto Ético-Político",
      "min": 18
     }
+   ],
+   "questoes": [
+    "tjsc-44"
    ]
   },
   {
@@ -1036,6 +1336,9 @@
      "aula": "Conceitos e Tipologias",
      "min": 19
     }
+   ],
+   "questoes": [
+    "seducpa-53"
    ]
   },
   {
@@ -1049,6 +1352,9 @@
      "aula": "Ciclos de Políticas Públicas",
      "min": 27
     }
+   ],
+   "questoes": [
+    "tjrj-70"
    ]
   },
   {
@@ -1062,6 +1368,9 @@
      "aula": "Federalismo, Descentralização e Sistemas",
      "min": 29
     }
+   ],
+   "questoes": [
+    "tjsc-71"
    ]
   },
   {
@@ -1075,6 +1384,9 @@
      "aula": "Intersetorialidade e Trabalho em Rede",
      "min": 37
     }
+   ],
+   "questoes": [
+    "alero-50"
    ]
   },
   {
@@ -1088,6 +1400,10 @@
      "aula": "Planejamento em Serviço Social",
      "min": 44
     }
+   ],
+   "questoes": [
+    "sesto-37",
+    "alero-42"
    ]
   },
   {
@@ -1101,6 +1417,10 @@
      "aula": "Avaliação de projetos sociais",
      "min": 41
     }
+   ],
+   "questoes": [
+    "seducpa-37",
+    "alero-73"
    ]
   },
   {
@@ -1114,6 +1434,9 @@
      "aula": "Projetos Sociais",
      "min": 24
     }
+   ],
+   "questoes": [
+    "seducpa-50"
    ]
   },
   {
@@ -1127,6 +1450,11 @@
      "aula": "Disposições Preliminares do ECA",
      "min": 35
     }
+   ],
+   "questoes": [
+    "sesto-31",
+    "mpes-42",
+    "tjsc-56"
    ]
   },
   {
@@ -1140,6 +1468,11 @@
      "aula": "Direitos Fundamentais das Crianças e Adolescentes",
      "min": 28
     }
+   ],
+   "questoes": [
+    "sesto-32",
+    "mpes-44",
+    "tjsc-57"
    ]
   },
   {
@@ -1153,6 +1486,11 @@
      "aula": "Família e Direito à Convivência Familiar e Comunitária",
      "min": 35
     }
+   ],
+   "questoes": [
+    "sesto-38",
+    "mpes-55",
+    "alerj-65"
    ]
   },
   {
@@ -1166,6 +1504,11 @@
      "aula": "Família Natural e Extensa",
      "min": 35
     }
+   ],
+   "questoes": [
+    "sesto-40",
+    "tjrj-33",
+    "alero-59"
    ]
   },
   {
@@ -1179,6 +1522,11 @@
      "aula": "Família substituta: Guarda e Tutela",
      "min": 24
     }
+   ],
+   "questoes": [
+    "sesto-49",
+    "tjrj-35",
+    "alero-74"
    ]
   },
   {
@@ -1192,6 +1540,10 @@
      "aula": "Família substituta: adoção",
      "min": 41
     }
+   ],
+   "questoes": [
+    "sesto-51",
+    "tjrj-43"
    ]
   },
   {
@@ -1205,6 +1557,10 @@
      "aula": "Educação, Cultura, Esporte, Lazer e Profissionalização",
      "min": 33
     }
+   ],
+   "questoes": [
+    "sesto-58",
+    "tjrj-44"
    ]
   },
   {
@@ -1218,6 +1574,10 @@
      "aula": "Prevenção, produtos e serviços e autorização para viajar",
      "min": 20
     }
+   ],
+   "questoes": [
+    "sesto-59",
+    "tjrj-46"
    ]
   },
   {
@@ -1231,6 +1591,10 @@
      "aula": "Política de Atendimento e das Entidades",
      "min": 28
     }
+   ],
+   "questoes": [
+    "seducpa-32",
+    "tjrj-51"
    ]
   },
   {
@@ -1244,6 +1608,10 @@
      "aula": "Das Medidas de Proteção",
      "min": 44
     }
+   ],
+   "questoes": [
+    "seducpa-38",
+    "tjsc-43"
    ]
   },
   {
@@ -1263,6 +1631,10 @@
      "aula": "Medidas Pertinentes aos Pais ou Responsável",
      "min": 11
     }
+   ],
+   "questoes": [
+    "seducpa-55",
+    "tjsc-48"
    ]
   },
   {
@@ -1276,6 +1648,10 @@
      "aula": "Conselho Tutelar",
      "min": 42
     }
+   ],
+   "questoes": [
+    "seducpa-57",
+    "tjsc-54"
    ]
   },
   {
@@ -1289,6 +1665,10 @@
      "aula": "Disposições Preliminares e Direitos Fundamentais",
      "min": 42
     }
+   ],
+   "questoes": [
+    "seducpa-59",
+    "tjsc-51"
    ]
   },
   {
@@ -1302,6 +1682,10 @@
      "aula": "Direito à Vida, Liberdade e Respeito, Saúde e Alimentos",
      "min": 28
     }
+   ],
+   "questoes": [
+    "mpes-46",
+    "tjsc-69"
    ]
   },
   {
@@ -1315,6 +1699,10 @@
      "aula": "Direito à Educação, Lazer, Trabalho e Previdência",
      "min": 30
     }
+   ],
+   "questoes": [
+    "tjrj-48",
+    "alerj-74"
    ]
   },
   {
@@ -1328,6 +1716,10 @@
      "aula": "Direito à Assistência Social, Habitação e Transporte",
      "min": 28
     }
+   ],
+   "questoes": [
+    "tjrj-49",
+    "alero-65"
    ]
   },
   {
@@ -1341,6 +1733,9 @@
      "aula": "Medidas de Proteção e Política de Atendimento",
      "min": 38
     }
+   ],
+   "questoes": [
+    "tjrj-50"
    ]
   },
   {
@@ -1360,6 +1755,9 @@
      "aula": "Questões Comentadas",
      "min": 10
     }
+   ],
+   "questoes": [
+    "tjsc-50"
    ]
   },
   {
@@ -1373,6 +1771,10 @@
      "aula": "Proteção às Pessoas com Deficiência",
      "min": 24
     }
+   ],
+   "questoes": [
+    "sesto-36",
+    "tjsc-60"
    ]
   },
   {
@@ -1386,6 +1788,10 @@
      "aula": "Disposições Gerais",
      "min": 39
     }
+   ],
+   "questoes": [
+    "sesto-56",
+    "alerj-80"
    ]
   },
   {
@@ -1399,6 +1805,9 @@
      "aula": "Definições",
      "min": 26
     }
+   ],
+   "questoes": [
+    "seducpa-45"
    ]
   },
   {
@@ -1412,6 +1821,9 @@
      "aula": "Igualdade e Não Discriminação",
      "min": 30
     }
+   ],
+   "questoes": [
+    "mpes-47"
    ]
   },
   {
@@ -1437,6 +1849,9 @@
      "aula": "Direito à Assistência Social e Previdência Social",
      "min": 10
     }
+   ],
+   "questoes": [
+    "tjrj-42"
    ]
   },
   {
@@ -1450,6 +1865,9 @@
      "aula": "Acessibilidade e Disposições Gerais",
      "min": 10
     }
+   ],
+   "questoes": [
+    "tjrj-45"
    ]
   },
   {
@@ -1463,6 +1881,9 @@
      "aula": "Disposições Preliminares",
      "min": 26
     }
+   ],
+   "questoes": [
+    "mpes-49"
    ]
   },
   {
@@ -1482,6 +1903,9 @@
      "aula": "Das Formas de Violência",
      "min": 23
     }
+   ],
+   "questoes": [
+    "tjsc-46"
    ]
   },
   {
@@ -1495,7 +1919,8 @@
      "aula": "Prevenção e Assistência à Mulher em Situação de Violência",
      "min": 29
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "ss-110",
@@ -1508,7 +1933,8 @@
      "aula": "Das Medidas Protetivas de Urgência",
      "min": 20
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "ss-111",
@@ -1521,7 +1947,8 @@
      "aula": "Equipe de Atendimento Multidisciplinar e Disposições Finais",
      "min": 30
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "ss-112",
@@ -1534,6 +1961,9 @@
      "aula": "História da Saúde no Brasil",
      "min": 30
     }
+   ],
+   "questoes": [
+    "nav-43"
    ]
   },
   {
@@ -1547,6 +1977,9 @@
      "aula": "Modelos e determinantes sociais",
      "min": 39
     }
+   ],
+   "questoes": [
+    "alero-43"
    ]
   },
   {
@@ -1560,7 +1993,8 @@
      "aula": "SUS na Constituição Federal",
      "min": 41
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "ss-115",
@@ -1573,7 +2007,8 @@
      "aula": "8.080: disposição preliminar e disposições gerais",
      "min": 32
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "ss-116",
@@ -1586,7 +2021,8 @@
      "aula": "8.080: objetivos e atribuições",
      "min": 45
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "ss-117",
@@ -1599,7 +2035,8 @@
      "aula": "8.080: princípios e diretrizes",
      "min": 23
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "ss-118",
@@ -1612,7 +2049,8 @@
      "aula": "8.080: organização, direção e gestão",
      "min": 31
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "ss-119",
@@ -1625,7 +2063,8 @@
      "aula": "8.080: competência e atribuições",
      "min": 58
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "ss-120",
@@ -1638,7 +2077,8 @@
      "aula": "8.080: financiamento, planejamento e orçamento",
      "min": 33
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "ss-121",
@@ -1651,6 +2091,9 @@
      "aula": "Lei 8.142/1990: controle social e financiamento",
      "min": 28
     }
+   ],
+   "questoes": [
+    "tjrj-39"
    ]
   },
   {
@@ -1664,7 +2107,8 @@
      "aula": "Política Nacional de Humanização (PNH)",
      "min": 31
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "ss-123",
@@ -1677,7 +2121,8 @@
      "aula": "PNAB: Política Nacional de Atenção Básica",
      "min": 64
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "ss-124",
@@ -1690,7 +2135,8 @@
      "aula": "Redes de Atenção à Saúde (RAS)",
      "min": 42
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "ss-125",
@@ -1703,6 +2149,9 @@
      "aula": "Parâmetros de Atuação do Assistente Social na Saúde",
      "min": 170
     }
+   ],
+   "questoes": [
+    "sesto-33"
    ]
   },
   {
@@ -1716,6 +2165,12 @@
      "aula": "Reforma Psiquiátrica",
      "min": 37
     }
+   ],
+   "questoes": [
+    "sesto-44",
+    "sesto-50",
+    "mpes-53",
+    "alero-54"
    ]
   },
   {
@@ -1729,6 +2184,11 @@
      "aula": "Lei 10.216/2001: Política Nacional de Saúde Mental",
      "min": 41
     }
+   ],
+   "questoes": [
+    "sesto-48",
+    "mpes-51",
+    "tjsc-41"
    ]
   },
   {
@@ -1742,7 +2202,8 @@
      "aula": "Disposições Gerais",
      "min": 33
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "ss-129",
@@ -1755,7 +2216,8 @@
      "aula": "Das competências",
      "min": 27
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "ss-130",
@@ -1768,7 +2230,8 @@
      "aula": "Planos e Programas de Atendimento Socioeducativo",
      "min": 32
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "ss-131",
@@ -1781,7 +2244,8 @@
      "aula": "Execução das Medidas",
      "min": 32
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "ss-132",
@@ -1794,6 +2258,11 @@
      "aula": "Crise",
      "min": 47
     }
+   ],
+   "questoes": [
+    "sesto-42",
+    "nav-52",
+    "alero-70"
    ]
   },
   {
@@ -1807,6 +2276,10 @@
      "aula": "Reestruturação Produtiva",
      "min": 47
     }
+   ],
+   "questoes": [
+    "sesto-57",
+    "tjrj-34"
    ]
   },
   {
@@ -1820,6 +2293,10 @@
      "aula": "Contrarreforma do Estado e Neoliberalismo",
      "min": 31
     }
+   ],
+   "questoes": [
+    "mpes-22",
+    "tjsc-36"
    ]
   },
   {
@@ -1833,6 +2310,10 @@
      "aula": "Neoliberalismo e Pós-modernidade",
      "min": 31
     }
+   ],
+   "questoes": [
+    "nav-46",
+    "tjsc-39"
    ]
   },
   {
@@ -1846,6 +2327,11 @@
      "aula": "Inter/Multi/Pluri/Transdisciplinaridade",
      "min": 60
     }
+   ],
+   "questoes": [
+    "seducpa-31",
+    "mpes-57",
+    "tjsc-35"
    ]
   },
   {
@@ -1859,6 +2345,10 @@
      "aula": "Interdisciplinaridade e Serviço Social",
      "min": 41
     }
+   ],
+   "questoes": [
+    "mpes-39",
+    "nav-69"
    ]
   },
   {
@@ -1872,7 +2362,8 @@
      "aula": "Introdução à assessoria e consultoria",
      "min": 44
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "ss-139",
@@ -1885,7 +2376,8 @@
      "aula": "Conceitos de assessoria e consultoria",
      "min": 25
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "ss-140",
@@ -1898,6 +2390,10 @@
      "aula": "Pesquisa",
      "min": 30
     }
+   ],
+   "questoes": [
+    "sesto-53",
+    "nav-51"
    ]
   },
   {
@@ -1911,6 +2407,10 @@
      "aula": "Pesquisa e Serviço Social",
      "min": 33
     }
+   ],
+   "questoes": [
+    "seducpa-40",
+    "alero-66"
    ]
   },
   {
@@ -1924,6 +2424,9 @@
      "aula": "Tipos de Pesquisa",
      "min": 32
     }
+   ],
+   "questoes": [
+    "mpes-36"
    ]
   },
   {
@@ -1937,7 +2440,8 @@
      "aula": "Diretrizes Curriculares da ABEPSS",
      "min": 37
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "ss-144",
@@ -1950,7 +2454,8 @@
      "aula": "Estruturas e Conteúdos das Diretrizes",
      "min": 39
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "pt-001",
@@ -1963,7 +2468,8 @@
      "aula": "Questões comentadas FGV: Bloco 01",
      "min": 132
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "pt-002",
@@ -1976,7 +2482,8 @@
      "aula": "Questões comentadas FGV: Bloco 02",
      "min": 25
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "pt-003",
@@ -1989,7 +2496,8 @@
      "aula": "Clube As FGV: Bloco 01",
      "min": 116
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "pt-004",
@@ -2002,7 +2510,8 @@
      "aula": "Clube As FGV: Bloco 02",
      "min": 97
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "pt-005",
@@ -2015,7 +2524,8 @@
      "aula": "Mentoria ao vivo de Língua Portuguesa (Prof. Jobson)",
      "min": 102
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "pt-006",
@@ -2028,7 +2538,8 @@
      "aula": "Questões comentadas FCC: Bloco 01",
      "min": 42
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "pt-007",
@@ -2041,7 +2552,8 @@
      "aula": "Questões comentadas FCC: Bloco 02",
      "min": 29
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "pt-008",
@@ -2054,7 +2566,8 @@
      "aula": "Questões comentadas IBFC",
      "min": 98
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "pt-009",
@@ -2067,7 +2580,8 @@
      "aula": "Questões comentadas IDECAN: Bloco 01",
      "min": 57
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "pt-010",
@@ -2080,7 +2594,8 @@
      "aula": "Questões comentadas IDECAN: Bloco 02",
      "min": 31
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "sab-001",
@@ -2093,7 +2608,8 @@
      "aula": "Simulado: Fundamentos do Serviço Social",
      "min": 20
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "sab-002",
@@ -2106,7 +2622,8 @@
      "aula": "Mentoria Além do Gabarito: Fundamentos",
      "min": 128
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "sab-003",
@@ -2119,7 +2636,8 @@
      "aula": "Mentoria Direto na Questão: Ética, Legislação Profissional e Resoluções",
      "min": 113
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "sab-004",
@@ -2132,7 +2650,8 @@
      "aula": "Simulado: Resoluções do CFESS",
      "min": 20
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "sab-005",
@@ -2145,7 +2664,8 @@
      "aula": "Revisão de Assistência Social para Concursos: SEDES-DF",
      "min": 81
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "sab-006",
@@ -2158,7 +2678,8 @@
      "aula": "Assistência Social como Direito",
      "min": 152
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "sab-007",
@@ -2171,7 +2692,8 @@
      "aula": "Mentoria Direto na Questão: Assistência Social",
      "min": 134
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "sab-008",
@@ -2184,7 +2706,8 @@
      "aula": "Master Mentoria: Política Social",
      "min": 117
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "sab-009",
@@ -2197,7 +2720,8 @@
      "aula": "Mentoria ao Vivo: Planejamento",
      "min": 96
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "sab-010",
@@ -2210,7 +2734,8 @@
      "aula": "Direto na Questão: ECA",
      "min": 127
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "sab-011",
@@ -2223,7 +2748,8 @@
      "aula": "Mentoria: Política Nacional do Idoso",
      "min": 142
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "sab-012",
@@ -2236,7 +2762,8 @@
      "aula": "Clube As FGV: Questões de Serviço Social 1",
      "min": 130
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "sab-013",
@@ -2249,7 +2776,8 @@
      "aula": "Clube As FGV: Questões de Serviço Social 2",
      "min": 126
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "sab-014",
@@ -2262,7 +2790,8 @@
      "aula": "Mentoria Direto na Questão: Intensivão da Saúde",
      "min": 154
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "sab-015",
@@ -2275,7 +2804,8 @@
      "aula": "Clube As FGV: Questões de Serviço Social 3",
      "min": 105
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "sab-016",
@@ -2288,7 +2818,8 @@
      "aula": "Clube As FGV: Questões de Serviço Social 4",
      "min": 116
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "sab-017",
@@ -2301,7 +2832,8 @@
      "aula": "Revisão FGV 1: Questões de Serviço Social",
      "min": 150
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "sab-018",
@@ -2314,7 +2846,8 @@
      "aula": "Revisão FGV 2: Questões de Serviço Social",
      "min": 170
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "sab-019",
@@ -2327,7 +2860,8 @@
      "aula": "Mentoria Esquenta FCC e FGV: Direto na Questão",
      "min": 189
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "sab-020",
@@ -2340,7 +2874,8 @@
      "aula": "Mentoria Mega Revisão Direto na Questão de Serviço Social",
      "min": 159
     }
-   ]
+   ],
+   "questoes": []
   },
   {
    "id": "sab-021",
@@ -2353,7 +2888,8 @@
      "aula": "Mentoria Mega Revisão para Concursos",
      "min": 181
     }
-   ]
+   ],
+   "questoes": []
   }
  ]
 }

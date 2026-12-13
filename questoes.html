@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Questões · Radar SS·RJ</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="theme-color" content="#0a0f12">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0f12;--panel:#0f171a;--card:#111c1f;--line:#1d2a2e;--t1:#e6f4f1;--t2:#99c9c3;--t3:#6b958f;--a1:#5eead4;--a4:#0f766e;--a6:#0d2a29;--bad:#f87171}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+html,body{margin:0;background:var(--bg);color:var(--t1);font:16px/1.55 Inter,system-ui,sans-serif}
+body{-webkit-tap-highlight-color:transparent}
+button{font-family:inherit}
+.wrap{max-width:640px;margin:0 auto;padding:calc(env(safe-area-inset-top) + 12px) 16px calc(env(safe-area-inset-bottom) + 24px)}
+.top{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.back{background:var(--panel);border:1px solid var(--line);color:var(--t2);border-radius:10px;padding:7px 12px;font:600 13px Inter;text-decoration:none}
+.prog{flex:1;height:6px;background:var(--a6);border-radius:99px;overflow:hidden}
+.prog i{display:block;height:100%;background:var(--a1);transition:width .3s}
+.cnt{font:600 13px Inter;color:var(--t3)}
+.src{font:700 11px Inter;letter-spacing:.1em;text-transform:uppercase;color:var(--a1);margin:10px 0 6px}
+.enun{font-size:16px;margin:0 0 16px;white-space:pre-wrap}
+.alt{display:flex;gap:12px;width:100%;text-align:left;background:var(--card);border:1px solid var(--line);color:var(--t1);border-radius:12px;padding:12px 14px;margin-bottom:8px;font:15px/1.45 Inter;cursor:pointer}
+.alt b{flex:none;width:26px;height:26px;border-radius:8px;background:var(--a6);color:var(--a1);display:grid;place-items:center;font-size:13px}
+.alt.ok{border-color:var(--a1);background:#0f2a27}
+.alt.ok b{background:var(--a1);color:#042f2e}
+.alt.no{border-color:var(--bad);background:#2a1314}
+.alt.no b{background:var(--bad);color:#2a0606}
+.alt:disabled{cursor:default}
+.fb{font:700 15px Inter;margin:6px 0 14px}
+.fb.ok{color:var(--a1)}.fb.no{color:var(--bad)}
+.btn{display:block;width:100%;font:700 16px Inter;border:0;border-radius:14px;padding:15px;background:var(--a1);color:#042f2e;cursor:pointer;text-align:center;text-decoration:none}
+.btn.ghost{background:transparent;color:var(--a1);border:1px solid var(--a4);margin-top:8px}
+.end{text-align:center;padding:30px 0}
+.end .big{font:700 56px "Space Grotesk";color:var(--a1);line-height:1}
+.end p{color:var(--t2)}
+.empty{color:var(--t3);text-align:center;padding:40px 0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><a class="back" href="javascript:history.length>1?history.back():location.href='foco.html'">‹ Voltar</a><div class="prog"><i id="bar"></i></div><span class="cnt" id="cnt"></span></div>
+  <div id="app"></div>
+</div>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? "").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const store = {get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d;}catch(e){return d;}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}};
+const MAT = m => [5,6,7,8,9,10,11,13,14,17,18,19,20].includes(m) ? "Fundamentos e ética" : [22,23,24,33,37,38,39,40].includes(m) ? "Legislação social" : "Políticas sociais";
+const P = new URLSearchParams(location.search);
+let list = [], i = 0, hits = 0, answered = false; const roundHits = {};
+
+Promise.all([fetch("data/questoes.json").then(r=>r.json()), fetch("data/curso.json").then(r=>r.json())]).then(([qj, cj])=>{
+  const byId = Object.fromEntries(qj.questoes.map(q=>[q.id,q]));
+  if(P.get("b")){ const b = cj.blocos.find(x=>x.id===P.get("b")); list = (b && b.questoes || []).map(id=>byId[id]).filter(Boolean); }
+  else if(P.get("m")){ list = qj.questoes.filter(q=>q.mod===+P.get("m")); }
+  else { list = qj.questoes.slice().sort(()=>Math.random()-.5).slice(0,10); }
+  show();
+});
+
+function show(){
+  $("#bar").style.width = (list.length ? i/list.length*100 : 0) + "%";
+  $("#cnt").textContent = list.length ? `${Math.min(i+1,list.length)}/${list.length}` : "";
+  if(!list.length){ $("#app").innerHTML = `<div class="empty">Ainda não tem questão separada pra essa aula.<br>Use uma prova do Banco de Provas.</div>`; return; }
+  if(i >= list.length) return fim();
+  const q = list[i]; answered = false;
+  $("#app").innerHTML = `<div class="src">FGV · ${esc(q.prova)} · ${q.ano} · questão ${q.n}</div>
+    <p class="enun">${esc(q.enunciado)}</p>
+    ${Object.entries(q.alt).map(([k,v])=>`<button class="alt" data-k="${k}"><b>${k}</b><span>${esc(v)}</span></button>`).join("")}
+    <div id="after"></div>`;
+}
+document.addEventListener("click", e=>{
+  const a = e.target.closest(".alt"); if(!a || answered) return;
+  answered = true; const q = list[i], k = a.dataset.k, ok = k === q.gab;
+  if(ok){ hits++; const m = MAT(q.mod); roundHits[m] = (roundHits[m]||0) + 1; }
+  document.querySelectorAll(".alt").forEach(b=>{ b.disabled = true; if(b.dataset.k===q.gab) b.classList.add("ok"); else if(b===a) b.classList.add("no"); });
+  if(!ok){ const err = store.get("radar-erros", []); err.push({id:q.id, d:new Date().toISOString().slice(0,10)}); store.set("radar-erros", err); }
+  $("#after").innerHTML = `<div class="fb ${ok?"ok":"no"}">${ok ? "Certo ✓" : `Errou. Gabarito: ${q.gab}`}</div><button class="btn" id="next">${i+1<list.length?"Próxima":"Ver resultado"}</button>`;
+  $("#next").onclick = ()=>{ i++; show(); window.scrollTo(0,0); };
+});
+function fim(){
+  const pc = Math.round(hits/list.length*100), per = {};
+  list.forEach(q=>{ const m = MAT(q.mod); per[m] = per[m] || {a:0,t:0}; per[m].t++; });
+  Object.entries(roundHits).forEach(([m,a])=>{ per[m].a = a; });
+  const n = new Date(), d = `${n.getFullYear()}-${String(n.getMonth()+1).padStart(2,"0")}-${String(n.getDate()).padStart(2,"0")}`;
+  const P2 = store.get("radar-placar", []);
+  Object.entries(per).forEach(([m,v])=>P2.push({id:Date.now()+Math.random(), m, a:v.a, t:v.t, d}));
+  store.set("radar-placar", P2);
+  $("#bar").style.width = "100%";
+  $("#app").innerHTML = `<div class="end"><div class="big">${hits}/${list.length}</div><p>${pc}% de acerto. Já registrei no seu Placar.</p></div>
+    <a class="btn" href="foco.html">Voltar pro Foco</a><a class="btn ghost" href="estudos.html">Ver Placar</a>`;
+}
+</script>
+</body>
+</html>

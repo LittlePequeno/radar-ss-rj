@@ -64,6 +64,12 @@ body.pausa .btn.main{background:var(--br)}
 .askbox p{color:var(--t2);font-size:13px;margin:0 0 16px}
 .askbox .row{display:flex;flex-direction:column;gap:8px}
 .askbox .btn{min-width:0;width:100%}
+.refs{margin-top:12px;display:flex;flex-direction:column;gap:6px}
+.ref{display:flex;gap:10px;align-items:flex-start;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:10px 12px;font-size:13px;color:var(--t2);text-decoration:none}
+.ref .ic{flex:none;font-size:16px;line-height:1.2}
+.ref b{display:block;color:var(--t1);font-weight:600;font-size:13px}
+.ref .go{margin-left:auto;flex:none;align-self:center;font:700 12px Inter;color:#042f2e;background:var(--a1);border-radius:8px;padding:6px 10px}
+body.imm .refs{max-width:420px;margin:14px auto 0;width:100%}
 /* modo imersivo: enquanto o timer roda */
 body.imm .tabbar,body.imm .nav,body.imm .stats,body.imm .goal,body.imm #dica,body.imm #skip,body.imm #reset{display:none !important}
 body.imm{padding-bottom:0 !important;background:#05090b}
@@ -93,6 +99,7 @@ body.imm .exit{display:block}
   <div class="eyebrow" id="dia"></div>
   <div class="subject" id="mat"></div>
   <div class="hint" id="dica"></div>
+  <div class="refs" id="refs"></div>
 
   <div class="ringbox">
     <svg class="ring" viewBox="0 0 120 120"><circle class="bgc" cx="60" cy="60" r="54"/><circle class="fgc" id="arc" cx="60" cy="60" r="54"/></svg>
@@ -164,6 +171,17 @@ function drawAsk(){
   $("#askQ").textContent = `Conseguiu finalizar ${b.aulas.length>1 ? "as aulas" : "a aula"} de hoje?`;
   $("#askA").textContent = b.aulas.map(a=>a.aula).join(" + ");
 }
+let QB = null;
+fetch("data/questoes.json").then(r=>r.json()).then(j=>{ QB = Object.fromEntries(j.questoes.map(q=>[q.id,q])); draw(); }).catch(()=>{});
+function drawRefs(m){
+  const b = m.bloco; if(!b){ $("#refs").innerHTML = ""; return; }
+  const aulas = b.aulas.map(a=>a.aula).join(" + ");
+  const qs = (b.questoes||[]).map(id=>QB && QB[id]).filter(Boolean);
+  const provas = [...new Set(qs.map(q=>q.prova.split(" · ")[0]))].join(", ");
+  $("#refs").innerHTML = `<div class="ref"><span class="ic">📺</span><div><b>${aulas}</b>Curso · Mód. ${b.aulas[0].mod} · ≈${Curso.fast(b.min)} min em 1,5x</div></div>
+    ${qs.length ? `<a class="ref" href="questoes.html?b=${b.id}"><span class="ic">📝</span><div><b>${qs.length} questões FGV</b>${provas}</div><span class="go">Fazer</span></a>`
+                : `<div class="ref"><span class="ic">📝</span><div><b>Questões</b>Banco de Provas do curso, banca FGV</div></div>`}`;
+}
 function log(){ return store.get("radar-foco", {}); }  // {"2027-01-04": {min:45, ses:1}}
 function addSession(){
   const L = log(), k = iso(hoje()); L[k] = L[k] || {min:0, ses:0}; L[k].min += 45; L[k].ses += 1; store.set("radar-foco", L);
@@ -209,7 +227,8 @@ function tick(){
 function draw(){
   const d = hoje(), m = materia(d), L = log()[iso(d)] || {min:0, ses:0};
   $("#dia").textContent = `${WD[d.getDay()]} · ${pad(d.getDate())}/${pad(d.getMonth()+1)}`;
-  $("#mat").textContent = m.t; $("#dica").textContent = m.s;
+  $("#mat").textContent = m.t; $("#dica").textContent = m.bloco ? "" : m.s;
+  drawRefs(m);
   const pausa = S.phase === "pausa"; document.body.classList.toggle("pausa", pausa);
   document.body.classList.toggle("imm", S.running && !forceOut);
   const total = pausa ? PAUSA : FOCO, left = S.phase === "fim" ? 0 : remaining();

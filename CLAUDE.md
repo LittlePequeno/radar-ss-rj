@@ -13,6 +13,13 @@ Dono: Pequeno (raphapequeno@gmail.com). Respostas e textos em português, sem tr
 - Tipos: edital publicado (efetivo), concurso autorizado/banca definida, estatais e federais (Petrobras, Transpetro, UFRJ, UFF, UNIRIO, Fiocruz, INSS, EBSERH, CEFET, Marinha etc.).
 - Fora do escopo: processo seletivo temporário/PSS só com análise de currículo.
 
+## Trilhas
+- `trilha: "ss"` (padrão): concursos de Assistente Social. É o objetivo principal.
+- `trilha: "planob"`: nível médio ou qualquer graduação, lotação no Rio. Cada um tem `filtro: {veredito, nota}`, com veredito `sim` (faz), `talvez`, `nao` (não faz) ou `avaliar` (sem edital pra julgar).
+- Filtro do Plano B: (1) lotação no Rio; (2) pelo menos metade da prova é português, informática, raciocínio ou administração; (3) sem direito pesado (tributário, aduaneiro, civil). Reavaliar o veredito quando sair o edital (conteúdo programático).
+- Plano B monitorado: Banco Central técnico, INSS técnico, Receita analista, UNIRIO Assistente em Administração. Avaliar também BB, CVM e ANS se surgir edital.
+- No e-mail: seção "Plano B" curta, só com o que mudou e o veredito do filtro.
+
 ## Alvos "Eu quero"
 - Concursos com `"quero": true` são prioridade do Pequeno (pode ser cargo de nível médio, como Assistente em Administração).
 - Toda semana, pesquisar novidades específicas de cada alvo (edital, banca, cronograma, vagas).

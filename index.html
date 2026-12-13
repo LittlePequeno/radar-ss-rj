@@ -90,6 +90,26 @@ aside h2{font:700 17px "Space Grotesk";margin:0 0 12px}
 .news .it p{margin:0;color:var(--t2)}
 footer{color:var(--t3);font-size:12px;border-top:1px solid var(--line);padding:20px 0 40px}
 
+
+.plan{margin:24px 0 0;background:var(--panel);border:1px solid var(--line);border-radius:14px}
+.plan summary{cursor:pointer;list-style:none;padding:16px 18px;font:700 17px "Space Grotesk";display:flex;justify-content:space-between;align-items:center}
+.plan summary::-webkit-details-marker{display:none}
+.plan summary span{font:600 12px Inter;color:var(--a1)}
+.plan .in{padding:0 18px 18px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.plan h4{margin:0 0 8px;font:700 12px Inter;letter-spacing:.1em;text-transform:uppercase;color:var(--a1)}
+.plan .box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;font-size:13px;color:var(--t2)}
+.plan table{width:100%;border-collapse:collapse;font-size:13px}
+.plan td{padding:4px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.plan td:first-child{color:var(--t1);font-weight:600;width:42%}
+.plan ol{margin:0;padding-left:18px}.plan li{margin:4px 0}
+.big{font:700 22px/1.2 "Space Grotesk";color:var(--t1);margin:2px 0 6px}
+.tb{display:inline-block;font:700 11px Inter;letter-spacing:.08em;text-transform:uppercase;border-radius:99px;padding:3px 10px;margin-left:6px;border:1px solid var(--line);color:var(--t2)}
+.fv{display:flex;gap:8px;align-items:flex-start;font-size:12px;color:var(--t2)}
+.fv b{flex:none;font:700 11px Inter;letter-spacing:.06em;text-transform:uppercase;border-radius:6px;padding:3px 8px}
+.v-sim{background:var(--a1);color:#042f2e}.v-talvez{background:var(--a4);color:#ccfbf1}.v-nao{background:transparent;color:var(--t3);border:1px solid var(--line)}.v-avaliar{background:var(--a6);color:var(--a1)}
+.card.planob{border-left-style:dashed}
+@media (max-width:860px){.plan .in{grid-template-columns:1fr}}
+
 @media (max-width:860px){
   main{grid-template-columns:1fr}
   aside{position:static}
@@ -105,7 +125,7 @@ footer{color:var(--t3);font-size:12px;border-top:1px solid var(--line);padding:2
     <div>
       <div class="eyebrow">Serviço Social · Rio + região metropolitana</div>
       <h1>Radar SS·RJ</h1>
-      <p class="sub">Concursos de Assistente Social. Atualizado toda segunda.</p>
+      <p class="sub">Serviço Social em primeiro. Plano B: nível médio ou qualquer graduação, se passar no filtro. Atualizado toda segunda.</p>
     </div>
     <div class="when">
       <label for="d">Ver como estava em</label>
@@ -117,6 +137,32 @@ footer{color:var(--t3);font-size:12px;border-top:1px solid var(--line);padding:2
 </header>
 
 <div class="wrap">
+  <details class="plan" open>
+    <summary>Meu plano 2027 <span>mostrar / esconder</span></summary>
+    <div class="in">
+      <div class="box"><h4>Meta</h4>
+        <div class="big">Passar em Serviço Social</div>
+        Fazer de 4 a 6 provas de Serviço Social no Rio. Alvo principal: SMAS Rio (FGV).
+        <h4 style="margin-top:14px">Ordem do ano</h4>
+        <ol><li>Jan a mar: fundamentos, ética, SUAS</li><li>Abr a jun: políticas sociais</li><li>Jul a set: provas FGV e Cesgranrio</li><li>Out a dez: revisão e edital aberto</li></ol>
+      </div>
+      <div class="box"><h4>Rotina · 1h por dia</h4>
+        <table>
+          <tr><td>Seg, Ter, Qua</td><td>Específicas de SS: 20 min teoria + 40 min questões</td></tr>
+          <tr><td>Qui</td><td>Legislação social (SUAS, LOAS, ECA, 8.662)</td></tr>
+          <tr><td>Sex</td><td>Português</td></tr>
+          <tr><td>Sáb (2h)</td><td>Prova antiga cronometrada + correção</td></tr>
+          <tr><td>Dom</td><td>Folga</td></tr>
+        </table>
+      </div>
+      <div class="box"><h4>Filtro do Plano B</h4>
+        Só faz concurso de nível médio ou qualquer graduação se:
+        <ol><li>A lotação é no Rio</li><li>Metade da prova é o que você já estuda (português, informática, raciocínio, administração)</li><li>Não tem direito pesado (tributário, aduaneiro, civil)</li></ol>
+        Passou? Estuda só o que falta até a prova, sem largar o Serviço Social.
+      </div>
+    </div>
+  </details>
+
   <section class="stats">
     <div class="stat s1"><b id="nA">0</b><span>Inscrições abertas</span></div>
     <div class="stat s2"><b id="nF">0</b><span>No forno</span></div>
@@ -127,6 +173,8 @@ footer{color:var(--t3);font-size:12px;border-top:1px solid var(--line);padding:2
   <div class="bar" id="bar">
     <button class="chip on" data-f="todos">Todos</button>
     <button class="chip" data-f="quero">★ Eu quero</button>
+    <button class="chip" data-f="ss">Serviço Social</button>
+    <button class="chip" data-f="planob">Plano B</button>
     <button class="chip" data-f="aberto">Abertos</button>
     <button class="chip" data-f="autorizado">No forno</button>
     <button class="chip" data-f="andamento">Em andamento</button>
@@ -158,6 +206,7 @@ const SIM = {
   pouco:{d:"●○○",l:"pouco parecido"},
   referencia:{d:"★",l:"referência"}
 };
+const FV = {sim:"Faz",talvez:"Talvez",nao:"Não faz",avaliar:"Avaliar"};
 let DATA = null, filtro = "todos", esfera = "";
 const $ = s => document.querySelector(s);
 const iso = d => d.toISOString().slice(0,10);
@@ -185,16 +234,16 @@ function render(){
   $("#nE").textContent = cnt("andamento");
   $("#nT").textContent = vis.length;
 
-  let list = vis.filter(x => (filtro==="todos" || (filtro==="quero" && x.c.quero) || x.s.st===filtro || (filtro==="autorizado" && x.s.st==="previsto")) && (!esfera || x.c.esfera===esfera));
-  list.sort((a,b)=> (b.c.quero?1:0)-(a.c.quero?1:0) || ST[a.s.st].o - ST[b.s.st].o || b.s.last.data.localeCompare(a.s.last.data));
+  let list = vis.filter(x => (filtro==="todos" || (filtro==="quero" && x.c.quero) || (filtro==="ss" && (x.c.trilha||"ss")==="ss") || (filtro==="planob" && x.c.trilha==="planob") || x.s.st===filtro || (filtro==="autorizado" && x.s.st==="previsto")) && (!esfera || x.c.esfera===esfera));
+  list.sort((a,b)=> (b.c.quero?1:0)-(a.c.quero?1:0) || (a.c.trilha==="planob")-(b.c.trilha==="planob") || ST[a.s.st].o - ST[b.s.st].o || b.s.last.data.localeCompare(a.s.last.data));
 
   $("#grid").innerHTML = list.length ? list.map(({c,s})=>{
     const st = ST[s.st], sim = SIM[c.similaridade]||SIM.parecido;
     let cd = "";
     if(s.st==="aberto" && c.inscricoes_ate){ const n=dias(D,c.inscricoes_ate); cd = `<div class="cd">faltam ${n} dia${n===1?"":"s"}</div>`; }
     else if(c.prova && c.prova>=D){ const n=dias(D,c.prova); cd = `<div class="cd">prova em ${n} dia${n===1?"":"s"}</div>`; }
-    return `<article class="card ${s.st}${c.quero?" quero":""}">
-      <div><span class="pill ${st.c}">${st.l}</span>${c.quero?'<span class="want">★ Eu quero</span>':""}
+    return `<article class="card ${s.st}${c.quero?" quero":""}${c.trilha==="planob"?" planob":""}">
+      <div><span class="pill ${st.c}">${st.l}</span>${c.quero?'<span class="want">★ Eu quero</span>':""}${c.trilha==="planob"?'<span class="tb">Plano B</span>':""}
       <h3>${esc(c.nome)}</h3>
       <div class="meta">${esc(c.banca||"Banca a definir")} · ${esc(c.esfera)} · ${esc(c.municipio)}</div></div>
       <div class="kv">
@@ -205,7 +254,7 @@ function render(){
         <div><span>Inscrições até</span><b>${br(c.inscricoes_ate)}</b>${s.st==="aberto"?cd:""}</div>
         <div><span>Prova</span><b>${br(c.prova)}</b>${s.st!=="aberto"?cd:""}</div>
       </div>
-      <div class="sim"><span class="dots">${sim.d}</span> ${sim.l} com a Transpetro</div>
+      ${c.trilha==="planob" && c.filtro ? `<div class="fv"><b class="v-${c.filtro.veredito}">${FV[c.filtro.veredito]}</b><span>${esc(c.filtro.nota)}</span></div>` : `<div class="sim"><span class="dots">${sim.d}</span> ${sim.l} com a Transpetro</div>`}
       <div class="last"><small>${br(s.last.data)}</small>${esc(s.last.texto)}</div>
       <div class="hist" id="h-${c.id}">${s.evs.slice().reverse().map(e=>`<div class="ev"><time>${br(e.data)}</time>${esc(e.texto)}</div>`).join("")}</div>
       <div class="acts"><a href="${esc(c.link)}" target="_blank" rel="noopener">Edital / fonte</a><button onclick="document.getElementById('h-${c.id}').classList.toggle('on')">Histórico (${s.evs.length})</button></div>

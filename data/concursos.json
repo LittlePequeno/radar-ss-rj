@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-12",
+  "atualizado_em": "2026-12-13",
   "concursos": [
     {
       "id": "unirio-assist-adm",
@@ -25,7 +25,12 @@
           "texto": "Portaria MEC 845/2026 manda códigos de vaga de técnico para a UNIRIO. Sem edital ainda. Salário: R$ 3.181,39 + incentivo por graduação + auxílio-alimentação R$ 1.192.",
           "fonte": "https://maisminas.com.br/educacao/governo-federal-publica-portarias-distribuindo-13-522-vagas-para-universidades-federais-veja-o-ranking-por-universidade/"
         }
-      ]
+      ],
+      "trilha": "planob",
+      "filtro": {
+        "veredito": "sim",
+        "nota": "Português, informática e leis do servidor (8.112, 11.091). Leve."
+      }
     },
     {
       "id": "smas-rio",
@@ -56,7 +61,9 @@
           "texto": "Edital ainda não publicado. Vagas e salário seguem em definição.",
           "fonte": "https://www.qconcursos.com/questoes-de-concursos/concursos/prefeitura-de-rio-de-janeiro-rj-2025-assistente-social-smas"
         }
-      ]
+      ],
+      "trilha": "ss",
+      "quero": true
     },
     {
       "id": "ses-rj-2026",
@@ -99,7 +106,8 @@
           "texto": "Resultado preliminar da prova objetiva divulgado.",
           "fonte": "https://blog.grancursosonline.com.br/concurso-ses-rj/"
         }
-      ]
+      ],
+      "trilha": "ss"
     },
     {
       "id": "iaserj-2026",
@@ -136,7 +144,8 @@
           "texto": "Resultado preliminar da prova objetiva divulgado.",
           "fonte": "https://blog.grancursosonline.com.br/concurso-ses-rj/"
         }
-      ]
+      ],
+      "trilha": "ss"
     },
     {
       "id": "tjrj-2025",
@@ -173,7 +182,8 @@
           "texto": "Provas aplicadas.",
           "fonte": "https://www.novaconcursos.com.br/portal/?p=86273"
         }
-      ]
+      ],
+      "trilha": "ss"
     },
     {
       "id": "unirio-2025",
@@ -204,7 +214,8 @@
           "texto": "Inscrições encerradas. Prova em 01/02/2026.",
           "fonte": "https://ssparaconcursos.com.br/sspc_editais/11183/"
         }
-      ]
+      ],
+      "trilha": "ss"
     },
     {
       "id": "transpetro-2026",
@@ -229,7 +240,8 @@
           "texto": "Prova objetiva aplicada. Aguardando resultado.",
           "fonte": "https://www.cesgranrio.org.br/"
         }
-      ]
+      ],
+      "trilha": "ss"
     },
     {
       "id": "queimados-2026",
@@ -266,7 +278,8 @@
           "texto": "Gabarito preliminar previsto.",
           "fonte": "https://noticias.meupreparatorio.com.br/concursos/concurso-prefeitura-de-queimados-rj-edital-463-vagas-inscricoes-ate-3-11"
         }
-      ]
+      ],
+      "trilha": "ss"
     },
     {
       "id": "federais-rj-mec-845",
@@ -290,6 +303,103 @@
           "status": "previsto",
           "texto": "Portaria MEC 845/2026 distribui códigos de vaga de técnico-administrativo (UFRJ 300, UFF 274). Sem edital. Não confirmado se há vaga de Assistente Social.",
           "fonte": "https://maisminas.com.br/educacao/governo-federal-publica-portarias-distribuindo-13-522-vagas-para-universidades-federais-veja-o-ranking-por-universidade/"
+        }
+      ],
+      "trilha": "ss"
+    },
+    {
+      "id": "bc-tecnico",
+      "trilha": "planob",
+      "filtro": {
+        "veredito": "talvez",
+        "nota": "Português, raciocínio e gestão pública batem. Contabilidade e gestão de pessoas seriam novidade. Banca FGV."
+      },
+      "nome": "Banco Central · Técnico",
+      "orgao": "Banco Central do Brasil",
+      "esfera": "Federal",
+      "municipio": "Rio de Janeiro (praça a confirmar)",
+      "banca": "FGV",
+      "vagas_ac": null,
+      "vagas_total": "50 (Brasil)",
+      "salario": 8300.0,
+      "carga": "40h",
+      "inscricoes_ate": null,
+      "prova": null,
+      "similaridade": "pouco",
+      "similaridade_nota": "",
+      "link": "https://folha.qconcursos.com/n/concurso-bacen-2026-banca-contratada",
+      "eventos": [
+        {
+          "data": "2026-07-03",
+          "status": "autorizado",
+          "texto": "MGI autoriza 170 vagas (50 técnico, 100 auditor, 20 procurador).",
+          "fonte": "https://helioandrade.com.br/banco-central-170-vagas-autorizadas-e-salarios-de-ate-r-27-mil/"
+        },
+        {
+          "data": "2026-11-18",
+          "status": "autorizado",
+          "texto": "FGV contratada. Edital previsto até 30/12/2026. Último concurso de técnico foi em 2013 (Cespe).",
+          "fonte": "https://folha.qconcursos.com/n/concurso-bacen-2026-banca-contratada"
+        }
+      ]
+    },
+    {
+      "id": "inss-tecnico",
+      "trilha": "planob",
+      "filtro": {
+        "veredito": "sim",
+        "nota": "Seguridade social e previdência conversam com o Serviço Social. Muita vaga no Rio."
+      },
+      "nome": "INSS · Técnico do Seguro Social",
+      "orgao": "Instituto Nacional do Seguro Social",
+      "esfera": "Federal",
+      "municipio": "Rio de Janeiro",
+      "banca": null,
+      "vagas_ac": null,
+      "vagas_total": "8.501 pedidas (Brasil)",
+      "salario": 6041.63,
+      "carga": "40h",
+      "inscricoes_ate": null,
+      "prova": null,
+      "similaridade": "pouco",
+      "similaridade_nota": "",
+      "link": "https://folha.qconcursos.com/n/concurso-inss-2026-pedido",
+      "eventos": [
+        {
+          "data": "2026-05-18",
+          "status": "previsto",
+          "texto": "INSS pede 10 mil vagas ao MGI (8.501 técnico, 1.499 analista). Sem autorização ainda. Último concurso de técnico: 2022, Cebraspe.",
+          "fonte": "https://folha.qconcursos.com/n/concurso-inss-2026-pedido"
+        }
+      ]
+    },
+    {
+      "id": "receita-analista",
+      "trilha": "planob",
+      "filtro": {
+        "veredito": "nao",
+        "nota": "Três matérias de direito tributário e aduaneiro. Lotação nacional, dificilmente no Rio."
+      },
+      "nome": "Receita Federal · Analista-Tributário",
+      "orgao": "Receita Federal do Brasil",
+      "esfera": "Federal",
+      "municipio": "Nacional",
+      "banca": "FGV",
+      "vagas_ac": null,
+      "vagas_total": "116 (Brasil)",
+      "salario": null,
+      "carga": "40h",
+      "inscricoes_ate": null,
+      "prova": null,
+      "similaridade": "pouco",
+      "similaridade_nota": "",
+      "link": "https://rodrigorenno.com/concursos/receita-federal/",
+      "eventos": [
+        {
+          "data": "2026-12-07",
+          "status": "autorizado",
+          "texto": "Contrato com a FGV publicado no DOU. Edital previsto até início de janeiro. Salário de cerca de R$ 13,9 mil.",
+          "fonte": "https://rodrigorenno.com/concursos/receita-federal/"
         }
       ]
     }

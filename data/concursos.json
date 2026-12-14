@@ -500,6 +500,39 @@
         }
       ],
       "quero": true
+    },
+    {
+      "id": "ifrj-2027",
+      "nome": "IFRJ · técnico-administrativo",
+      "orgao": "Instituto Federal do Rio de Janeiro",
+      "esfera": "Federal",
+      "municipio": "Rio de Janeiro e região (campi na capital e na metrópole)",
+      "banca": "Instituto Access",
+      "vagas_ac": null,
+      "vagas_total": "cerca de 70 (TAE e professor, previsão do PLOA 2027)",
+      "salario": null,
+      "carga": "40h",
+      "inscricoes_ate": null,
+      "prova": null,
+      "similaridade": "parecido",
+      "similaridade_nota": "Se tiver Assistente Social: mesma carreira do IFFluminense (educação, assistência estudantil, Lei 11.091).",
+      "link": "https://folha.qconcursos.com/n/concurso-ifrj-2026-banca-contratada",
+      "trilha": "ss",
+      "recomendado": "Mesma carreira e salário do IFFluminense, mas com campi na cidade do Rio e na metrópole.",
+      "eventos": [
+        {
+          "data": "2026-09-16",
+          "status": "autorizado",
+          "texto": "Contrato com o Instituto Access assinado (válido até 15/09/2027). Editais de técnico-administrativo e professor podem sair a qualquer momento. Cargos não divulgados; Assistente Social não confirmado.",
+          "fonte": "https://folha.qconcursos.com/n/concurso-ifrj-2026-banca-contratada"
+        },
+        {
+          "data": "2026-12-01",
+          "status": "autorizado",
+          "texto": "Segue na lista de editais previstos, com cerca de 70 vagas para TAE e professor.",
+          "fonte": "https://folha.qconcursos.com/n/concursos-previstos-dezembro-2026"
+        }
+      ]
     }
   ],
   "issues_processados": []

@@ -457,7 +457,7 @@
       "inscricoes_ate": "2027-01-18",
       "prova": "2027-04-04",
       "similaridade": "parecido",
-      "similaridade_nota": "Fundamentos, projeto ético-político, seguridade e políticas sociais iguais. Foco extra em saúde (SUS), educação e assistência estudantil. Legislação: 8.112, 11.091, 11.892.",
+      "similaridade_nota": "Fundamentos, projeto ético-político, seguridade e políticas sociais iguais. Foco extra em saúde (SUS), educação e assistência estudantil. Legislação: 8.112, 11.091, 11.892. Prova à tarde. Limite de 9 aprovados na ampla concorrência.",
       "link": "https://folha.qconcursos.com/n/concurso-iffluminense-edital-publicado-2026",
       "trilha": "ss",
       "eventos": [
@@ -465,6 +465,36 @@
           "data": "2026-12-14",
           "status": "aberto",
           "texto": "Edital TAE publicado: 3 vagas de Assistente Social (2 AC, 1 PPP), R$ 5.215,39 + incentivo à qualificação, 40h. Inscrições de 15/12 a 18/01/2027 (taxa R$ 95). Prova em 04/04/2027, aplicada em Campos, Itaperuna, Macaé e Cabo Frio. Lotação em qualquer campus, conforme necessidade.",
+          "fonte": "https://folha.qconcursos.com/n/concurso-iffluminense-edital-publicado-2026"
+        }
+      ]
+    },
+    {
+      "id": "iffluminense-2026-planob",
+      "trilha": "planob",
+      "filtro": {
+        "veredito": "talvez",
+        "nota": "Sem direito pesado: português, legislação do servidor e administração pública. Problema: lotação em qualquer campus, a maioria no Norte Fluminense."
+      },
+      "nome": "IFFluminense · Analista em Educação (Gestão Pública) e Técnico Administrativo",
+      "orgao": "Instituto Federal Fluminense",
+      "esfera": "Federal",
+      "municipio": "Lotação em qualquer campus (inclui Itaboraí e Maricá)",
+      "banca": "Instituto AOCP",
+      "vagas_ac": 25,
+      "vagas_total": "Analista (qualquer graduação, nível E): 19 (11 AC), prova à tarde. Técnico Administrativo (médio, nível D): 26 (14 AC), prova de manhã.",
+      "salario": 5215.39,
+      "carga": "40h",
+      "inscricoes_ate": "2027-01-18",
+      "prova": "2027-04-04",
+      "similaridade": "pouco",
+      "similaridade_nota": "Analista R$ 5.215,39; Técnico R$ 3.181,39 (+25% de IQ com graduação). Pode fazer um cargo da manhã e um da tarde.",
+      "link": "https://folha.qconcursos.com/n/concurso-iffluminense-edital-publicado-2026",
+      "eventos": [
+        {
+          "data": "2026-12-14",
+          "status": "aberto",
+          "texto": "Edital TAE: Analista em Educação, Gestão Pública (qualquer graduação, 11 AC, R$ 5.215,39, tarde) e Técnico em Educação, Administrativa (médio, 14 AC, R$ 3.181,39, manhã). Inscrições até 18/01/2027, prova 04/04/2027.",
           "fonte": "https://folha.qconcursos.com/n/concurso-iffluminense-edital-publicado-2026"
         }
       ]

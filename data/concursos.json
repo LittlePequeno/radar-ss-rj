@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-13",
+  "atualizado_em": "2026-12-14",
   "concursos": [
     {
       "id": "unirio-assist-adm",
@@ -239,6 +239,12 @@
           "status": "andamento",
           "texto": "Prova objetiva aplicada. Aguardando resultado.",
           "fonte": "https://www.cesgranrio.org.br/"
+        },
+        {
+          "data": "2026-12-07",
+          "status": "andamento",
+          "texto": "Gabaritos preliminares divulgados. Recursos em 07 e 08/12. Resultado previsto para 14/01/2027.",
+          "fonte": "https://degraucultural.com.br/noticia/concurso-transpetro-sairam-os-gabaritos-das-provas-objetivas"
         }
       ],
       "trilha": "ss",
@@ -401,6 +407,39 @@
           "status": "autorizado",
           "texto": "Contrato com a FGV publicado no DOU. Edital previsto até início de janeiro. Salário de cerca de R$ 13,9 mil.",
           "fonte": "https://rodrigorenno.com/concursos/receita-federal/"
+        }
+      ]
+    },
+    {
+      "id": "ebserh-2027",
+      "nome": "EBSERH (HU Brasil) · novo concurso",
+      "orgao": "Empresa Brasileira de Serviços Hospitalares",
+      "esfera": "Federal",
+      "municipio": "Nacional (HUs da UNIRIO e da UFF no RJ)",
+      "banca": "FGV",
+      "vagas_ac": null,
+      "vagas_total": "a confirmar",
+      "salario": null,
+      "carga": null,
+      "inscricoes_ate": null,
+      "prova": null,
+      "similaridade": "parecido",
+      "similaridade_nota": "Serviço Social na saúde, SUS e políticas sociais. Fundamentos e ética iguais. Banca FGV.",
+      "link": "https://folha.qconcursos.com/n/concurso-ebserh-2027-banca",
+      "trilha": "ss",
+      "recomendado": "Efetivo federal que costuma ter Assistente Social nos hospitais universitários do Rio, com banca FGV, a mesma das questões que você treina.",
+      "eventos": [
+        {
+          "data": "2026-09-30",
+          "status": "autorizado",
+          "texto": "FGV confirmada como banca do concurso efetivo (áreas médica, assistencial e administrativa). Cargos e vagas a confirmar.",
+          "fonte": "https://folha.qconcursos.com/n/concurso-ebserh-2027-banca"
+        },
+        {
+          "data": "2026-12-01",
+          "status": "autorizado",
+          "texto": "Edital pode sair em dezembro. Cargos ainda a confirmar; Assistente Social não confirmado.",
+          "fonte": "https://folha.qconcursos.com/n/concursos-previstos-dezembro-2026"
         }
       ]
     }

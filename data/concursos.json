@@ -533,6 +533,42 @@
           "fonte": "https://folha.qconcursos.com/n/concursos-previstos-dezembro-2026"
         }
       ]
+    },
+    {
+      "id": "fazenda-ata",
+      "trilha": "planob",
+      "filtro": {
+        "veredito": "sim",
+        "nota": "Último edital (2014): português, matemática e raciocínio, informática, atualidades, gestão de pessoas, atendimento, ética, administração pública e regime jurídico. Sem direito pesado."
+      },
+      "nome": "Ministério da Fazenda · ATA (Assistente e Analista Técnico-Administrativo)",
+      "orgao": "Ministério da Fazenda",
+      "esfera": "Federal",
+      "municipio": "Nacional (vagas por estado a definir)",
+      "banca": null,
+      "vagas_ac": null,
+      "vagas_total": "2.171 pedidas (1.319 Assistente, 306 Analista)",
+      "salario": 4162.57,
+      "carga": "40h",
+      "inscricoes_ate": null,
+      "prova": null,
+      "similaridade": "pouco",
+      "similaridade_nota": "Assistente (médio): R$ 4.162,57 inicial. Analista (qualquer graduação): R$ 5.488,70 inicial. Mais auxílio-alimentação.",
+      "link": "https://cursosdoportal.com.br/noticias/concurso-fazenda-mgi-analisa-pedido-de-novas-vagas-apos-fechamento-do-cnu",
+      "eventos": [
+        {
+          "data": "2014-01-01",
+          "status": "encerrado",
+          "texto": "Último concurso de ATA (Esaf): 1.026 vagas e 263.770 inscritos.",
+          "fonte": "https://blog.grancursosonline.com.br/concurso-receita-federal-administrativo-ata/"
+        },
+        {
+          "data": "2026-04-10",
+          "status": "previsto",
+          "texto": "Pedido de 2.171 vagas em análise no MGI. Só 30 vagas (contador, engenheiro, arquiteto) foram autorizadas, via CNU. Sem banca nem edital.",
+          "fonte": "https://cursosdoportal.com.br/noticias/concurso-fazenda-mgi-analisa-pedido-de-novas-vagas-apos-fechamento-do-cnu"
+        }
+      ]
     }
   ],
   "issues_processados": []

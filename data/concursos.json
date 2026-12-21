@@ -1,5 +1,5 @@
 {
-  "atualizado_em": "2026-12-14",
+  "atualizado_em": "2026-12-21",
   "concursos": [
     {
       "id": "unirio-assist-adm",
@@ -105,6 +105,18 @@
           "status": "andamento",
           "texto": "Resultado preliminar da prova objetiva divulgado.",
           "fonte": "https://blog.grancursosonline.com.br/concurso-ses-rj/"
+        },
+        {
+          "data": "2026-12-08",
+          "status": "andamento",
+          "texto": "Resultado definitivo da prova discursiva divulgado.",
+          "fonte": "https://concursos.ibdoprojetos.org.br/informacoes/103/"
+        },
+        {
+          "data": "2026-12-18",
+          "status": "andamento",
+          "texto": "Resultado preliminar dos títulos divulgado.",
+          "fonte": "https://concursos.ibdoprojetos.org.br/informacoes/103/"
         }
       ],
       "trilha": "ss"
@@ -143,6 +155,18 @@
           "status": "andamento",
           "texto": "Resultado preliminar da prova objetiva divulgado.",
           "fonte": "https://blog.grancursosonline.com.br/concurso-ses-rj/"
+        },
+        {
+          "data": "2026-12-08",
+          "status": "andamento",
+          "texto": "Resultado definitivo da prova discursiva divulgado.",
+          "fonte": "https://concursos.ibdoprojetos.org.br/informacoes/103/"
+        },
+        {
+          "data": "2026-12-18",
+          "status": "andamento",
+          "texto": "Resultado preliminar dos títulos divulgado.",
+          "fonte": "https://concursos.ibdoprojetos.org.br/informacoes/103/"
         }
       ],
       "trilha": "ss"
@@ -284,6 +308,12 @@
           "status": "andamento",
           "texto": "Gabarito preliminar previsto.",
           "fonte": "https://noticias.meupreparatorio.com.br/concursos/concurso-prefeitura-de-queimados-rj-edital-463-vagas-inscricoes-ate-3-11"
+        },
+        {
+          "data": "2026-12-18",
+          "status": "andamento",
+          "texto": "Gabaritos definitivos e classificação preliminar da prova objetiva divulgados.",
+          "fonte": "https://queimados.rj.gov.br/concurso-publico-de-queimados-divulga-gabaritos-definitivos-e-classificacao-preliminar/"
         }
       ],
       "trilha": "ss"
@@ -305,6 +335,12 @@
       "similaridade_nota": "Se abrir para Assistente Social: fundamentos, questão social, educação superior e PNAES.",
       "link": "https://www.gov.br/mec/pt-br/assuntos/noticias/2026/dezembro/mec-destina-13-5-mil-vagas-as-universidades-federais-para-ampliar-cursos-e-fortalecer-instituicoes",
       "eventos": [
+        {
+          "data": "2026-12-02",
+          "status": "previsto",
+          "texto": "UFF prevê novo concurso de técnico-administrativo para o 2º semestre de 2027. Cargos e vagas sem definição.",
+          "fonte": "https://blog.grancursosonline.com.br/concurso-uff/"
+        },
         {
           "data": "2026-12-09",
           "status": "previsto",
@@ -347,6 +383,12 @@
           "status": "autorizado",
           "texto": "FGV contratada. Edital previsto até 30/12/2026. Último concurso de técnico foi em 2013 (Cespe).",
           "fonte": "https://folha.qconcursos.com/n/concurso-bacen-2026-banca-contratada"
+        },
+        {
+          "data": "2026-12-03",
+          "status": "autorizado",
+          "texto": "Veto presidencial mantém o nível médio para Técnico (Lei 15.563/2026). O Congresso ainda pode derrubar. Edital segue previsto até 30/12/2026.",
+          "fonte": "https://aceleraconcursos.com.br/n/concurso-bacen-nivel-medio/"
         }
       ]
     },
@@ -377,6 +419,12 @@
           "status": "previsto",
           "texto": "INSS pede 10 mil vagas ao MGI (8.501 técnico, 1.499 analista). Sem autorização ainda. Último concurso de técnico: 2022, Cebraspe.",
           "fonte": "https://folha.qconcursos.com/n/concurso-inss-2026-pedido"
+        },
+        {
+          "data": "2026-11-12",
+          "status": "previsto",
+          "texto": "Ministra da Gestão diz que provavelmente autoriza em 2027 um concurso de nível superior para o INSS. Nada confirmado para Técnico.",
+          "fonte": "https://concursos.estrategia.com/portal/concurso-inss-novo-edital-em-2027/"
         }
       ]
     },
@@ -385,28 +433,34 @@
       "trilha": "planob",
       "filtro": {
         "veredito": "nao",
-        "nota": "Três matérias de direito tributário e aduaneiro. Lotação nacional, dificilmente no Rio."
+        "nota": "Edital confirma: 64 das 140 questões são de direito tributário, previdenciário e aduaneiro, e a discursiva também é de tributário. Português, raciocínio, dados e administração somam 36 (26%). Lotação não divulgada."
       },
       "nome": "Receita Federal · Analista-Tributário",
       "orgao": "Receita Federal do Brasil",
       "esfera": "Federal",
       "municipio": "Nacional",
       "banca": "FGV",
-      "vagas_ac": null,
-      "vagas_total": "116 (Brasil)",
-      "salario": null,
+      "vagas_ac": 76,
+      "vagas_total": "116 (76 AC, 29 negros, 6 PcD, 3 indígenas, 2 quilombolas)",
+      "salario": 12735.99,
       "carga": "40h",
-      "inscricoes_ate": null,
-      "prova": null,
+      "inscricoes_ate": "2027-02-04",
+      "prova": "2027-03-21",
       "similaridade": "pouco",
       "similaridade_nota": "",
-      "link": "https://rodrigorenno.com/concursos/receita-federal/",
+      "link": "https://www.direcaoconcursos.com.br/noticias/edital-concurso-receita-federal-publicado",
       "eventos": [
         {
           "data": "2026-12-07",
           "status": "autorizado",
           "texto": "Contrato com a FGV publicado no DOU. Edital previsto até início de janeiro. Salário de cerca de R$ 13,9 mil.",
           "fonte": "https://rodrigorenno.com/concursos/receita-federal/"
+        },
+        {
+          "data": "2026-12-18",
+          "status": "aberto",
+          "texto": "Edital publicado no DOU. Analista-Tributário: 116 vagas (76 AC), qualquer graduação, R$ 12.735,99. Inscrições de 21/12 a 04/02/2027 (16h), taxa R$ 130. Prova em 21/03/2027 nas capitais.",
+          "fonte": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/comunicado-receita-federal-publica-edital-de-concurso-para-a-carreira-tributaria-e-aduaneira"
         }
       ]
     },
